@@ -89,24 +89,57 @@ def import_text_pdf(pdf_path: Path, out: Path) -> int:
     return len(raw_pages)
 
 
-def import_scanned_pdf(pdf_path: Path, out: Path, dpi: int) -> int:
+def pdf_page_count(pdf_path: Path) -> int:
+    if not shutil.which("pdfinfo"):
+        sys.exit("Error: `pdfinfo` not found. Install poppler (`brew install poppler`).")
+    proc = subprocess.run(
+        ["pdfinfo", str(pdf_path)],
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    m = re.search(r"^Pages:\s+(\d+)", proc.stdout, re.M)
+    if not m:
+        sys.exit(f"Error: could not read page count from pdfinfo for {pdf_path}")
+    return int(m.group(1))
+
+
+def import_scanned_pdf(
+    pdf_path: Path,
+    out: Path,
+    dpi: int,
+    first: int | None = None,
+    last: int | None = None,
+    init_only: bool = False,
+) -> tuple[int, int]:
+    """Render scanned PDF pages to PNGs in out/scans/. Returns (total_pdf_pages, rendered_count)."""
+    total = pdf_page_count(pdf_path)
+    if init_only:
+        return total, 0
     if not shutil.which("pdftoppm"):
         sys.exit("Error: `pdftoppm` not found. Install poppler (`brew install poppler`).")
     scans_dir = out / "scans"
     scans_dir.mkdir(parents=True, exist_ok=True)
     prefix = scans_dir / "page"
-    subprocess.run(
-        ["pdftoppm", "-png", "-r", str(dpi), str(pdf_path), str(prefix)],
-        check=True,
-    )
+    cmd = ["pdftoppm", "-png", "-r", str(dpi)]
+    if first is not None:
+        cmd.extend(["-f", str(first)])
+    if last is not None:
+        cmd.extend(["-l", str(last)])
+    cmd.extend([str(pdf_path), str(prefix)])
+    subprocess.run(cmd, check=True)
     rendered = sorted(scans_dir.glob("page-*.png"))
     if not rendered:
         sys.exit("Error: pdftoppm produced no images.")
-    for i, img in enumerate(rendered, 1):
-        target = scans_dir / f"{i:04d}.png"
+    for img in rendered:
+        m = re.search(r"page-(\d+)\.png$", img.name)
+        if not m:
+            continue
+        page_no = int(m.group(1))
+        target = scans_dir / f"{page_no:04d}.png"
         if img != target:
             img.rename(target)
-    return len(rendered)
+    return total, len(rendered)
 
 
 def main() -> None:
@@ -116,10 +149,14 @@ def main() -> None:
     parser.add_argument("--lang", default="en", help="Source language code (ar, ur, fa, fr, en, ...)")
     parser.add_argument("--title", help="Original-language title")
     parser.add_argument("--author", default="", help="Original-language author")
+    parser.add_argument("--source-url", default="", help="Original source URL (e.g. Archive.org link)")
     parser.add_argument("--style", choices=STYLE_CHOICES, default="general", help="Translation style preset")
     parser.add_argument("--category", default="", help="Bangla category label")
     parser.add_argument("--scanned", action="store_true", help="Render PDF pages to PNGs in scans/ for Vision OCR")
     parser.add_argument("--dpi", type=int, default=200, help="DPI for --scanned rendering (default: 200)")
+    parser.add_argument("--first", type=int, help="First page to render (1-based, with --scanned)")
+    parser.add_argument("--last", type=int, help="Last page to render (1-based, with --scanned)")
+    parser.add_argument("--init-only", action="store_true", help="Initialize meta.json/book.json without rendering PNGs yet (with --scanned)")
     parser.add_argument("--refresh-toc", metavar="BOOK_ID", help="Rebuild meta.json headings from src/NNNN.txt")
     args = parser.parse_args()
 
@@ -137,29 +174,39 @@ def main() -> None:
     (out / "src").mkdir(parents=True, exist_ok=True)
     (out / "bn").mkdir(exist_ok=True)
 
+    rendered_count = 0
     if args.scanned:
-        total = import_scanned_pdf(args.pdf_file, out, dpi=args.dpi)
+        total, rendered_count = import_scanned_pdf(
+            args.pdf_file,
+            out,
+            dpi=args.dpi,
+            first=args.first,
+            last=args.last,
+            init_only=args.init_only,
+        )
         source_type = "scan"
     else:
         total = import_text_pdf(args.pdf_file, out)
         source_type = "pdf"
 
     title = args.title or args.pdf_file.stem
-    meta_doc = {
-        "id": args.book_id,
-        "source_type": source_type,
-        "lang": info["code"],
-        "dir": info["dir"],
-        "name": title,
-        "author": args.author,
-        "source_url": "",
-        "printed_pages": list(range(1, total + 1)),
-        "headings": [],
-    }
-    (out / "meta.json").write_text(
-        json.dumps(meta_doc, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
+    meta_path = out / "meta.json"
+    if not meta_path.exists():
+        meta_doc = {
+            "id": args.book_id,
+            "source_type": source_type,
+            "lang": info["code"],
+            "dir": info["dir"],
+            "name": title,
+            "author": args.author,
+            "source_url": args.source_url,
+            "printed_pages": list(range(1, total + 1)),
+            "headings": [],
+        }
+        meta_path.write_text(
+            json.dumps(meta_doc, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+        )
 
     book_json = out / "book.json"
     if not book_json.exists():
@@ -177,11 +224,17 @@ def main() -> None:
         )
 
     if args.scanned:
-        print(
-            f"Rendered {total} scanned pages -> {out / 'scans'}\n"
-            f"Next: run Vision OCR per AGENTS.md into {out / 'src/NNNN.txt'}, "
-            f"then run: python3 scripts/import_pdf.py --refresh-toc {args.book_id}"
-        )
+        if args.init_only:
+            print(
+                f"Initialized scanned book {args.book_id} ({total} pages) -> {out}\n"
+                f"Render a batch when ready: python3 scripts/import_pdf.py {args.pdf_file} --id {args.book_id} --scanned --first 1 --last 20"
+            )
+        else:
+            print(
+                f"Rendered {rendered_count} of {total} scanned pages -> {out / 'scans'}\n"
+                f"Next: run Vision OCR per AGENTS.md into {out / 'src/NNNN.txt'}, "
+                f"then run: python3 scripts/import_pdf.py --refresh-toc {args.book_id}"
+            )
     else:
         print(f"Extracted {total} text pages -> {out / 'src'}")
 

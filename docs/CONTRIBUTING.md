@@ -56,7 +56,11 @@ Uses `pdftotext` (Poppler) to extract one page per `src/NNNN.txt` file, recordin
 ### Option 4: Scanned PDF (image pages -> AI Vision OCR)
 
 ```bash
-python3 scripts/import_pdf.py <path/to/scanned.pdf> --id <book_id> --lang <lang> --title "<Original Title>" --author "<Original Author>" --scanned --dpi 200
+# Initialize metadata without rendering all pages at once (ideal for multi-hundred-page PDFs):
+python3 scripts/import_pdf.py <path/to/scanned.pdf> --id <book_id> --lang <lang> --title "<Original Title>" --author "<Original Author>" --scanned --init-only
+
+# Render a batch of pages to PNGs when ready to OCR:
+python3 scripts/import_pdf.py <path/to/scanned.pdf> --id <book_id> --scanned --first 1 --last 20 --dpi 200
 ```
 
 What this does:

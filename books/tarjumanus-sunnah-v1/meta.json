@@ -1,0 +1,25 @@
+{
+  "id": "tarjumanus-sunnah-v1",
+  "source_type": "scan",
+  "lang": "ur",
+  "dir": "rtl",
+  "name": "ترجمان السنہ — جلد اول",
+  "author": "مولانا بدر عالم میرٹھی ﵀",
+  "source_url": "https://archive.org/details/Tarjuman-us-Sunnah-4Volumes-ByShaykhBadr-e-AalamMeerathir.a",
+  "pdf_start_page": 10,
+  "total_pdf_pages": 609,
+  "printed_pages": [
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "headings": [
+    {
+      "title": "پیش لفظ",
+      "level": 1,
+      "page": 1
+    }
+  ]
+}
