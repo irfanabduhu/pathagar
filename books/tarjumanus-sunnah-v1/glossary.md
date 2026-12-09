@@ -324,3 +324,27 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | تسلیم نما انکار | স্বীকৃতির আড়ালে অস্বীকার (তাসলিম-নুমা ইনকার) | Nominal acceptance that masks denial |
 | غیر منصوص جزئیات | যেসব শাখাগত বিষয়ে সরাসরি নস নেই (গাইরে মানসুস জুযইয়্যাত) | Non-explicit subsidiary rulings |
 | آیاتِ آفاقی و انفسی | মহাজাগতিক ও আত্মিক নিদর্শনাবলি (আয়াতে আফাকি ও আনফুসি) | Cosmic and inner signs of Allah |
+| حضرت حذیفہ رضی اللہ عنہ | হযরত হুযাইফা ﵁ | Companion (Hudhayfah ibn al-Yaman; follow source honorifics strictly) |
+| حضرت زید بن ثابت رضی اللہ عنہ | হযরত যায়েদ ইবনে সাবেত ﵁ | Companion (follow source honorifics strictly) |
+| مسروق | মাসরুক | Tabi'i (Masruq ibn al-Ajda') |
+| ابی بن کعب | উবাই ইবনে কাব | Companion (follow source honorifics strictly) |
+| حضرت عمار | হযরত আম্মার | Companion (Ammar ibn Yasir; follow source honorifics strictly) |
+| حضرت معاذ بن جبل | হযরত মুআয ইবনে জাবাল | Companion (follow source honorifics strictly) |
+| مغیرہ بن شعبہ | মুগিরা ইবনে শু'বা | Companion (al-Mughirah ibn Shu'bah; follow source honorifics strictly) |
+| جامع العلوم والحکم | *জামিউল উলুম ওয়াল-হিকাম* | *Jami' al-'Ulum wal-Hikam* by Ibn Rajab al-Hanbali |
+| اتباعِ عادت / اتباعِ عادات و رسوم | অভ্যাস ও প্রথার অনুসরণ (ইত্তিবায়ে আদাত / ইত্তিবায়ে আদাত ও রুসুম) | Third cause of sectarianism |
+| قانونِ یُسر | সহজতার নীতি (কানুনে ইউসর) | Principle of ease in Shari'ah |
+| اندھی تقلید / کورانہ تقلید | অন্ধ তাকলিদ | Blind imitation |
+| روشن خیالی | আলোকিত চিন্তাধারা (রওশন-খেয়ালি) | Enlightened thinking |
+| شرحِ صدر | বক্ষের প্রশস্ততা (শারহে সদর) | Expansion of the chest |
+| مفہومِ عدد | সংখ্যার তাৎপর্য (মাফহুমে আদদ) | Significance/implication of numbers in hadith |
+| وقتی استحضار | তাৎক্ষণিক স্মরণে উপস্থিতি (ওয়াক্তি ইসতিহযার) | Parallel to `علمی استحضار` |
+| شعب الایمان | শুআবুল ঈমান (ঈমানের শাখাসমূহ) | Branches of faith |
+| رؤیا صالحہ | সত্য স্বপ্ন (রু'ইয়ায়ে সালেহা) | True/righteous dream |
+| مستقیم الاسناد | সুদৃঢ় সনদবিশিষ্ট (মুস্তাকিমুল ইসনাদ) | Sound/straight chain of narration |
+| تکثیر | আধিক্য (তাকসির) | Rhetorical use of numbers (e.g., 70) to denote multiplicity |
+| اضطراب | ইযতিরাব (বর্ণনাগত অসংগতি) | Discrepancy across chains/wordings in hadith criticism |
+| فرقہ ناجیہ | নাজাতপ্রাপ্ত ফিরকা (ফিরকায়ে নাজিয়া) | The saved sect |
+| دماغی تفریعات / دماغی تعزیر | কল্পনাপ্রসূত শাখা-প্রশাখা বিস্তার (দিমাগি তাফরিআত) / মানসিক শাস্তি ও পীড়ন (দিমাগি তা'যির) | Use `দিমাগি` (kasrah on `د`) |
+| اخبارِ غائبہ | গায়েবি সংবাদসমূহ (আখবারে গায়িবা) | Reports/prophecies of unseen or future events |
+| نصابِ شہادت | সাক্ষ্যের নিসাব (ন্যূনতম সংখ্যার শর্ত) | Required threshold/quorum of witnesses |
