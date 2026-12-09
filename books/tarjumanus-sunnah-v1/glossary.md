@@ -479,3 +479,26 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | عصمت / معصوم | নিষ্পাপতা (ইসমাত) / নিষ্পাপ (মাসুম) | Prophetic infallibility |
 | اولوالامر / مطاع | উলুল আমর / মুতা' (আনুগত্যের অধিকারী) | Q 4:59 terms |
 | امامتِ کبریٰ / امامِ وقت / مرکزِ ملت | সর্বোচ্চ ইমামত (ইমামতে কুবরা) / ইমামে ওয়াক্ত / মিল্লাতের কেন্দ্র (মারকাযে মিল্লাত) | Terms in Aslam Jairajpuri's thesis |
+| حضرت بریدہ | হযরত বুরাইদাহ | Companion (follow source honorifics strictly) |
+| محمد عربی صلی اللہ علیہ وسلم | মুহাম্মদ আরাবি ﷺ | Epithet for the Prophet ﷺ (follow source honorifics strictly) |
+| سعید بن جبیر | সাঈদ ইবনে জুবাইর | Tabi'i scholar |
+| عمرو بن دینار | আমর ইবনে দিনার | Tabi'i scholar |
+| زیاد بن جبیر | যিয়াদ ইবনে জুবাইর | Tabi'i narrator |
+| عبد اللہ بن الزبیر | আবদুল্লাহ ইবনুয যুবাইর | Companion |
+| ڈاکٹر اسپرنگر | ড. স্প্রেঙ্গার | Orientalist Aloys Sprenger |
+| الملل والنحل | *আল-মিলাল ওয়ান-নিহাল* | Shorthand for Ibn Hazm's *al-Fisal* |
+| اقرار نما منکر | স্বীকৃতির আড়ালে অস্বীকারকারী (ইকরার-নুমা মুনকির) | Author's polemical term |
+| خطرات | অন্তরের সূক্ষ্ম ভাবনা (খাতারাত) | Passing inner thoughts |
+| کفارۂ یمین | কসমের কাফফারা (কাফফারায়ে ইয়ামিন) | Expiation for an oath |
+| نحر | নহর (উট জবাই) | Slaughtering a camel (Hajj/hady) |
+| استلام | ইসতিলাম (স্পর্শ করা) | Touching/saluting the Black Stone |
+| بلادِ مغرب | বিলাদে মাগরিব (উত্তর আফ্রিকা) | North Africa (Maliki region) |
+| عشر و خراج | উশর (কৃষিফসলের যাকাত) ও খারাজ (ভূমিকর) | Islamic fiscal terms |
+| ایلاء / تدبیر و کتابت / عتق | ইলা / তাদবির ও কিতাবাত / ইতক (দাসমুক্তি) | Classical fiqh chapters |
+| حدود و تعزیرات | হুদুদ ও তা'যিরাত | Prescribed and discretionary Islamic penalties |
+| مشروعیت | শরয়ি বৈধতা (মাশরুইয়্যাত) | Legal legitimacy in Shari'ah |
+| استیعاب | পূর্ণাঙ্গতা (ইসতিআব) | Exhaustive comprehensiveness |
+| ازواجِ مطہرات / امہات المومنین | পবিত্র স্ত্রীগণ (আযওয়াজে মুতাহহারাত) / উম্মাহাতুল মুমিনিন | Mothers of the Believers |
+| حکماً مرفوع | বিধানগতভাবে মারফু (হুকমান মারফু) | Hadith terminology |
+| مجروح | ত্রুটিযুক্ত (মাজরূহ) | Impugned narrator |
+| خبر واحد | খবরে ওয়াহিদ | Solitary narration (singular of `اخبارِ آحاد`) |
