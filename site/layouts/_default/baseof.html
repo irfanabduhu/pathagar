@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{{ .Title }}{{ if not .IsHome }} · {{ .Site.Params.siteName }}{{ end }}</title>
+    <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.tagline }}{{ end }}" />
+    {{ if .Params.noindex }}<meta name="robots" content="noindex" />{{ end }}
+    <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Newsreader:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400&family=Noto+Nastaliq+Urdu:wght@400;700&family=Noto+Serif+Bengali:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="{{ "css/style.css" | relURL }}" />
+    <script>try{var r=document.documentElement,t=localStorage.getItem("pathagar:theme"),f=localStorage.getItem("pathagar:fs");if(t)r.dataset.theme=t;if(localStorage.getItem("pathagar:src")==="on")r.dataset.src="on";if(f)r.style.setProperty("--fs",f+"px")}catch(e){}</script>
+  </head>
+  <body{{ with .Params.resume }} data-resume="{{ . }}"{{ end }}>
+    <div class="wrap">
+      <header class="top">
+        <nav class="crumbs" aria-label="অবস্থান">
+          <a href="{{ "" | relURL }}" class="home" aria-label="হোম" title="{{ .Site.Params.siteName }}">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          </a>
+          {{ block "crumb" . }}{{ end }}
+        </nav>
+        <div class="tools">
+          <a class="tool" href="{{ "#search" | relURL }}" aria-label="সব বইয়ে খুঁজুন" title="খুঁজুন"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+          <button class="tool" data-fs="-1" type="button" aria-label="লেখা ছোট করুন">অ−</button>
+          <button class="tool" data-fs="1" type="button" aria-label="লেখা বড় করুন">অ+</button>
+          <button class="tool" id="theme" type="button" aria-label="লাইট/ডার্ক মোড বদলান">◐</button>
+        </div>
+      </header>
+      <main>
+        {{ block "main" . }}{{ end }}
+      </main>
+      <footer>
+        {{ .Site.Params.siteName }} — ব্যক্তিগত অধ্যয়ন ও অনুবাদ সংকলন। প্রতিটি পৃষ্ঠায় মূল পাঠ পাশাপাশি দেখার সুবিধা আছে; গুরুত্বপূর্ণ তথ্য বা উদ্ধৃতির ক্ষেত্রে মূল পাঠ মিলিয়ে নিন।
+      </footer>
+    </div>
+    <script src="{{ "js/reader.js" | relURL }}" defer></script>
+    {{ block "scripts" . }}{{ end }}
+  </body>
+</html>

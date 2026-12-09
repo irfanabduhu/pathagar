@@ -1,0 +1,24 @@
+# macOS & editors
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Generated Hugo build outputs (rebuilt from books/ by scripts/build_site.py)
+site/content/
+site/data/
+site/public/
+site/resources/
+site/.hugo_build.lock
+
+# Local working files for scanned PDFs / raw source files (keep git repo lean)
+books/*/scans/
+books/*/*.pdf
+books/*/*.epub
+*.pdf
+*.epub

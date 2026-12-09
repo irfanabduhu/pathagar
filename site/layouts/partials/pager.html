@@ -1,0 +1,13 @@
+{{ $p := .pager }}
+{{ if .compact }}
+<nav class="pager compact" aria-label="পৃষ্ঠা পরিবর্তন">
+  {{ if $p.prev }}<a href="{{ $p.prev | relURL }}" rel="prev" aria-label="আগের {{ $p.unit }}">←</a>{{ else }}<span aria-hidden="true">←</span>{{ end }}
+  {{ if $p.next }}<a href="{{ $p.next | relURL }}" rel="next" aria-label="পরের {{ $p.unit }}">→</a>{{ else }}<span aria-hidden="true">→</span>{{ end }}
+</nav>
+{{ else }}
+<nav class="pager" aria-label="পৃষ্ঠা পরিবর্তন">
+  {{ if $p.prev }}<a href="{{ $p.prev | relURL }}" rel="prev">← আগের {{ $p.unit }}</a>{{ else }}<span>← আগের {{ $p.unit }}</span>{{ end }}
+  <a href="{{ $p.up | relURL }}">সূচিপত্র</a>
+  {{ if $p.next }}<a href="{{ $p.next | relURL }}" rel="next">পরের {{ $p.unit }} →</a>{{ else }}<span>পরের {{ $p.unit }} →</span>{{ end }}
+</nav>
+{{ end }}

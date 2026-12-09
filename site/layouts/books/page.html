@@ -1,0 +1,29 @@
+{{ define "crumb" }}
+  <span class="sep">›</span><h1 class="booktitle"><a href="{{ .Params.book.url | relURL }}">{{ .Params.book.title_bn }}</a></h1>
+{{ end }}
+
+{{ define "main" }}
+  {{ $b := .Params.book }}
+  <div class="pagehead">
+    <p class="meta">
+      পৃষ্ঠা {{ .Params.page_no_bn }}/{{ $b.total_bn }}{{ if .Params.printed_bn }} (মুদ্রিত {{ .Params.printed_bn }}){{ end }} ·
+      {{ if .Params.chapter_url }}<a href="{{ .Params.chapter_url | relURL }}">পুরো অধ্যায় পড়ুন</a> · {{ end }}
+      {{ if .Params.source_href }}<a href="{{ .Params.source_href }}" target="_blank" rel="noopener">{{ .Params.source_label }}</a> · {{ end }}
+      {{ partial "src-toggle.html" $b }}
+    </p>
+    {{ partial "pager.html" (dict "pager" .Params.pager "compact" true) }}
+  </div>
+  <div class="progress" aria-hidden="true"><span style="width:{{ .Params.progress_pct }}%"></span></div>
+  {{ partial "disclaimer.html" (dict "compact" true) }}
+
+  <div class="cols">
+    <section class="text" lang="bn"{{ if .Params.has_bn }} data-pagefind-body data-pagefind-meta="title:{{ $b.title_bn }} — পৃষ্ঠা {{ .Params.page_no_bn }}"{{ end }}>
+      {{ if .Params.has_bn }}{{ .Params.bn_html | safeHTML }}{{ else }}<p class="missing">এই পৃষ্ঠার অনুবাদ এখনো হয়নি।</p>{{ end }}
+    </section>
+    <section class="text src-col src-{{ $b.lang_script }}" lang="{{ $b.lang }}" dir="{{ $b.lang_dir }}">
+      {{ .Params.src_html | safeHTML }}
+    </section>
+  </div>
+
+  {{ partial "pager.html" (dict "pager" .Params.pager "compact" false) }}
+{{ end }}

@@ -1,0 +1,42 @@
+import unittest
+
+from scripts.lib.render import render_blocks, validate_bn_markdown
+
+
+class TestRender(unittest.TestCase):
+    def test_headings_paragraphs_quotes_and_emphasis(self) -> None:
+        md = (
+            "## প্রথম অধ্যায়\n\n"
+            "এটি একটি **গুরুত্বপূর্ণ** এবং *সুন্দর* অনুচ্ছেদ।\n\n"
+            "> ﴿بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ﴾\n"
+            '> "পরম করুণাময় অসীম দয়ালু আল্লাহর নামে।" *(সূরা আল-ফাতিহা: ১)*'
+        )
+        html = render_blocks(md)
+        self.assertIn("<h2>প্রথম অধ্যায়</h2>", html)
+        self.assertIn("<p>এটি একটি <strong>গুরুত্বপূর্ণ</strong> এবং <em>সুন্দর</em> অনুচ্ছেদ।</p>", html)
+        self.assertIn('<blockquote><span class="rtl-quote" dir="rtl">﴿بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ﴾</span>', html)
+        self.assertIn("<em>(সূরা আল-ফাতিহা: ১)</em></blockquote>", html)
+
+    def test_escapes_html_and_decodes_turath_entities(self) -> None:
+        html = render_blocks("A <script>alert(1)</script> &quot;quote&quot;")
+        self.assertNotIn("<script>", html)
+        self.assertIn("&lt;script&gt;", html)
+        self.assertIn("&quot;quote&quot;", html)
+
+    def test_glued_heading_not_split(self) -> None:
+        # Turath quirk: a ## glued immediately to the previous line is highlighted text, not a section heading
+        text = "حدثنا فلان قال:\n## إنما الأعمال بالنيات"
+        html = render_blocks(text)
+        self.assertNotIn("<h2>", html)
+        self.assertIn("<br>إنما الأعمال بالنيات", html)
+
+    def test_validate_bn_markdown(self) -> None:
+        self.assertEqual(validate_bn_markdown("## অধ্যায় ১\n\nসাধারণ অনুচ্ছেদ।", "test.md"), [])
+        self.assertTrue(validate_bn_markdown("---\ntitle: bad\n---\nText", "test.md"))
+        self.assertTrue(validate_bn_markdown("### Disallowed heading", "test.md"))
+        self.assertTrue(validate_bn_markdown("<div>raw html</div>", "test.md"))
+        self.assertTrue(validate_bn_markdown("Here is the translation:\n\nবাংলা পাঠ", "test.md"))
+
+
+if __name__ == "__main__":
+    unittest.main()

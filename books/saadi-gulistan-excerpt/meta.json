@@ -1,0 +1,14 @@
+{
+  "id": "saadi-gulistan-excerpt",
+  "source_type": "text",
+  "lang": "fa",
+  "dir": "rtl",
+  "name": "گزیدهٔ گلستان",
+  "author": "سعدی شیرازی",
+  "source_url": "",
+  "printed_pages": [1, 2],
+  "headings": [
+    {"title": "حکایت اول: بنی‌آدم اعضای یکدیگرند", "level": 1, "page": 1},
+    {"title": "حکایت دوم: زبانِ خاموش و دلِ آگاه", "level": 1, "page": 2}
+  ]
+}

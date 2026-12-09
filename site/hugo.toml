@@ -1,0 +1,13 @@
+baseURL = "/"
+locale = "bn"
+title = "পাঠাগার"
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[params]
+  siteName = "পাঠাগার"
+  tagline = "আরবি, উর্দু, ফারসি, ফরাসি, ইংরেজিসহ নানা ভাষার নির্বাচিত বইয়ের প্রাঞ্জল বাংলা অনুবাদ — ব্যক্তিগত অধ্যয়ন ও সবার সাথে শেয়ার করার জন্য।"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true

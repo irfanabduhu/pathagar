@@ -1,0 +1,34 @@
+{{ define "crumb" }}
+  <span class="sep">›</span><h1 class="booktitle"><a href="{{ .Params.book.url | relURL }}">{{ .Params.book.title_bn }}</a></h1>
+{{ end }}
+
+{{ define "main" }}
+  {{ $b := .Params.book }}
+  <div class="pagehead">
+    <p class="meta">
+      অধ্যায় {{ .Params.chapter_no_bn }}/{{ .Params.chapter_total_bn }} · পৃষ্ঠা {{ .Params.page_range }} ·
+      <a href="{{ .Params.first_page_url | relURL }}">পৃষ্ঠা ধরে পড়ুন</a> ·
+      {{ partial "src-toggle.html" $b }}
+    </p>
+    {{ partial "pager.html" (dict "pager" .Params.pager "compact" true) }}
+  </div>
+  <div class="progress" aria-hidden="true"><span style="width:{{ .Params.progress_pct }}%"></span></div>
+  {{ partial "disclaimer.html" (dict "compact" true) }}
+  {{ if .Params.show_ch_title }}<h2 class="chtitle">{{ .Params.chapter_title }}</h2>{{ end }}
+
+  {{ range .Params.segments }}
+    <div class="segment">
+      <a class="pmark" id="p-{{ .page }}" href="{{ .page_url | relURL }}" title="এই পৃষ্ঠা আলাদাভাবে দেখুন">{{ .mark_label }}</a>
+      <div class="cols">
+        <section class="text" lang="bn">
+          {{ if .bn_html }}{{ .bn_html | safeHTML }}{{ else }}<p class="missing">এই অংশের অনুবাদ এখনো হয়নি।</p>{{ end }}
+        </section>
+        <section class="text src-col src-{{ $b.lang_script }}" lang="{{ $b.lang }}" dir="{{ $b.lang_dir }}">
+          {{ .src_html | safeHTML }}
+        </section>
+      </div>
+    </div>
+  {{ end }}
+
+  {{ partial "pager.html" (dict "pager" .Params.pager "compact" false) }}
+{{ end }}

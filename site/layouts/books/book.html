@@ -1,0 +1,52 @@
+{{ define "crumb" }}
+  <span class="sep">›</span><span class="booktitle">{{ .Params.book.title_bn }}</span>
+{{ end }}
+
+{{ define "main" }}
+  {{ $b := .Params.book }}
+  <div class="narrow">
+    <h1>{{ $b.title_bn }}</h1>
+    <p class="src-{{ $b.lang_script }} src-small" lang="{{ $b.lang }}" dir="{{ $b.lang_dir }}">{{ $b.name }}{{ if $b.author }} — {{ $b.author }}{{ end }}</p>
+    {{ if $b.author_bn }}<p>{{ $b.author_bn }}</p>{{ end }}
+    {{ if $b.note_bn }}<p class="note">{{ $b.note_bn }}</p>{{ end }}
+    {{ partial "disclaimer.html" (dict "compact" false) }}
+    <p class="note">
+      মূল ভাষা: {{ $b.lang_name_bn }} · উৎস:
+      {{ if .Params.source_href }}<a href="{{ .Params.source_href }}" target="_blank" rel="noopener">{{ .Params.source_label }}</a>{{ else }}{{ .Params.source_label }}{{ end }}
+      {{ if $b.category }} · বিভাগ: {{ $b.category }}{{ end }}
+      {{ if not $b.complete }} · অনুবাদ চলছে: {{ $b.translated_count_bn }}/{{ $b.total_bn }} পৃষ্ঠা{{ end }}
+    </p>
+    <p class="actions">
+      <a id="resume" class="btn primary" data-book="{{ $b.id }}" hidden href="#">আগের জায়গা থেকে পড়ুন → <small></small></a>
+      {{ if .Params.first_chapter_url }}
+        <a class="btn" href="{{ .Params.first_chapter_url | relURL }}">শুরু থেকে পড়ুন</a>
+      {{ end }}
+    </p>
+    <h2>সূচিপত্র</h2>
+    <ol class="toc">
+      {{ range .Params.toc }}
+        <li>
+          <a href="{{ .url | relURL }}" class="chlink">
+            <span class="num">{{ .no_bn }}.</span>
+            <span class="titles">
+              {{ if .title_bn }}
+                <span>{{ .title_bn }}</span>
+                <span class="src-{{ $b.lang_script }} src-small" lang="{{ $b.lang }}" dir="{{ $b.lang_dir }}">{{ .title_src }}</span>
+              {{ else }}
+                <span class="src-{{ $b.lang_script }}" lang="{{ $b.lang }}" dir="{{ $b.lang_dir }}">{{ .title_src }}</span>
+              {{ end }}
+            </span>
+            <span class="status">{{ .status }}</span>
+          </a>
+          {{ if .subs }}
+            <ul>
+              {{ range .subs }}
+                <li><a href="{{ .url | relURL }}">{{ if .title_bn }}{{ .title_bn }}{{ else }}<span class="src-{{ $b.lang_script }} src-small" lang="{{ $b.lang }}" dir="{{ $b.lang_dir }}">{{ .title_src }}</span>{{ end }}</a></li>
+              {{ end }}
+            </ul>
+          {{ end }}
+        </li>
+      {{ end }}
+    </ol>
+  </div>
+{{ end }}

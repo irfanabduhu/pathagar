@@ -1,0 +1,62 @@
+{{ define "main" }}
+  {{ $lib := hugo.Data.library }}
+  <h1>{{ .Site.Params.siteName }}</h1>
+  <p>{{ .Site.Params.tagline }}</p>
+  {{ partial "disclaimer.html" (dict "compact" false) }}
+
+  <form id="search" class="search" role="search" action="{{ "" | relURL }}" data-pagefind-path="{{ "pagefind/pagefind.js" | relURL }}">
+    <label for="q">সব বইয়ে খুঁজুন</label>
+    <input id="q" type="search" placeholder="যেকোনো বাংলা শব্দ বা বিষয় লিখে খুঁজুন…" autocomplete="off" />
+    <p id="search-status" class="note" aria-live="polite"></p>
+    <ol id="search-results" class="results"></ol>
+  </form>
+
+  <section id="continue" hidden>
+    <h2>পড়া চালিয়ে যান</h2>
+    <ul class="books"></ul>
+  </section>
+
+  {{ if $lib.recent }}
+  <h2>নতুন যোগ হয়েছে</h2>
+  <ul class="books">
+    {{ range $lib.recent }}
+      <li>
+        <a href="{{ .url | relURL }}">{{ .title_bn }}</a>
+        <span class="tag">{{ .lang_name_bn }}</span>
+        {{ if .author_bn }}<small class="note"> — {{ .author_bn }}</small>{{ end }}
+        {{ if .progress_label }}<span class="tag progress-tag">{{ .progress_label }}</span>{{ end }}
+      </li>
+    {{ end }}
+  </ul>
+  {{ end }}
+
+  <h2>লেখক অনুযায়ী সব বই <small class="note">({{ $lib.total_books_bn }})</small></h2>
+  {{ if gt (len $lib.languages) 1 }}
+  <div class="filters" role="group" aria-label="ভাষা অনুযায়ী ফিল্টার">
+    <button type="button" class="pill active" data-lang="all">সব ভাষা</button>
+    {{ range $lib.languages }}
+      <button type="button" class="pill" data-lang="{{ .code }}">{{ .name_bn }}</button>
+    {{ end }}
+  </div>
+  {{ end }}
+
+  {{ range $lib.by_author }}
+    <section class="author">
+      <h3>{{ .author }} <small class="note">({{ .count_bn }})</small></h3>
+      <ul class="books">
+        {{ range .books }}
+          <li data-lang="{{ .lang }}">
+            <a href="{{ .url | relURL }}" data-book="{{ .id }}">{{ .title_bn }}</a>
+            <span class="tag">{{ .lang_name_bn }}</span>
+            <span class="src-{{ .lang_script }} src-small" lang="{{ .lang }}" dir="{{ .lang_dir }}">({{ .name }})</span>
+            {{ if .progress_label }}<span class="tag progress-tag">{{ .progress_label }}</span>{{ end }}
+          </li>
+        {{ end }}
+      </ul>
+    </section>
+  {{ end }}
+{{ end }}
+
+{{ define "scripts" }}
+  <script src="{{ "js/home.js" | relURL }}" defer></script>
+{{ end }}

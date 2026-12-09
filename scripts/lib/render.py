@@ -1,0 +1,83 @@
+"""Safe renderer and validator for pathagar's controlled Markdown subset.
+
+Supported syntax:
+- Blank-line separated paragraphs
+- `## ` headings (rendered as <h2>)
+- `> ` blockquotes (Arabic/Urdu/Farsi/Quranic/dua lines inside blockquotes are styled RTL)
+- `**bold**` and `*italic*`
+"""
+
+from __future__ import annotations
+
+import html
+import re
+
+DECODE_ENTITIES = {"quot": '"', "lt": "<", "gt": ">", "amp": "&"}
+ENTITY_RE = re.compile(r"&(quot|lt|gt|amp);")
+GLUED_HEADING_RE = re.compile(r"([^\n])\n#{1,6}[ \t]+")
+HEADING_LINE_RE = re.compile(r"^#{1,6}\s.*$", re.M)
+HEADING_BLOCK_RE = re.compile(r"^#{1,6}\s+([\s\S]*)$")
+RTL_LINE_RE = re.compile(r"^([\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF«].*)$", re.M)
+BOLD_RE = re.compile(r"\*\*(.+?)\*\*")
+ITALIC_RE = re.compile(r"\*(.+?)\*")
+
+# Validation patterns for bn/*.md
+DISALLOWED_HEADING_RE = re.compile(r"^(?:#|###+)\s+", re.M)
+FRONTMATTER_RE = re.compile(r"^\s*---\s*$", re.M)
+HTML_TAG_RE = re.compile(r"</?(?:div|span|p|br|table|tr|td|script|style|a|img|h[1-6])\b", re.I)
+PREAMBLE_RE = re.compile(r"^(?:here is the translation|translation:|নিচে অনুবাদ|অনুবাদ:)", re.I)
+
+
+def _decode_basic(text: str) -> str:
+    return ENTITY_RE.sub(lambda m: DECODE_ENTITIES[m.group(1)], text)
+
+
+def render_blocks(text: str) -> str:
+    if not text or not text.strip():
+        return ""
+    # A heading glued directly to the preceding line (no blank line) is highlighted text (Turath quirk), not a heading.
+    cleaned = GLUED_HEADING_RE.sub(r"\1\n", text)
+    cleaned = HEADING_LINE_RE.sub(lambda m: f"\n\n{m.group(0)}\n\n", cleaned)
+    blocks = [b.strip() for b in re.split(r"\n\s*\n", cleaned.strip()) if b.strip()]
+
+    rendered: list[str] = []
+    for block in blocks:
+        tag = "p"
+        body = block
+        m = HEADING_BLOCK_RE.match(block)
+        if m:
+            tag = "h2"
+            body = re.sub(r"^\*\*(.*)\*\*$", r"\1", m.group(1).strip())
+        elif block.startswith(">"):
+            tag = "blockquote"
+            body = re.sub(r"^>[ \t]?", "", block, flags=re.M)
+
+        body = html.escape(_decode_basic(body), quote=True)
+        if tag == "blockquote":
+            body = RTL_LINE_RE.sub(
+                r'<span class="rtl-quote" dir="rtl">\1</span>',
+                body,
+            )
+            body = body.replace("</span>\n", "</span>")
+        body = body.replace("\n", "<br>")
+        body = BOLD_RE.sub(r"<strong>\1</strong>", body)
+        body = ITALIC_RE.sub(r"<em>\1</em>", body)
+        rendered.append(f"<{tag}>{body}</{tag}>")
+    return "\n".join(rendered)
+
+
+def validate_bn_markdown(text: str, path_label: str) -> list[str]:
+    """Return a list of validation error messages for a Bangla translation file."""
+    errors: list[str] = []
+    stripped = text.strip()
+    if not stripped:
+        return errors
+    if stripped.startswith("---\n") or FRONTMATTER_RE.match(stripped):
+        errors.append(f"{path_label}: contains YAML front-matter ('---'), which is not allowed in bn/*.md")
+    if DISALLOWED_HEADING_RE.search(stripped):
+        errors.append(f"{path_label}: only '##' headings are allowed (found '#' or '###+')")
+    if HTML_TAG_RE.search(stripped):
+        errors.append(f"{path_label}: raw HTML tags are not allowed in bn/*.md")
+    if PREAMBLE_RE.match(stripped):
+        errors.append(f"{path_label}: starts with a translator preamble; remove introductory meta-text")
+    return errors
