@@ -293,3 +293,34 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | سطحی علم / عمیق علم | ভাসা-ভাসা (সাতহি) জ্ঞান / গভীর (আমিক) জ্ঞান | Use short `ই` in `আমিক` |
 | راسخ العلم | গভীর জ্ঞানের অধিকারী (রাসিখুল ইলম) | Firmly grounded scholar |
 | ملازمتِ شیخ | শায়খের সাহচর্য ও সান্নিধ্য (মুলাযামাতে শায়খ) | Close apprenticeship to scholars |
+| حضرت ابو بکر صدیق رضی اللہ عنہ | হযরত আবু বকর সিদ্দিক ﵁ | Follow source honorifics strictly |
+| حضرت حنظلہ | হযরত হানযালা | Companion (follow source honorifics strictly) |
+| حضرت لقمان | হযরত লুকমান | Luqman al-Hakim |
+| سفیان ثوری رحمہ اللہ | সুফিয়ান সাওরি ﵀ | Sufyan al-Thawri (follow source honorifics strictly) |
+| معمر رحمہ اللہ | মা'মার ﵀ | Ma'mar ibn Rashid (use apostrophe for `ع` to avoid Bangla homograph `মামার`) |
+| حبیب بن ابی ثابت رحمہ اللہ | হাবিব ইবনে আবি সাবিত ﵀ | Tabi'i (follow source honorifics strictly) |
+| ابنِ وہب | ইবনে ওয়াহব | Abdullah ibn Wahb |
+| حضرت طاؤس | হযরত তাউস | Tawus ibn Kaysan |
+| ایوب | আইয়ুব | Ayyub al-Sakhtiyani |
+| موافقاتِ عمر رضی اللہ عنہ | মুওয়াফাকাতে উমর ﵁ | Instances where revelation accorded with Umar ﵁ |
+| حکمت | হিকমত (প্রজ্ঞা) | Wisdom (distinct from `فہم` = বোধ/উপলব্ধি) |
+| وہبی / کسبی | আল্লাহ-প্রদত্ত (ওয়াহবি) / ব্যক্তিগত চেষ্টা-সাধনালব্ধ (কসবি) | Divinely bestowed vs acquired |
+| اشراقیین / اشراقِ نوری | ইশরাকি (আলোকবাদী) দার্শনিকগণ / ইশরাকে নূরি (নূরের উদ্ভাসন) | Illuminationist philosophers |
+| قاعدۂ بغدادی | *কায়দায়ে বাগদাদি* | Arabic primer |
+| مقاصدِ شریعت | শরিয়তের মূল লক্ষ্যসমূহ (মাকাসিদে শরিয়ত) | Higher objectives of the Shari'ah |
+| علماءِ سوء | উলামায়ে সূ (অসৎ আলেম) | Corrupt/evil scholars |
+| حال و قال | অবস্থা ও কথা (হাল ও কাল) | Inner state and speech |
+| اتباعِ ہویٰ / اتباعِ ہدیٰ | প্রবৃত্তির অনুসরণ (ইত্তিবায়ে হাওয়া) / হেদায়াতের অনুসরণ (ইত্তিবায়ে হুদা) | Core contrast in Cause 2 |
+| اہلِ ہویٰ / اصحابِ ہویٰ / ہویٰ پرست | প্রবৃত্তির অনুসারী (আহলে হাওয়া / আসহাবে হাওয়া) / প্রবৃত্তিপূজারি (হাওয়া-পরস্ত) | Distinguish `اصحابِ ہویٰ` from `ہویٰ پرست` |
+| معجزہ | মুজিযা | Prophetic miracle |
+| عالمِ علوی / عالمِ سفلی | ঊর্ধ্বজগৎ (আলামে উলউই) / নিম্নজগৎ (আলামে সুফলি) | Upper vs lower cosmic realms |
+| دستور العمل | জীবনবিধান (দস্তুরুল আমল) | Code of life / constitution |
+| صاحبِ شریعت | শরিয়তের ধারক-বাহক | Refers to the Prophet ﷺ (avoid `শরিয়ত-প্রণেতা`) |
+| جبر و قدر | জবর ও কদর (তাকদির ও মানুষের কর্মস্বাধীনতা) | Predestination & human agency debates |
+| مشاجراتِ صحابہ | মুশাজারাতে সাহাবা (সাহাবিদের মধ্যকার পারস্পরিক সংঘাত-বিবাদ) | Historical disputes among Companions |
+| حشرِ اجسام | শারীরিক পুনরুত্থান (হাশরে আজসাম) | Bodily resurrection |
+| میزانِ اعمال | আমলের পাল্লা (মিযানে আমাল) | Scale of deeds |
+| رؤیۃِ باری تعالیٰ | আল্লাহ তাআলার দর্শন (রু'ইয়াতে বারি তাআলা) | Beatific vision of Allah |
+| تسلیم نما انکار | স্বীকৃতির আড়ালে অস্বীকার (তাসলিম-নুমা ইনকার) | Nominal acceptance that masks denial |
+| غیر منصوص جزئیات | যেসব শাখাগত বিষয়ে সরাসরি নস নেই (গাইরে মানসুস জুযইয়্যাত) | Non-explicit subsidiary rulings |
+| آیاتِ آفاقی و انفسی | মহাজাগতিক ও আত্মিক নিদর্শনাবলি (আয়াতে আফাকি ও আনফুসি) | Cosmic and inner signs of Allah |
