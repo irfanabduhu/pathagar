@@ -8,7 +8,7 @@ Tracks active and queued books for **পাঠাগার (pathagar)**.
    - Source: https://archive.org/details/Tarjuman-us-Sunnah-4Volumes-ByShaykhBadr-e-AalamMeerathir.a
    - Folders: `books/tarjumanus-sunnah-v1/` (609 pp), `v2` (513 pp), `v3` (625 pp), `v4` (553 pp)
    - Style: `islamic`
-   - Status: Volume 1 **complete Muqaddimah** (pp. 9–272, all 13 introductory chapters) and **Main Book Part 1: `کتاب التوحید` Part 1** (pp. 273–287, Hadiths 1–13: Fitrah, Waswasah, Ism-e-A'zam & Asma al-Husna) complete and published; continuing `کتاب التوحید` (p. 288 onwards)
+   - Status: Volume 1 **complete Muqaddimah** (pp. 9–272, all 13 introductory chapters) and **Main Book `کتاب التوحید` Parts 1–2** (pp. 273–307, Hadiths 1–35: Fitrah, Waswasah, Ism-e-A'zam, 99 Names & Concept of God in Islam, Divine Majesty & Perfection, Tanzihi Attributes, and Vastness of Allah's Mercy opening) complete and published; continuing `کتاب التوحید` (p. 308 onwards)
 
 ## Queued
 
