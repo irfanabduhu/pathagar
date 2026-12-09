@@ -8,7 +8,7 @@ Tracks active and queued books for **পাঠাগার (pathagar)**.
    - Source: https://archive.org/details/Tarjuman-us-Sunnah-4Volumes-ByShaykhBadr-e-AalamMeerathir.a
    - Folders: `books/tarjumanus-sunnah-v1/` (609 pp), `v2` (513 pp), `v3` (625 pp), `v4` (553 pp)
    - Style: `islamic`
-   - Status: Volume 1 Preface (pp. 9–20), Chapter 2 (`حدیثِ افتراقِ امت`, pp. 21–28), and Chapter 3 (`حدیث کی صحت پر معنوی قرائن`, pp. 28–31) complete and published; Chapters 4 & 5 underway in parallel
+   - Status: Volume 1 Preface (pp. 9–20), Chapter 2 (`حدیثِ افتراقِ امت`, pp. 21–28), Chapter 3 (`حدیث کی صحت پر معنوی قرائن`, pp. 28–31), Chapter 4 (`لفظِ اختلاف کی توضیح`, pp. 32–40), and Chapter 5 Part 1 (`اسبابِ اختلاف و تفرق`, pp. 40–47) complete and published; next up: Chapter 5 continuation (pp. 48–67)
 
 ## Queued
 

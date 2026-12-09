@@ -265,3 +265,31 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | اعلیٰ علیین / اسفل السافلین | আ'লা ইল্লিয়্যিন / আসফালা সাফিলিন | Highest heights / lowest of the low |
 | تتمہ | পরিপূরক অংশ (তাতিম্মা) | Supplement / continuation |
 | حدیثِ افتراق | ইফতিরাকের হাদিস | Hadith of the splitting of the Ummah |
+| قرآن | কুরআন | Standardize on `কুরআন` (never `কোরআন`) |
+| حافظ ابنِ عبد البر رحمہ اللہ | হাফেজ ইবনে আবদুল বার ﵀ | Follow source honorifics strictly |
+| جامع بیان العلم | *জামে বায়ানিল ইলম* | Ibn Abd al-Barr |
+| نسائی | *নাসায়ি* | Sunan an-Nasa'i |
+| حضرت ابنِ عباس رضی اللہ عنہ | হযরত ইবনে আব্বাস ﵁ | Companion |
+| حضرت عائشہ رضی اللہ عنہا | হযরত আয়েশা ﵂ | Mother of the Believers |
+| حضرت عمر رضی اللہ عنہ / عمر فاروق رضی اللہ عنہ | হযরত উমর ﵁ / উমর ফারুক ﵁ | Companion |
+| عثمان غنی رضی اللہ عنہ | উসমান গনি ﵁ | Companion |
+| امام اوزاعی | ইমাম আওযায়ি | Classical jurist |
+| عامر شعبی | আমের শাবি | Tabi'i jurist |
+| ابنِ مبارک | ইবনুল মুবারক | Abdullah ibn al-Mubarak |
+| امام مالک / امام ربیعہ | ইমাম মালেক / ইমাম রাবিয়াহ | Madinan jurists |
+| محمد بن سیرین رحمہ اللہ | মুহাম্মদ ইবনে সিরিন ﵀ | Tabi'i |
+| حضرت حسن رحمہ اللہ | হযরত হাসান ﵀ | Hasan al-Basri |
+| محقق دمیاطی | মুহাক্কিক দিময়াতি | Annotator of *al-Muwafaqat* |
+| مرجئہ / اہلِ سنت | মুরজিয়া / আহলে সুন্নাত | Theological schools |
+| مجوسیہ | মাজুসি ধর্ম (অগ্নিপূজকতা) | Zoroastrianism |
+| عذابِ استیصال | আজাবে ইসতিসাল (সমূলে ধ্বংসকারী আজাব) | Use `আজাব` consistently |
+| افتراقِ مذموم | নিন্দনীয় বিভক্তি (ইফতিরাকে মাযমুম) | Blameworthy sectarianism |
+| عالمِ تکوین | সৃষ্টির মহাজাগতিক বিধান (আলামে তাকওয়িন) | Cosmic/creative order |
+| ردّ الی اللہ والرسول | বিষয়টি আল্লাহ ও রাসূলের কাছে ফিরিয়ে দেওয়া (রদ্দ ইলাল্লাহি ওয়ার-রাসূল) | Always transitive |
+| تقشف | শুষ্ক কৃচ্ছ্রতা ও রুক্ষ কঠোরতা (তাকাশশুফ) | Austere/harsh rigidity |
+| قرآن خواں / قرآن داں | কুরআন-পাঠক (কুরআন-খোয়ান) / কুরআন-বোদ্ধা (কুরআন-দান) | Reciter vs understander |
+| صلحِ حدیبیہ | হুদাইবিয়ার সন্ধি | Treaty of Hudaybiyyah |
+| طول و عرض / عمق / رسوخ | ব্যাপ্তি ও বিস্তার (তুল ও আরয) / গভীরতা (উমক) / দৃঢ়তা (রুসুখ) | Depth vs breadth of knowledge |
+| سطحی علم / عمیق علم | ভাসা-ভাসা (সাতহি) জ্ঞান / গভীর (আমিক) জ্ঞান | Use short `ই` in `আমিক` |
+| راسخ العلم | গভীর জ্ঞানের অধিকারী (রাসিখুল ইলম) | Firmly grounded scholar |
+| ملازمتِ شیخ | শায়খের সাহচর্য ও সান্নিধ্য (মুলাযামাতে শায়খ) | Close apprenticeship to scholars |
