@@ -502,3 +502,43 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | حکماً مرفوع | বিধানগতভাবে মারফু (হুকমান মারফু) | Hadith terminology |
 | مجروح | ত্রুটিযুক্ত (মাজরূহ) | Impugned narrator |
 | خبر واحد | খবরে ওয়াহিদ | Solitary narration (singular of `اخبارِ آحاد`) |
+| ابو عبیدہ رضی اللہ عنہ | আবু উবাইদাহ ﵁ | Companion (Abu Ubaydah ibn al-Jarrah; follow source honorifics strictly) |
+| ابو طلحہ | আবু তালহা | Companion (Abu Talhah al-Ansari) |
+| عمرو بن سلیم زرقی | আমর ইবনে সুলাইম যুরাকি | Tabi'i narrator |
+| یزید بن شیبان | ইয়াযিদ ইবনে শাইবান | Narrator |
+| قیس بن عاصم / زبرقان بن بدر | কাইস ইবনে আসিম / যিবরিকান ইবনে বদর | Companions |
+| ابن سعید بن العاص (ابان بن سعید) | ইবনে সাঈদ ইবনুল আস (আবান ইবনে সাঈদ) | Companion envoy |
+| ابو سعید خدری | আবু সাঈদ খুদরি | Companion |
+| عطاء | আতা | Tabi'i jurist (Ata ibn Abi Rabah) |
+| وہب بن منبہ | ওয়াহব ইবনে মুনাব্বিহ | Yemeni Tabi'i scholar |
+| اسود / علقمہ | আসওয়াদ / আলকামাহ | Kufan Tabi'i jurists |
+| محمد بن المنکدر | মুহাম্মদ ইবনুল মুনকাদির | Tabi'i scholar |
+| حافظ عراقی | হাফেজ ইরাকি | Zayn al-Din al-'Iraqi (*Nukat 'ala Ibn al-Salah*) |
+| حضرت ابو موسیٰ رضی اللہ عنہ | হযরত আবু মুসা ﵁ | Companion Abu Musa al-Ash'ari (follow source honorifics strictly) |
+| ابنِ جریج | ইবনে জুরাইজ | Makkan jurist/muhaddith |
+| امام راغب اصفہانی | ইমাম রাগিব ইস্পাহানি | Al-Raghib al-Isfahani |
+| عقبہ بن عامر | উকবা ইবনে আমের | Companion |
+| مہلب | মুহাল্লাব | Al-Muhallab ibn Abi Sufrah |
+| حارث بن اسد محاسبی | হারিস ইবনে আসাদ আল-মুহাসিবি | Early scholar |
+| حسین بن علی الکرابیسی | হুসাইন ইবনে আলি আল-কারাবিসি | Early scholar |
+| ابو سلیمان / ابن خویز منداد | আবু সুলাইমান / ইবনে খুওয়াইয মানদাদ | Classical jurists |
+| بستانی / ارسطو / محقق ابنِ خلدون | বুস্তানি / অ্যারিস্টটল / গবেষক ইবনে খালদুন | Scholars cited in Ch 12 opening |
+| شرح نخبۃ الفکر | *শারহু নুখবাতিল ফিকার* | Ibn Hajar's commentary on *Nukhbat al-Fikar* |
+| دائرۃ المعارف | *দায়িরাতুল মাআরিফ* | Butrus al-Bustani's encyclopedia |
+| ظن / ظنیات / مفیدِ ظن | যান্ন / যান্নিয়্যাত / মুফিদে যান্ন | Standardize `যান্ন` & `যান্নিয়্যাত` across volume |
+| تدوینِ حدیث | হাদিস সংকলন (তাদবিনে হাদিস) | Codification of hadith |
+| تحویلِ قبلہ | কিবলা পরিবর্তন (তাহবিলে কিবলা) | Change of Qiblah |
+| حدِ قذف / رجم | হদ্দে কাযফ (ব্যভিচারের মিথ্যা অপবাদের শরয়ি শাস্তি) / রজম (পাথর নিক্ষেপে মৃত্যুদণ্ড) | Standardize `হদ্দে কাযফ` across volume |
+| تکلف / متکلفین | তাকাল্লুফ (কষ্টকল্পনা) / মুতাকাল্লিফিন | Usul/Quranic terms (Q 38:86) |
+| جانبِ راجح و مرجوح | প্রবল দিক (জানিবে রাজিহ) ও দুর্বল দিক (মারজুহ) | Epistemological terms |
+| قطعی الثبوت / قطعی الدلالۃ | কাতয়িউস সুবুত / কাতয়িউদ দালালাহ | Definitive transmission vs indication |
+| وہم | ওয়াহম (ক্ষীণ অনুমান) | Weak supposition (<50%, distinct from `شک`) |
+| جہلِ مرکب | জাহলে মুরাক্কাব (ভুলকে সঠিক ভাবার দ্বিগুণ অজ্ঞতা) | Compound ignorance |
+| معارضہ / استقراء | বিরোধ (মুআরাযাহ) / সামগ্রিক অনুসন্ধান (ইসতিকরা) | Usul al-fiqh terms |
+| علمِ بدیہی / علمِ نظری | স্বতঃসিদ্ধ জ্ঞান (ইলমে বাদিহি) / চিন্তা-গবেষণালব্ধ জ্ঞান (ইলমে নযরি) | Epistemological distinction |
+| امرِ محسوس / غیر محسوس / امرِ معقول | ইন্দ্রিয়গ্রাহ্য (আমরে মাহসুস) / অ-ইন্দ্রিয়গ্রাহ্য (গাইরে মাহসুস) / বুদ্ধিগত (আমরে মা'কুল) | Sensory vs non-sensory/intelligible |
+| تواتر لفظی / تواتر معنوی | শাব্দিক তাওয়াতুর (তাওয়াতুরে লাফযি) / অর্থগত তাওয়াতুর (তাওয়াতুরে মা'নাবি) | Verbal vs thematic *tawatur* |
+| مغیبات | গায়েবি বিষয়সমূহ (মুগাইয়্যাবাত) | Passive participle `مُغَيَّبَات` |
+| متابعت و شواہد | মুতাবাআত ও শাওয়াহিদ (সমান্তরাল ও সমর্থনসূচক সূত্র) | Hadith corroboration terms |
+| فنِ درایت / نقد و تبصرہ | দিরায়াতশাস্ত্র / সমালোচনা ও পর্যালোচনা (নকদ ও তাবসিরা) | Use `তাবসিরা` (`تَبْصِرَة`) |
+| فلسفۂ تاریخ / علمِ عمرانیات | ইতিহাসের দর্শন (ফালসাফায়ে তারিখ) / সমাজবিজ্ঞান (ইলমে উমরানিয়াত) | Use `উমরানিয়াত` (`عِلْمُ الْعُمْرَان`) |
