@@ -591,3 +591,73 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | مغالطہ | অপযুক্তি / বিভ্রান্তি (মুগালাতাহ) | Fallacy / sophistry |
 | قدرِ مشترک | অভিন্ন মৌল-অংশ (কদরে মুশতারাক) | Shared common core |
 | حقیقت و مجاز / استعارہ و کنایہ | হাকিকত ও মাজায / ইসতিআরা (রূপক) ও কিনায়া | Literal/figurative speech terms |
+| امام اعظم | ইমামে আযম | Title of Imam Abu Hanifa (never `ইমাম আযম`) |
+| نعمان | নুমান | Imam Abu Hanifa's given name (standardize without apostrophe across volume) |
+| ابو عمر / ابو عمرو (ابن عبد البر) | আবু উমর (ইবনে আবদুল বার) | Kunyah of Ibn Abd al-Barr (print sometimes writes `ابو عمرو`) |
+| ابنِ خلکان | ইবনে খাল্লিকান | Historian Ibn Khallikan (*Wafayat al-A'yan*) |
+| ابن ابی دؤاد | ইবনে আবি দুআদ | Mu'tazili qadi Ahmad ibn Abi Du'ad (Urdu print sometimes writes `ابن ابی داؤد`) |
+| مندل | মিনদাল | Mindal ibn Ali al-'Anazi (with kasrah on mim, not `মানদাল`) |
+| فضل بن موسیٰ | ফযল ইবনে মুসা | Al-Fadl ibn Musa al-Sinani |
+| نضر بن محمد | নযর ইবনে মুহাম্মদ | Nadr ibn Muhammad |
+| ابو الخطاب | আবুল খাত্তাব | Kunyah of Qatadah |
+| عبد اللہ ابنِ داؤد | আবদুল্লাহ ইবনে দাউদ | Abdullah ibn Dawud al-Khuraybi |
+| ابو المحاسن شافعی | আবুল মাহাসিন শাফেয়ি | Al-Salihi al-Shafi'i (*'Uqud al-Juman*) |
+| حسن بن عمارہ | হাসান ইবনে উমারাহ | Kufan scholar |
+| قاضی شریک | কাজি শারিক | Qadi Sharik ibn Abdullah al-Nakha'i |
+| جعفر بن الحسن | জাফর ইবনুল হাসান | Shaykh of Ibn Abd al-Barr |
+| لیث بن سعد | লাইস ইবনে সাদ | Egyptian jurist-muhaddith |
+| احمد بن صالح مصری | আহমদ ইবনে সালিহ মিসরি | Egyptian hadith master |
+| نووی | নববি | Imam al-Nawawi |
+| وہب بن خالد / وہیب بن خالد | ওয়াহব ইবনে খালিদ | Narrator (printed `وہب` in source) |
+| خلف بن عمر | খালাফ ইবনে উমর | Narrator of the Madinah dream |
+| عبد الرحمن بن مہدی | আবদুর রহমান ইবনে মাহদি | Basran hadith master |
+| یافعی | ইয়াফেয়ি | Historian al-Yafi'i |
+| ہارون الرشید | হারুনুর রশিদ | Abbasid Caliph |
+| جعفر برمکی | জাফর বারমাকি | Abbasid vizier |
+| معن بن عیسیٰ | মা'ন ইবনে ঈসা | Student of Imam Malik |
+| مطرف بن عبد اللہ | মুতাররিফ ইবনে আবদুল্লাহ | Nephew/student of Imam Malik |
+| قعنبی | কা'নাবি | Student of Imam Malik |
+| دراوردی | দারাওয়ার্দি | Al-Darawardi |
+| ربیعہ بن ابی عبد الرحمن | রাবিয়াহ ইবনে আবি আবদুর রহমান | Rabi'at al-Ra'y |
+| ابنِ ہرمز | ইবনে হুরমুয | Teacher of Imam Malik |
+| مسلم بن خالد زنجی | মুসলিম ইবনে খালিদ আয-যানজি | Makkan teacher of Imam Shafi'i |
+| ربیع بن سلیمان مرادی | রাবি ইবনে সুলাইমান মুরাদি | Student of Imam Shafi'i |
+| عباس بن محمد دوری | আব্বাস ইবনে মুহাম্মদ দুরি | Muhaddith |
+| قتیبہ بن سعید | কুতাইবাহ ইবনে সাঈদ | Hadith master |
+| اسحاق بن راہویہ / اسحاق بن ابراہیم | ইসহাক ইবনে রাহওয়াইহ / ইসহাক ইবনে ইবরাহিম | Hadith master |
+| علی بن مدینی | আলি ইবনুল মাদিনি | Standardize `ইবনুল মাদিনি` across volume |
+| اسمعیل بن خلیل | ইসমাইল ইবনে খলিল | Scholar |
+| حنبل بن اسحاق | হাম্বল ইবনে ইসহাক | Nephew of Imam Ahmad |
+| ابو زرعہ رحمہ اللہ | আবু যুরআহ ﵀ | Abu Zur'ah al-Razi (follow source honorifics strictly) |
+| متوکل | মুতাওয়াক্কিল | Abbasid Caliph al-Mutawakkil |
+| ورکانی | ওয়ারকানি | Neighbor of Imam Ahmad |
+| احمد بن محمد کندی | আহমদ ইবনে মুহাম্মদ কিন্দি | Narrator of dream of Imam Ahmad |
+| فاطمہ بنت قیس | ফাতিমা বিনতে কাইস | Companion |
+| امام قاضی یعقوب ابو یوسف رحمہ اللہ | ইমাম কাজি ইয়াকুব আবু ইউসুফ ﵀ | Follow source honorifics strictly |
+| ہلال بن یحییٰ | হিলাল ইবনে ইয়াহইয়া | Hanafi jurist (Hilal al-Ra'y) |
+| علی بن جعد | আলি ইবনুল জা'দ | Hadith master |
+| بشر بن ولید | বিশর ইবনুল ওয়ালিদ | Student of Imam Abu Yusuf |
+| ماعز بن مالک | মায়িয ইবনে মালেক | Companion |
+| معروف کرخی رحمہ اللہ | মারুফ কারখি ﵀ | Follow source honorifics strictly |
+| ابنِ عماد حنبلی | ইবনুল ইমাদ হাম্বলি | Author of *Shadharat al-Dhahab* |
+| مؤطا / موطا | *মুয়াত্তা* | Imam Malik's *Muwatta'* |
+| طبقات الشافعیہ | *তাবাকাতুশ শাফেয়িয়্যাহ* | Taj al-Din al-Subki's biographical work |
+| تہذیب الاسماء | *তাহযিবুল আসমা* | Al-Nawawi's *Tahdhib al-Asma' wal-Lughat* |
+| بستان المحدثین | *বুস্তানুল মুহাদ্দিসিন* | Shah Abdul Aziz's biographical work |
+| شذرات الذہب | *শাযারাতুয যাহাব* | Ibn al-'Imad's biographical chronicle |
+| تذکرۃ الحفاظ / تذکرہ | *তাযকিরাতুল হুফফাজ* / *তাযকিরাহ* | Al-Dhahabi's biographical work |
+| شرح مہذب | *শারহুল মুহাযযাব* | Al-Nawawi's *al-Majmu' Sharh al-Muhadhdhab* |
+| ائمہ اربعہ | চার ইমাম (আইম্মায়ে আরবাআ) | The Four Imams |
+| امام دار الہجرت | ইমামে দারুল হিজরত | Epithet of Imam Malik |
+| اصح الاسانید | আসাহহুল আসানিদ | Most authentic chain of transmission |
+| مثلہ | মুসলাহ | Mutilation/disfigurement |
+| مہبطِ وحی | ওহি অবতীর্ণ হওয়ার স্থান (মাহবিতে ওহি) | Place of revelation's descent (Madinah) |
+| قرافہ صغریٰ / بابِ حرب | কারাফা সুগরা / বাবে হারব | Burial places of Imams Shafi'i & Ahmad |
+| خلقِ قرآن | খালকে কুরআন (কুরআন সৃষ্ট হওয়ার মতবাদ) | Mihnah controversy |
+| مبتوتہ | মাবতুতাহ (তিন তালাকপ্রাপ্ত) | Irrevocably divorced woman |
+| حسن لغیرہ | হাসান লি-গাইরিহি | Hadith strengthened by corroboration |
+| قاضی القضاۃ | কাজিউল কুযাত (প্রধান বিচারপতি) | Chief Justice |
+| محاکمہ | পর্যালোচনা ও বিচার-বিশ্লেষণ (মুহাকামা) | Critical adjudication |
+| اختلافِ مذاق | রুচি ও দৃষ্টিভঙ্গির পার্থক্য (ইখতিলাফে মাযাক) | Difference in scholarly temperament |
+| التقاء ختانین | ইলতিকায়ে খিতানাইন (কেবল লজ্জাস্থানের মিলন) | Fiqh term for ghusl |
+| اشارات، دلالات اور اقتضاء | ইশারাত, দালালাত ও ইকতিযা (ইঙ্গিত, অর্থনির্দেশ ও অনিবার্য দাবি) | Hanafi usul modes of textual indication |
