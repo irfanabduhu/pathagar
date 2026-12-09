@@ -11,6 +11,15 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | امام بخاری رحمہ اللہ | ইমাম বুখারি ﵀ | Use `﵀` glyph when in source |
 | حضرت شاہ ولی اللہ | হযরত শাহ ওয়ালিউল্লাহ | Follow source honorifics strictly |
 | امام احمد | ইমাম আহমদ | Follow source honorifics strictly |
+| علامہ ذہبی | আল্লামা যাহাবি | Follow source honorifics strictly |
+| شیخ علی متقی ہندی | শায়খ আলি মুত্তাকি হিন্দি | Compiler of *Kanz al-Ummal* / *Muntakhab Kanz al-Ummal* |
+| شیخ تاج الدین سبکی | শায়খ তাজুদ্দিন সুবকি | Author of *Tabaqat al-Kubra* |
+| حافظ ابنِ قیم | হাফেজ ইবনুল কাইয়িম | Follow source honorifics strictly |
+| حافظ ابنِ حجر رحمہ اللہ | হাফেজ ইবনে হাজার ﵀ | Follow source honorifics strictly |
+| حافظ ابنِ تیمیہ رحمہ اللہ | হাফেজ ইবনে তাইমিয়া ﵀ | Follow source honorifics strictly |
+| حضرت استادِ مرحوم | হযরত মরহুম উস্তাদ | Author's teacher (Allama Anwar Shah Kashmiri) |
+| صاحبِ مشکوٰۃ | *মিশকাত*-প্রণেতা | Imam Wali al-Din al-Khatib al-Tabrizi |
+| محمد بدر عالم عفا اللہ عنہ | মুহাম্মদ বদরে আলম (আল্লাহ তাঁকে ক্ষমা করুন) | Author's signature form |
 
 ## Institutions
 
@@ -31,6 +40,21 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | آثار السنن | *আসারুস সুনান* | Allama Shawq Nimawi |
 | التاج | *আত-তাজ* | *At-Taj al-Jami' lil-Usul* (Egyptian compilation) |
 | مسندِ امام احمد | *মুসনাদে ইমাম আহমদ* | Musnad of Imam Ahmad ibn Hanbal |
+| مسندِ احمد | *মুসনাদে আহমদ* | Shorthand for *Musnad Imam Ahmad* (keep faithful to source) |
+| مستدرکِ حاکم | *মুসতাদরাকে হাকিম* | *Al-Mustadrak* by al-Hakim |
+| مجمع الزوائد | *মাজমাউয যাওয়ায়েদ* | *Majma' al-Zawa'id* by al-Haythami |
+| کنز العمال | *কানযুল উম্মাল* | *Kanz al-Ummal* |
+| منتخب کنز العمال | *মুনতাখাবে কানযুল উম্মাল* | *Muntakhab Kanz al-Ummal* by Shaykh Ali Muttaqi Hindi |
+| طبقاتِ کبریٰ | *তাবাকাতুল কুবরা* | *Tabaqat al-Shafi'iyyah al-Kubra* by Taj al-Din al-Subki |
+| اعلام الموقعین | *ইলামুল মুওয়াক্কিয়িন* | *I'lam al-Muwaqqi'in* by Ibn al-Qayyim |
+| صحیحین | সহিহাইন | Gloss `(সহিহ বুখারি ও সহিহ মুসলিম)` on first use |
+| ادب المفرد | *আদাবুল মুফরাদ* | *Al-Adab al-Mufrad* by Imam Bukhari |
+| الفتح الربانی | *আল-ফাতহুর রব্বানি* | *Al-Fath al-Rabbani* (topical arrangement of *Musnad Ahmad*) |
+| رسالہ خاتم النبیین | *খাতামুন নাবিয়্যিন* পুস্তিকা | Printed treatise on Khatm-e-Nubuwwat by author's teacher |
+| کتاب الایمان | *কিতাবুল ঈমান* | *Kitab al-Iman* by Ibn Taymiyyah (also chapter `কিতাবুল ঈমান` in *Tarjumanus Sunnah*) |
+| صحیح بخاری | *সহিহ বুখারি* | Use when source explicitly says `صحیح بخاری` |
+| مشکوٰۃ شریف | *মিশকাত শরিফ* | *Mishkat al-Masabih* |
+| مصابیح | *মাসাবিহ* | *Masabih al-Sunnah* by Imam al-Baghawi |
 
 ## Sects, Schools & Movements
 
@@ -80,3 +104,36 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | افراط و تفریط | বাড়াবাড়ি ও ছাড়াছাড়ি (ইফরাত ও তাফরিত) | Excess and negligence |
 | عدمِ تقلید | তাকলিদ-বর্জন (আদমে তাকলিদ) | Non-adherence to a madhhab |
 | افحام و اسکات | প্রতিপক্ষকে তর্কে নিরুত্তর ও পরাস্ত করা (ইফহাম ও ইসকাত) | Silencing an opponent in debate |
+| تبویب | অধ্যায়বিন্যাস (তাবওয়িব) | Topical chapter arrangement |
+| معیارِ صحت | বিশুদ্ধতার মানদণ্ড | Standard of authenticity |
+| ترتیبِ احادیث و عنوانات | হাদিস ও শিরোনামের বিন্যাস | Arrangement of hadiths and headings |
+| موضوع | মাওজু (জাল) | Fabricated hadith |
+| مرسل / مراسیل | মুরসাল / মুরসাল হাদিসসমূহ | Hadith missing the Companion link |
+| ثقہ راوی | বিশ্বস্ত (ছিকাহ) রাবি | Trustworthy narrator |
+| تائیدی طور پر | সমর্থনসূচক (তায়ীদি) হিসেবে | As corroborative/supporting evidence |
+| حجیتِ حدیث | হাদিসের প্রামাণিকতা (হুজ্জিয়্যাতে হাদিস) | Authority of hadith (consistent with `প্রামাণিকতা`) |
+| منکرینِ حدیث | হাদিস অস্বীকারকারী (মুনকিরিনে হাদিস) | Rejectors of hadith |
+| آثار و تعلیقاتِ ضعیفہ | জইফ আসার ও তালিকাত | Weak companion/successor reports and chainless citations |
+| استدراک | ঘাটতি পূরণ (ইসতিদরাক) | Supplementing/rectifying omissions |
+| اصحابِ سنن | সুনান-গ্রন্থকারগণ | Compilers of the Sunan works |
+| معرفتِ ربوبیت | মারেফাতে রুবুবিয়্যাত (প্রতিপালকের পরিচয়) | Knowledge of Divine Lordship |
+| اسماءِ باری تعالیٰ | আল্লাহ তাআলার গুণবাচক নামসমূহ (আসমায়ে বারি তাআলা) | Divine names |
+| اسماءِ مبارک | পবিত্র নামসমূহ (আসমায়ে মুবারক) | Blessed names of the Prophet ﷺ |
+| مسائلِ کلامیہ | ইলমে কালামের মাসআলাসমূহ | Theological/kalam issues |
+| مقدمہ | ভূমিকা (মুকাদ্দিমা) | Book's introduction section (distinct from `پیش لفظ` = `মুখবন্ধ`) |
+| افتراقِ امت | উম্মাহর বিভক্তি (ইফতিরাকুল উম্মাহ) | Splitting/division of the Ummah |
+| فِرقِ اسلامیہ | ইসলামি ফিরকাসমূহ | Islamic sects/factions |
+| منہاجِ قویم | সরল ও সুদৃঢ় পথ (মিনহাজে কাওয়িম) | Straight, sound methodology |
+| سُبُلِ منحرفہ | বিচ্যুত পথসমূহ (সুবুলে মুনহারিফা) | Deviating paths |
+| عملی مسائل | ব্যবহারিক সমস্যা | Practical issues (distinct from `علمی` = scholarly) |
+| جلوت و خلوت | প্রকাশ্য ও একান্ত জীবন | Public and private life |
+| غلط العام فصیح | "গালাতুল আম ফাসিহ" (সর্বজনপ্রচলিত ভুলও শুদ্ধ হিসেবে গৃহীত হয়) | Well-known Arabic rhetorical maxim |
+| اصحابِ نسخ | বিভিন্ন পাণ্ডুলিপির বর্ণনাকারী (আসহাবে নুসাখ) | Transmitters of different manuscript recensions |
+| ارشاد و تبلیغ | দিকনির্দেশনা ও দাওয়াত (ইরশাদ ও তাবলিগ) | Guidance and preaching |
+| مختلف محامل پر محمول | বিভিন্ন সম্ভাব্য দিকের (মাহামিলের) ওপর আরোপ করা | Reconciling textual variants across valid possibilities |
+| کاتب | লিপিকার (কাতিব) | Scribe / lithograph calligrapher |
+| الاستشفاع بالرسول | "আল-ইসতিশফা বির-রাসূল" (রাসূলের মাধ্যমে সুপারিশ প্রার্থনা) | Chapter title referenced by the author |
+| عظمتِ باری | আল্লাহর মহত্ত্ব (আযমাতে বারি) | Majesty of Allah (chapter topic) |
+| نقشِ اول | প্রথম রূপ (নকশে আউয়াল) | First draft / initial imprint |
+| منصفانہ علمی تنقید | ন্যায়নিষ্ঠ জ্ঞানগত সমালোচনা | Fair scholarly critique |
+| طبعِ ثانی | দ্বিতীয় সংস্করণ | Second edition |
