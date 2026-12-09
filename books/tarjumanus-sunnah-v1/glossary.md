@@ -390,3 +390,33 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | مجددِ دین / تفقہ فی الدین | মুজাদ্দিদে দ্বীন / দ্বীনের গভীর বুঝ (তাফাক্কুহ ফিদ্দিন) | Renewer & deep understanding of faith |
 | حدیثِ قرطاس | হাদিসে কিরতাস (কাগজ-কলম চেয়ে পাঠানোর হাদিস) | Hadith of Pen and Paper |
 | عالمِ تشریع / عالمِ تقدیر / خطابِ تکلیف / خطابِ تقدیر | শরিয়তের বিধানের জগৎ (আলামে তাশরি) / তাকদিরের জগৎ (আলামে তাকদির) / শরয়ি দায়িত্বারোপের আহ্বান (খিতাবে তাকলিফ) / তাকদিরের ফয়সালা (খিতাবে তাকদির) | Legislative vs cosmic/decreed orders |
+| ابو علی جبائی معتزلی | আবু আলি জুব্বায়ি | Mu'tazili theologian (Abu Ali al-Jubba'i) |
+| علامہ جزائری | আল্লামা জাযায়িরি | Tahir al-Jaza'iri |
+| مولوی اسلم صاحب جیراجپوری / مولانا اسلم صاحب | মৌলভি আসলাম সাহেব জাইরাজপুরি / মাওলানা আসলাম সাহেব | Aslam Jairajpuri |
+| عدی بن حاتم رضی اللہ عنہ | আদি ইবনে হাতিম ﵁ | Companion (follow source honorifics strictly) |
+| سراقہ بن جعشم | সুরাকা ইবনে জু'শুম | Companion (follow source honorifics strictly) |
+| حضرت امِ سلمہ | হযরত উম্মে সালামা | Mother of the Believers (follow source honorifics strictly) |
+| حضرت موسیٰ علیہ السلام / حضرت ہارون علیہ السلام | হযরত মুসা ﵇ / হযরত হারুন ﵇ | Use `﵉` for dual `علیہما السلام` |
+| رسالہ | *আর-রিসালাহ* | *Al-Risalah* by Imam al-Shafi'i |
+| کتاب الام | *কিতাবুল উম্ম* | *Kitab al-Umm* by Imam al-Shafi'i |
+| المستصفیٰ | *আল-মুসতাসফা* | *Al-Mustasfa* by Imam al-Ghazali |
+| دیوانِ غالب | *দিওয়ানে গালিব* | *Diwan-e-Ghalib* |
+| شیعہ / قدریہ | শিয়া / কাদারিয়া | Theological sects |
+| اخبارِ متواترہ / تواتر | মুতাওয়াতির হাদিস / তাওয়াতুর | Mass-transmitted hadith |
+| عزیز | আযিয | Hadith narrated by at least two narrators at every level |
+| اصر و اغلال | *ইসর ও আগলাল* | Heavy burdens and shackles (previous laws) |
+| تشریعی حیثیت | শরয়ি বিধানদানের (তাশরিয়ি) মর্যাদা | Legislative status |
+| اسوۂ رسول | রাসূলের আদর্শ (উসওয়ায়ে রাসূল) | Prophetic exemplar |
+| قطعی / ظنی | কাতয়ি (অকাট্য) / যান্নি (ধারণানির্ভর) | Definitive vs probable |
+| اسماء الرجال | আসমাউর রিজাল | Science of hadith-narrator biography |
+| اصحاب الرائے | নিজস্ব মতামত ও যুক্তির অনুসারীরা (আসহাবুর রায়) | Context-dependent rendering |
+| مبدأ و معاد | সৃষ্টির সূচনা ও পরকালীন প্রত্যাবর্তন (মাবদা ও মাআদ) | Origin and Resurrection |
+| رائے زنی | ব্যক্তিগত অনুমাননির্ভর মতামত (রায়যানি) | Unwarranted personal speculation |
+| حسابِ یسیر | হিসাবে ইয়াসির (সহজ হিসাব) | Easy reckoning |
+| صاحبِ رسالت | রিসালাতের ধারক | Refers to the Prophet ﷺ |
+| وادیِ ایمن | ওয়াদিয়ে আয়মান | Valley of Ayman |
+| بیرِ بضاعۃ | বিরে বুযাআহ | Well of Buda'ah in Madinah |
+| دباغت | দাবাগাত (চামড়া পাকা করা) | Tanning hides |
+| استنباط / استخراج | ইসতিমবাত (বিধান উদ্ভাবন) / ইসতিখরাজ (মাসআলা নিষ্কাশন) | Juristic deduction/derivation |
+| اسانیدِ ثابتہ | প্রমাণিত সনদ (আসানিদে সাবিতাহ) | Established chains of transmission |
+| نقشۂ عمل | বাস্তব কর্মরূপরেখা / বাস্তব নমুনা (নকশায়ে আমল) | Practical blueprint / model |
