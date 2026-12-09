@@ -20,6 +20,65 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | حضرت استادِ مرحوم | হযরত মরহুম উস্তাদ | Author's teacher (Allama Anwar Shah Kashmiri) |
 | صاحبِ مشکوٰۃ | *মিশকাত*-প্রণেতা | Imam Wali al-Din al-Khatib al-Tabrizi |
 | محمد بدر عالم عفا اللہ عنہ | মুহাম্মদ বদরে আলম (আল্লাহ তাঁকে ক্ষমা করুন) | Author's signature form |
+| امام ترمذی رحمہ اللہ | ইমাম তিরমিজি ﵀ | Follow source honorifics strictly |
+| حافظ سخاوی | হাফেজ সাখাবি | Author of *Al-Maqasid al-Hasanah* |
+| شیخ محمد طاہر | শায়খ মুহাম্মদ তাহির | Author of *Tadhkirat al-Mawdu'at* |
+| امام شاطبی / علامہ شاطبی رحمہ اللہ | ইমাম শাতিবি / আল্লামা শাতিবি ﵀ | Author of *Al-I'tisam* and *Al-Muwafaqat* |
+| شارحِ سفر السعادۃ | *সিফরুস সাআদাহ*-এর ভাষ্যকার | Commentator of *Sifr al-Sa'adah* |
+| حاکم | হাকিম | Imam al-Hakim al-Naysaburi |
+| حافظ ذہبی / ذہبی | হাফেজ যাহাবি / যাহাবি | Follow source honorifics strictly |
+| شیخ جلال الدین سیوطی / حافظ سیوطی رحمہ اللہ | শায়খ জালালুদ্দিন সুয়ুতি / হাফেজ সুয়ুতি ﵀ | Author of *Al-La'ali* |
+| حافظ نور الدین ہیثمی / حافظ نور الدین | হাফেজ নূরুদ্দিন হাইসামি / হাফেজ নূরুদ্দিন | Author of *Majma' al-Zawa'id* |
+| عقیلی | উকাইলি | Al-Uqayli |
+| دارقطنی | দারাকুতনি | Al-Daraqutni |
+| ابنِ عدی | ইবনে আদি | Ibn Adi |
+| ابو یعلیٰ | আবু ইয়ালা | Abu Ya'la al-Mawsili |
+| بزار | বাযযার | Al-Bazzar |
+| طبرانی | তাবারানি | Al-Tabarani |
+| ابنِ ماجہ | ইবনে মাজাহ | Ibn Majah |
+| یحییٰ بن معین | ইয়াহইয়া ইবনে মাঈন | Yahya ibn Ma'in |
+| علامہ مجد الدین فیروز آبادی | আল্লামা মাজদুদ্দিন ফিরোযাবাদি | Author of *Sifr al-Sa'adah* |
+| مولانا عبد الحی | মাওলানা আবদুল হাই | Maulana Abdul Hayy Laknawi; author of *Ar-Raf' wat-Takmil* |
+| ملا علی قاری / علی القاری | মোল্লা আলি কারি / আলি কারি | Mulla Ali al-Qari |
+| نور الدین سمہودی | নূরুদ্দিন সামহুদি | Nur al-Din al-Samhudi |
+| زرکشی | যারকাশি | Badr al-Din al-Zarkashi |
+| ابنِ جوزی / حافظ ابنِ جوزی | ইবনুল জাওযি / হাফেজ ইবনুল জাওযি | Ibn al-Jawzi |
+| زرقانی | যারকানি | Al-Zarqani |
+| قسطلانی | কাসতাল্লানি | Al-Qastallani |
+| حافظ ابنِ رجب / ابنِ رجب | হাফেজ ইবনে রজব / ইবনে রজব | Ibn Rajab al-Hanbali |
+| ابنِ حبان | ইবনে হিব্বান | Ibn Hibban |
+| ابنِ دحیہ | ইবনে দিহইয়া | Ibn Dihyah |
+| ابنِ حزم / حافظ ابنِ حزم | ইবনে হাযম / হাফেজ ইবনে হাযম | Ibn Hazm al-Andalusi |
+
+## Sahaba & Hadith Narrators
+
+| Urdu / Arabic | Bangla | Notes |
+| --- | --- | --- |
+| حضرت ابو ہریرہ رضی اللہ عنہ | হযরত আবু হুরায়রা ﵁ | Follow source honorifics strictly |
+| عبد اللہ بن عمرو رضی اللہ عنہ | আবদুল্লাহ ইবনে আমর ﵁ | Follow source honorifics strictly |
+| حضرت سعد رضی اللہ عنہ / سعد بن ابی وقاص | হযরত সাদ ﵁ / সাদ ইবনে আবি ওয়াক্কাস | Follow source form & honorifics strictly |
+| عوف بن مالک رضی اللہ عنہ | আওফ ইবনে মালেক ﵁ | Follow source honorifics strictly |
+| انس رضی اللہ عنہ | আনাস ﵁ | Follow source honorifics strictly |
+| جابر | জাবির | Companion |
+| ابو امامہ رضی اللہ عنہ | আবু উমামা ﵁ | Follow source honorifics strictly |
+| ابنِ مسعود رضی اللہ عنہ | ইবনে মাসউদ ﵁ | Follow source honorifics strictly |
+| حضرت علی رضی اللہ عنہ | হযরত আলি ﵁ | Follow source honorifics strictly |
+| عمرو بن عوف | আমর ইবনে আওফ | Companion |
+| عویمر | উওয়াইমির | Companion |
+| ابو الدرداء | আবু দারদা | Companion |
+| معاویہ رضی اللہ عنہ / ابو معاویہ | মুআবিয়া ﵁ / আবু মুআবিয়া | Follow source form & honorifics strictly |
+| ابنِ عمر رضی اللہ عنہ | ইবনে উমর ﵁ | Follow source honorifics strictly |
+| واثلہ | ওয়াসিলা | Companion (Wathilah ibn al-Asqa') |
+| عبد الرحمٰن بن زیاد افریقی | আবদুর রহমান ইবনে যিয়াদ ইফ্রিকি | Hadith narrator |
+| یزید رقاشی | ইয়াযিদ রাকাশি | Hadith narrator |
+| ابو معشر نجیح | আবু মাশার নাজিহ | Hadith narrator |
+| ابو غالب (حزور / سعید بن حزور / نافع) | আবু গালিব (হাযাউয়ার / সাঈদ ইবনে হাযাউয়ার / নাফে) | Hadith narrator |
+| موسیٰ بن عبیدہ ربذی | মুসা ইবনে উবাইদাহ রাবাজি | Hadith narrator |
+| لیث بن ابی سلیم | লাইস ইবনে আবি সুলাইম | Hadith narrator |
+| کثیر بن مروان | কাসির ইবনে মারওয়ান | Hadith narrator |
+| کثیر بن عبد اللہ | কাসির ইবনে আবদুল্লাহ | Hadith narrator |
+| بکیر بن معروف | বুকাইর ইবনে মারুফ | Hadith narrator |
+| معاذ | মুআয | Companion (Mu'adh ibn Jabal; follow source honorifics strictly) |
 
 ## Institutions
 
@@ -55,6 +114,26 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | صحیح بخاری | *সহিহ বুখারি* | Use when source explicitly says `صحیح بخاری` |
 | مشکوٰۃ شریف | *মিশকাত শরিফ* | *Mishkat al-Masabih* |
 | مصابیح | *মাসাবিহ* | *Masabih al-Sunnah* by Imam al-Baghawi |
+| مقاصدِ حسنہ | *মাকাসিদে হাসানা* | *Al-Maqasid al-Hasanah* by al-Sakhawi |
+| تذکرۃ الموضوعات | *তাযকিরাতুল মাওজুআত* | *Tadhkirat al-Mawdu'at* by Shaykh Muhammad Tahir Patani |
+| کتاب الاعتصام / الاعتصام | *কিতাবুল ই'তিসাম* / *আল-ই'তিসাম* | *Al-I'tisam* by Imam al-Shatibi |
+| الموافقات | *আল-মুওয়াফাকাত* | *Al-Muwafaqat* by Imam al-Shatibi |
+| سفر السعادۃ | *সিফরুস সাআদাহ* | *Sifr al-Sa'adah* by al-Firuzabadi |
+| مستدرک | *মুসতাদরাক* | Shorthand for *Al-Mustadrak* by al-Hakim |
+| ابو داؤد | *আবু দাউদ* | *Sunan Abi Dawud* |
+| اللآلی | *আল-লাআলি* | *Al-La'ali al-Masnu'ah* by al-Suyuti |
+| مسندِ ابو یعلیٰ | *মুসনাদে আবু ইয়ালা* | *Musnad Abi Ya'la* |
+| مسندِ بزار | *মুসনাদে বাযযার* | *Musnad al-Bazzar* |
+| معجمِ اوسط | *মুজামে আওসাত* | *Al-Mu'jam al-Awsat* by al-Tabarani |
+| معجمِ کبیر | *মুজামে কাবির* | *Al-Mu'jam al-Kabir* by al-Tabarani |
+| مسندِ کبیر | *মুসনাদে কাবির* | Keep faithful when source prints `مسندِ کبیر` |
+| تہذیب التہذیب | *তাহযিবুত তাহযিব* | *Tahdhib al-Tahdhib* by Ibn Hajar |
+| الرفع والتکمیل | *আর-রাফ' ওয়াত-তাকমিল* | *Ar-Raf' wat-Takmil* by Maulana Abdul Hayy Laknawi |
+| نتائج الافکار | *নাতাইজুল আফকার* | *Nata'ij al-Afkar* (*Takhrij Ahadith al-Adhkar*) by Ibn Hajar |
+| نکت علی ابن الصلاح / نکتِ ابنِ صلاح | *নুকাত আলা ইবনিস সালাহ* | *An-Nukat 'ala Muqaddimat Ibn as-Salah* by al-Zarkashi |
+| کتاب الفصل | *কিতাবুল ফিসাল* | *Al-Fisal fi al-Milal wa al-Ahwa' wa al-Nihal* by Ibn Hazm |
+| مداواۃ النفوس | *মুদাওয়াতুন নুফুস* | *Mudawat an-Nufus* by Ibn Hazm |
+| توجیہ النظر | *তাওজিহুন নযর* | *Tawjih an-Nazar ila Usul al-Athar* by Tahir al-Jaza'iri |
 
 ## Sects, Schools & Movements
 
@@ -137,3 +216,30 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | نقشِ اول | প্রথম রূপ (নকশে আউয়াল) | First draft / initial imprint |
 | منصفانہ علمی تنقید | ন্যায়নিষ্ঠ জ্ঞানগত সমালোচনা | Fair scholarly critique |
 | طبعِ ثانی | দ্বিতীয় সংস্করণ | Second edition |
+| غریب | গারিব (একক সূত্রে বর্ণিত) | Solitary-chain hadith |
+| معروف | মারুফ (প্রসিদ্ধ ও নির্ভরযোগ্য) | Opposite of *munkar* |
+| محفوظ | মাহফুজ (সংরক্ষিত ও বিশুদ্ধ) | Opposite of *shadhdh* |
+| منکر | মুনকার | Weak narrator contradicting stronger narrators |
+| شاذ | শাজ | Trustworthy narrator contradicting stronger narrators |
+| توثیق | তাওসিক (বিশ্বস্ততার স্বীকৃতি) | Declaring a narrator trustworthy |
+| مدلس | মুদাল্লিস (তাদলিসকারী) | Narrator who practices *tadlis* |
+| تحسین | তাহসিন (হাসান বলে রায় দেওয়া) | Grading a hadith *hasan* |
+| تصحیح | তাসহিহ (সহিহ বলে রায় দেওয়া) | Grading a hadith *sahih* |
+| علی شرطِ مسلم / علی شرط الشیخین | মুসলিমের শর্তানুযায়ী / বুখারি ও মুসলিমের (শায়খাইনের) শর্তানুযায়ী | Meeting the authenticity criteria of Muslim / Bukhari & Muslim |
+| رجال الصحيح | সহিহ গ্রন্থের রাবি | Narrators used in *Sahih Bukhari* / *Sahih Muslim* |
+| مختلف فیہ | মতবিরোধপূর্ণ (মুখতালাফ ফিহি) | Narrator disputed among hadith critics |
+| تعامل | তাআমুল (নিরবচ্ছিন্ন প্রচলিত আমল) | Continuous communal practice |
+| جرح | আপত্তি (জারহ) | Hadith-narrator criticism |
+| رد و قدح | আপত্তি বা সমালোচনা (রদ ও কাদাহ) | Refutation or critique |
+| ایضاً | প্রাগুক্ত | Ibid. (in footnotes) |
+| تعددِ طرق | সূত্রের আধিক্য (তাআদ্দুদে তুরুক) | Multiplicity of chains of narration |
+| اجمالی حکم / مجمل حکم | সামগ্রিক (ইজমালি) রায় / সংক্ষিপ্ত (মুজমাল) রায় | Summary/general hadith grading |
+| علمی استحضار | জ্ঞানগত উপস্থিতি (ইলমি ইসতিহযার) | What is present to a scholar's mind at the time |
+| تضعیف | জইফ সাব্যস্ত করা (তাযঈফ) | Declaring a narrator or hadith weak |
+| لم يثبت / لا يثبت | লাম ইয়াসবুত / লা ইয়াসবুতু (প্রমাণিত হয়নি / নয়) | Hadith grading term meaning not established |
+| لم يصح / لا يصح | লাম ইয়াসিহহা / লা ইয়াসিহহু (সহিহ হয়নি / নয়) | Hadith grading term negating *sahih* status |
+| عدمِ ثبوت / نفیِ ثبوت | প্রমাণিত না হওয়া (আদমে সুবুত) / প্রমাণিত হওয়ার অস্বীকৃতি (নাফিউস সুবুত) | Absence / negation of established proof |
+| صحتِ اصطلاحی / الصحة الاصطلاحية | পারিভাষিক অর্থে সহিহ হওয়া (সিহহাতে ইসতিলাহিয়া) | Technical *sahih* authenticity |
+| تخریج | তাখরিজ | Tracing and authenticating hadith sources |
+| تشدد | কঠোরতা (তাশাদ্দুদ) | Strictness / severity in hadith criticism |
+| سیفِ حجاج | "হাজ্জাজের তরবারি" (সাইফে হাজ্জাজ) | Proverbial metaphor for Ibn Hazm's sharp tongue |
