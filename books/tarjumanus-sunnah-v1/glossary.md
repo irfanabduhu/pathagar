@@ -348,3 +348,45 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | دماغی تفریعات / دماغی تعزیر | কল্পনাপ্রসূত শাখা-প্রশাখা বিস্তার (দিমাগি তাফরিআত) / মানসিক শাস্তি ও পীড়ন (দিমাগি তা'যির) | Use `দিমাগি` (kasrah on `د`) |
 | اخبارِ غائبہ | গায়েবি সংবাদসমূহ (আখবারে গায়িবা) | Reports/prophecies of unseen or future events |
 | نصابِ شہادت | সাক্ষ্যের নিসাব (ন্যূনতম সংখ্যার শর্ত) | Required threshold/quorum of witnesses |
+| امام ابو حنیفہ رحمہ اللہ | ইমাম আবু হানিফা ﵀ | Follow source honorifics strictly |
+| امام شافعی رحمہ اللہ | ইমাম শাফেয়ি ﵀ | Follow source honorifics strictly |
+| امام غزالی رحمہ اللہ / حجۃ الاسلام امام غزالی رحمہ اللہ | ইমাম গাজালি ﵀ / হুজ্জাতুল ইসলাম ইমাম গাজালি ﵀ | Follow source honorifics strictly |
+| شاہ عبد العزیز رحمہ اللہ | শাহ আবদুল আজিজ ﵀ | Shah Abdul Aziz Dehlawi (follow source honorifics strictly) |
+| عمر بن عبدالعزیز رحمہ اللہ | উমর ইবনে আবদুল আজিজ ﵀ | Standardize `আবদুল আজিজ` across volume |
+| علامہ طرطوشی | আল্লামা তুরতুশি | Abu Bakr al-Turtushi |
+| مجاہد | মুজাহিদ | Tabi'i exegete (Mujahid ibn Jabr) |
+| مطرف بن شخیر | মুতাররিফ ইবনে শিখখির | Tabi'i |
+| حضرت عکرمہ | হযরত ইকরিমা | Tabi'i exegete |
+| جابر جعفی | জাবির জু'ফি | Use apostrophe for medial `ع` |
+| سفیان / حمیدی | সুফিয়ান / হুমাইদি | Sufyan ibn Uyaynah / al-Humaydi |
+| سہل تستری رحمہ اللہ | সাহল তুসতারি ﵀ | Follow source honorifics strictly |
+| محمد بن ابراہیم وزیر | মুহাম্মদ ইবনে ইবরাহিম ওয়াযির | Standardize `ইবরাহিম` across volume |
+| ابن النحوی | ইবনুন নাহউয়ি | Ibn al-Mulaqqin, author of *Al-Badr al-Munir* |
+| ابنِ ابی حاتم | ইবনে আবি হাতিম | Author of *Kitab al-Jarh wat-Ta'dil* |
+| قاسم بن محمد | কাসেম ইবনে মুহাম্মদ | Tabi'i jurist |
+| قاضی اسمعیل رحمہ اللہ | কাজি ইসমাইল ﵀ | Qadi Isma'il al-Maliki |
+| قاضی عیاض | কাজি ইয়ায | Qadi Iyad |
+| کرمانی | কিরমানি | Commentator of *Sahih Bukhari* |
+| بیہقی / دیلمی / ضحاک / عراقی / خطابی / بیضاوی | বায়হাকি / দাইলামি / দাহহাক / ইরাকি / খাত্তাবি / বায়যাবি | Classical scholars |
+| حضرت عیسیٰ علیہ الصلوٰۃ والسلام | হযরত ঈসা ﵇ | Use `﵇` glyph |
+| عروہ | উরওয়া | Urwah ibn Mas'ud at Hudaybiyyah |
+| ابو حمزہ السکری / محمد بن میمون مروزی | আবু হামযা আস-সুক্কারি / মুহাম্মদ ইবনে মাইমুন মারওয়াযি | Early scholar |
+| اکبر مرحوم | মরহুম আকবর | Akbar Allahabadi |
+| تفسیر المنار | *তাফসিরুল মানার* | *Tafsir al-Manar* |
+| الروض الباسم | *আর-রাওযুল বাসিম* | Standardize `আর-রাওযুল বাসিম` across volume |
+| البدر المنیر | *আল-বদরুল মুনির* | Ibn al-Mulaqqin |
+| کتاب الجرح والتعدیل | *কিতাবুল জারহ ওয়াত-তা'দিল* | Ibn Abi Hatim |
+| معجمِ صغیر | *মুজামে সাগির* | Al-Tabarani |
+| جمع الفوائد | *জামউল ফাওয়াইদ* | Al-Rudani |
+| اصابہ | *ইসাবাহ* | *Al-Isabah* by Ibn Hajar |
+| الاحکام فی اصول الاحکام | *আল-ইহকাম ফি উসুলিল আহকাম* | Ibn Hazm |
+| فتح الباری | *ফাতহুল বারি* | Ibn Hajar al-Asqalani |
+| روافض / جبریہ / مشبہہ | রাফেজি / জাবরিয়া / মুশাব্বিহা | Theological sects |
+| اہلِ سنت والجماعت | আহলে সুন্নাত ওয়াল জামাআত | Standard spelling with `জামাআত` |
+| محکم / متشابہ / متشابہ حقیقی / متشابہ اضافی | মুহকাম (সুস্পষ্ট) / মুতাশাবিহ / প্রকৃত মুতাশাবিহ (মুতাশাবিহে হাকিকি) / আপেক্ষিক মুতাশাবিহ (মুতাশাবিহে ইযাফি) | Never gloss `متشابہ` as `রূপক` |
+| امتِ اجابت / امتِ دعوت / امتِ وسط / امتِ مرحومہ | উম্মতে ইজাবাত / উম্মতে দাওয়াত / উম্মতে ওয়াসাত / রহমতপ্রাপ্ত উম্মত (উম্মতে মারহুমা) | Ummah terms |
+| السواد الاعظم / سوادِ اعظم | আস-সাওয়াদুল আযম / সাওয়াদে আযম | The great mainstream majority |
+| منصبِ تشریع / منصبِ اجتہاد | শরিয়তের বিধানদানের মর্যাদা (মানসাবে তাশরি) / ইজতিহাদের মর্যাদা (মানসাবে ইজতিহাদ) | Legislative vs ijtihad authority |
+| مجددِ دین / تفقہ فی الدین | মুজাদ্দিদে দ্বীন / দ্বীনের গভীর বুঝ (তাফাক্কুহ ফিদ্দিন) | Renewer & deep understanding of faith |
+| حدیثِ قرطاس | হাদিসে কিরতাস (কাগজ-কলম চেয়ে পাঠানোর হাদিস) | Hadith of Pen and Paper |
+| عالمِ تشریع / عالمِ تقدیر / خطابِ تکلیف / خطابِ تقدیر | শরিয়তের বিধানের জগৎ (আলামে তাশরি) / তাকদিরের জগৎ (আলামে তাকদির) / শরয়ি দায়িত্বারোপের আহ্বান (খিতাবে তাকলিফ) / তাকদিরের ফয়সালা (খিতাবে তাকদির) | Legislative vs cosmic/decreed orders |
