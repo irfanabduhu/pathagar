@@ -8,7 +8,7 @@ Tracks active and queued books for **পাঠাগার (pathagar)**.
    - Source: https://archive.org/details/Tarjuman-us-Sunnah-4Volumes-ByShaykhBadr-e-AalamMeerathir.a
    - Folders: `books/tarjumanus-sunnah-v1/` (609 pp), `v2` (513 pp), `v3` (625 pp), `v4` (553 pp)
    - Style: `islamic`
-   - Status: Volume 1 **complete Muqaddimah** (pp. 9–272, all 13 introductory chapters) and **Main Book `کتاب التوحید` Parts 1–6** (pp. 273–351, Hadiths 1–78: Fitrah through Prophetic Messengership, Parables, Finality/Naskh, Obedience, and Loving the Prophet More Than Oneself) complete and published; continuing `کتاب التوحید` (p. 352 onwards)
+   - Status: Volume 1 **complete Muqaddimah** (pp. 9–272, all 13 introductory chapters) and **Main Book `کتاب التوحید` Parts 1–7** (pp. 273–372, Hadiths 1–107: Fitrah through Prophetic Messengership, Love of the Prophet ﷺ, Signs & Fruits of Love, Reverence/Ta'zim, and Adab of Lowering Voices) complete and published; continuing `کتاب التوحید` (p. 373 onwards)
 
 ## Queued
 
