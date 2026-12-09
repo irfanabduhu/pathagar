@@ -450,3 +450,32 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | تعدیلِ ارکان / قعدۂ اولیٰ / فاتحہ خلف الامام | তা'দিলে আরকান / প্রথম বৈঠক (কা'দায়ে উলা) / ফাতিহা খালফাল ইমাম | Fiqh prayer terms |
 | صیغۂ امر / امر و نہی | আদেশসূচক পদ (সিগায়ে আমর) / আদেশ ও নিষেধ (আমর ও নাহি) | Usul al-fiqh terms |
 | سلف و خلف | সালাফ ও খালাফ | Earlier and later generations of scholars |
+| مروان | মারওয়ান | Marwan ibn al-Hakam |
+| امام زہری رحمہ اللہ | ইমাম যুহরি ﵀ | Ibn Shihab al-Zuhri (follow source honorifics strictly) |
+| محمد بن مسلمہ | মুহাম্মদ ইবনে মাসলামা | Companion |
+| فریعہ بنت مالک بن سنان | ফুরাইআহ বিনতে মালেক ইবনে সিনান | Companion |
+| ضحاک بن سفیان | দাহহাক ইবনে সুফিয়ান | Companion |
+| عبد الرحمن بن عوف | আবদুর রহমান ইবনে আওফ | Companion |
+| حمل بن مالک | হামাল ইবনে মালেক | Companion |
+| رافع بن خدیج | রাফে ইবনে খাদিজ | Companion |
+| ضرار بن مرارہ | যিরার ইবনে মুরারাহ | Tabi'i narrator |
+| اعمش | আ'মাশ | Sulayman al-A'mash |
+| قتادہ رحمہ اللہ | কাতাদাহ ﵀ | Qatadah ibn Di'amah (follow source honorifics strictly) |
+| شعبہ | শু'বা | Shu'bah ibn al-Hajjaj |
+| جعفر بن محمد | জাফর ইবনে মুহাম্মদ | Ja'far al-Sadiq |
+| ابو مصعب | আবু মুসআব | Abu Mus'ab al-Zuhri |
+| عبدالرحمن بن ابی الزناد | আবদুর রহমান ইবনে আবিয-যিনাদ | Madinan jurist |
+| سعید بن المسیب | সাঈদ ইবনুল মুসাইয়িব | Senior Tabi'i jurist |
+| تفتازانی | তাফতাযানি | Allama Sa'd al-Din al-Taftazani |
+| میمون بن مہران | মাইমুন ইবনে মিহরান | Tabi'i scholar |
+| نیل الاوطار | *নাইলুল আওতার* | *Nayl al-Awtar* by Imam al-Shawkani |
+| شانِ نزول | শানে নুযুল (আয়াত অবতীর্ণ হওয়ার প্রেক্ষাপট) | Occasion of revelation |
+| سبع مثانی | *সাব'আ মাসানি* | Seven oft-repeated verses (Surah al-Fatihah) |
+| طیبات / خبائث | পবিত্র বস্তু (তায়্যিবাত) / অপবিত্র বস্তু (খাবায়িস) | Wholesome vs impure things |
+| سدِ باب | পথ রুদ্ধ করা (সদ্দে বাব) | Blocking the means to harm |
+| حرمتِ رضاعت | দুধপানের কারণে বিবাহ হারাম হওয়া (হুরমাতে রাযাআত) | Fosterage marriage prohibition |
+| اراءۃ | ইরাআত (প্রদর্শন ও উপলব্ধি দান) | Divine showing to the Prophet ﷺ (Q 4:105) |
+| مخابرہ / طوافِ صدر / دیت / تمتع | মুখাবারা / তাওয়াফে সদর / দিয়াত / তামাত্তু | Fiqh terms |
+| عصمت / معصوم | নিষ্পাপতা (ইসমাত) / নিষ্পাপ (মাসুম) | Prophetic infallibility |
+| اولوالامر / مطاع | উলুল আমর / মুতা' (আনুগত্যের অধিকারী) | Q 4:59 terms |
+| امامتِ کبریٰ / امامِ وقت / مرکزِ ملت | সর্বোচ্চ ইমামত (ইমামতে কুবরা) / ইমামে ওয়াক্ত / মিল্লাতের কেন্দ্র (মারকাযে মিল্লাত) | Terms in Aslam Jairajpuri's thesis |
