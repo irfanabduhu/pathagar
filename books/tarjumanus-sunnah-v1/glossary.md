@@ -48,7 +48,9 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | حافظ ابنِ رجب / ابنِ رجب | হাফেজ ইবনে রজব / ইবনে রজব | Ibn Rajab al-Hanbali |
 | ابنِ حبان | ইবনে হিব্বান | Ibn Hibban |
 | ابنِ دحیہ | ইবনে দিহইয়া | Ibn Dihyah |
-| ابنِ حزم / حافظ ابنِ حزم | ইবনে হাযম / হাফেজ ইবনে হাযম | Ibn Hazm al-Andalusi |
+| ابنِ حزم / حافظ ابنِ حزم / ابو محمد بن حزم | ইবনে হাযম / হাফেজ ইবনে হাযম / আবু মুহাম্মদ ইবনে হাযম | Ibn Hazm al-Andalusi |
+| حافظ ابنِ کثیر | হাফেজ ইবনে কাসির | Author of *Al-Ba'ith al-Hathith* |
+| محمد بن عیسیٰ بن سورۃ | মুহাম্মদ ইবনে ঈসা ইবনে সাওরাহ | Imam al-Tirmidhi's full given name |
 
 ## Sahaba & Hadith Narrators
 
@@ -79,6 +81,8 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | کثیر بن عبد اللہ | কাসির ইবনে আবদুল্লাহ | Hadith narrator |
 | بکیر بن معروف | বুকাইর ইবনে মারুফ | Hadith narrator |
 | معاذ | মুআয | Companion (Mu'adh ibn Jabal; follow source honorifics strictly) |
+| ابو واقد لیثی | আবু ওয়াকিদ লাইসি | Companion (Abu Waqid al-Laythi) |
+| حضرت مقداد بن الاسود | হযরত মিকদাদ ইবনুল আসওয়াদ | Companion (Miqdad ibn al-Aswad; follow source honorifics strictly) |
 
 ## Institutions
 
@@ -134,6 +138,12 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | کتاب الفصل | *কিতাবুল ফিসাল* | *Al-Fisal fi al-Milal wa al-Ahwa' wa al-Nihal* by Ibn Hazm |
 | مداواۃ النفوس | *মুদাওয়াতুন নুফুস* | *Mudawat an-Nufus* by Ibn Hazm |
 | توجیہ النظر | *তাওজিহুন নযর* | *Tawjih an-Nazar ila Usul al-Athar* by Tahir al-Jaza'iri |
+| الجامع / جامع ترمذی | *আল-জামে* / *জামে তিরমিজি* | *Jami' al-Tirmidhi* |
+| الباعث الحثیث الی معرفۃ علوم الحدیث | *আল-বায়িসুল হাসিস ইলা মা'রিফাতি উলুমিল হাদিস* | *Al-Ba'ith al-Hathith* by Ibn Kathir |
+| الإيصال / کتاب الفرائض من الإيصال | *আল-ইসাল* / *কিতাবুল ফারাইজ* | *Al-Isal* by Ibn Hazm |
+| کتاب العلل | *কিতাবুল ইলাল* | *Kitab al-'Ilal* by Imam al-Tirmidhi |
+| میزان الاعتدال | *মিযানুল ই'তিদাল* | *Mizan al-I'tidal* by al-Dhahabi |
+| بخاری شریف | *বুখারি শরিফ* | Keep faithful when source prints `بخاری شریف` |
 
 ## Sects, Schools & Movements
 
@@ -243,3 +253,15 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | تخریج | তাখরিজ | Tracing and authenticating hadith sources |
 | تشدد | কঠোরতা (তাশাদ্দুদ) | Strictness / severity in hadith criticism |
 | سیفِ حجاج | "হাজ্জাজের তরবারি" (সাইফে হাজ্জাজ) | Proverbial metaphor for Ibn Hazm's sharp tongue |
+| معنوی قرائن | অর্থগত প্রমাণাদি | Semantic/contextual indicators of hadith authenticity |
+| مجہول | মাজহুল (অপরিচিত) | Unknown narrator in hadith criticism |
+| دینِ حنیف / حنیفیہ / ملتِ حنیفیہ | দ্বীনে হানিফ / হানিফিয়া / মিল্লাতে হানিফিয়া | Pure monotheistic religion of Ibrahim ﵇ / Islam |
+| یہودیہ و نصرانیہ | ইহুদি ও খ্রিষ্টধর্ম | Judaism and Christianity (the religions) |
+| یہود و نصاریٰ | ইহুদি ও নাসারা | Jews and Christians (the people) |
+| دینِ سماوی | আসমানি দ্বীন | Revealed religion |
+| جزیرۂ عرب | আরব উপদ্বীপ | Arabian Peninsula |
+| جزیہ | জিযিয়া | Poll tax on Ahl al-Kitab |
+| رجعتِ قہقریہ | পশ্চাদপসরণ (রুজআতে কাহকারিয়া) | Retrograde decline / backsliding |
+| اعلیٰ علیین / اسفل السافلین | আ'লা ইল্লিয়্যিন / আসফালা সাফিলিন | Highest heights / lowest of the low |
+| تتمہ | পরিপূরক অংশ (তাতিম্মা) | Supplement / continuation |
+| حدیثِ افتراق | ইফতিরাকের হাদিস | Hadith of the splitting of the Ummah |
