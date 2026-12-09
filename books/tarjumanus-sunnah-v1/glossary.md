@@ -542,3 +542,52 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | متابعت و شواہد | মুতাবাআত ও শাওয়াহিদ (সমান্তরাল ও সমর্থনসূচক সূত্র) | Hadith corroboration terms |
 | فنِ درایت / نقد و تبصرہ | দিরায়াতশাস্ত্র / সমালোচনা ও পর্যালোচনা (নকদ ও তাবসিরা) | Use `তাবসিরা` (`تَبْصِرَة`) |
 | فلسفۂ تاریخ / علمِ عمرانیات | ইতিহাসের দর্শন (ফালসাফায়ে তারিখ) / সমাজবিজ্ঞান (ইলমে উমরানিয়াত) | Use `উমরানিয়াত` (`عِلْمُ الْعُمْرَان`) |
+
+| ڈاکٹر ٹنڈل | ড. টিন্ডাল | John Tyndall (19th-century physicist) |
+| سفیان بن عیینہ | সুফিয়ান ইবনে উয়াইনাহ | Makkan muhaddith |
+| امام قرطبی | ইমাম কুরতুবি | Al-Qurtubi |
+| امام ابوالمعالی | ইমাম আবুল মাআলি | Imam al-Haramayn al-Juwayni |
+| احمد بن سنان | আহমদ ইবনে সিনান | Muhaddith |
+| امام ولید بن ابان کرابیسی | ইমাম ওয়ালিদ ইবনে আবান কারাবিসি | Classical scholar |
+| امام ابوالوفا ابن عقیل | ইমাম আবুল ওয়াফা ইবনে আকিল | Hanbali jurist-theologian |
+| شہرستانی | শাহরাস্তানি | Author of *Al-Milal wan-Nihal* & *Nihayat al-Iqdam* |
+| ابو بکر بن حزم | আবু বকর ইবনে হাযম | Governor/judge of Madinah under Umar ibn Abd al-Aziz |
+| ابن شہاب | ইবনে শিহাব | Imam al-Zuhri |
+| ولید بن یزید | ওয়ালিদ ইবনে ইয়াযিদ | Umayyad caliph |
+| ضحاک بن مزاحم | দাহহাক ইবনে মুযাহিম | Tabi'i exegete |
+| داؤد طائی | দাউদ তায়ি | Early ascetic jurist |
+| فضیل بن عیاض | ফুযাইল ইবনে ইয়ায | Early ascetic scholar |
+| ابو بردہ | আবু বুরদাহ | Son of Abu Musa al-Ash'ari |
+| عبیدہ | আবিদাহ | Abidah al-Salmani |
+| حافظ ابن الصلاح | হাফেজ ইবনুস সালাহ | Author of *Muqaddimah Ibn al-Salah* |
+| ابوالحسن بن منتاب | আবুল হাসান ইবনে মুনতাব | Scholar cited in *Al-Muwafaqat* |
+| قاضی ابواسحق | কাজি আবু ইসহাক | Qadi Isma'il ibn Ishaq al-Maliki |
+| برہان | *বুরহান* | *Al-Burhan fi Usul al-Fiqh* (al-Juwayni) |
+| مقدمہ (ابنِ خلدون) | *মুকাদ্দিমা* | Ibn Khaldun's *Muqaddimah* |
+| احیاء | *ইহইয়া* | *Ihya' 'Ulum al-Din* |
+| المنقذ من الضلال | *আল-মুনকিযু মিনায যালাল* | Al-Ghazali's treatise |
+| التفرقۃ بین الایمان والزندقۃ | *আত-তাফরিকাহ বাইনাল ঈমানি ওয়ায-যানদাকাহ* | Al-Ghazali's treatise |
+| نہایۃ الاقدام | *নিহায়াতুল ইকদাম* | Al-Shahrastani's kalam treatise |
+| مقدمہ ابن الصلاح | *মুকাদ্দিমায়ে ইবনুস সালাহ* | Ibn al-Salah's hadith-sciences manual |
+| سمنیہ | সুমানিয়্যাহ | Classical Indian skeptic/empiricist school |
+| سوفسطائی / سوفسطائیہ | সুফাস্তায়ি (সফিস্ট) | Sophists |
+| احبار و رہبان | পণ্ডিত ও সন্ন্যাসী (আহবার ও রুহবান) | Q 9:31 |
+| حسنِ ظن / بدظنی | সুধারণা (হুসনে যান্ন) / কুধারণা (বদযান্নি) | Good opinion vs ill suspicion |
+| تجسس | ছিদ্রান্বেষণ (তাজাসসুস) | Spying / fault-finding |
+| صراف | মুদ্রাপরীক্ষক (সাররাফ) | Money-assayer metaphor for hadith critics |
+| وضاعین | জালিয়াত (ওয়াযযায়িন) | Hadith fabricators |
+| حزم و احتیاط | দূরদর্শিতা ও সতর্কতা (হাযম ও ইহতিয়াত) | Prudence and caution |
+| منقولات / عقلیات | বর্ণনাশাস্ত্র (মানকুলাত) / যুক্তিশাস্ত্র (আকলিয়্যাত) | Transmitted vs rational sciences |
+| حفظِ حدیث / حفظِ صدور | হাদিস সংরক্ষণ (হিফজে হাদিস) / বক্ষে সংরক্ষণ (হিফজে সুদুর) | Preservation of hadith |
+| جمعِ قرآن | কুরআন সংকলন (জাময়ে কুরআন) | Compilation of the Quran |
+| کتمان | গোপন রাখা (কিতমান) | Concealing knowledge |
+| مخطوطات | লিখিত পাণ্ডুলিপি (মাখতুতাত) | Manuscripts |
+| تحریفِ لفظی / تحریفِ معنوی | শাব্দিক বিকৃতি (তাহরিফে লাফযি) / অর্থগত বিকৃতি (তাহরিফে মা'নাবি) | Verbal vs semantic distortion |
+| تحت اللفظ ترجمہ | শাব্দিক (তাহতুল লাফয) অনুবাদ | Word-for-word translation |
+| تصدیق و اقرار | তাসদিক (আন্তরিক বিশ্বাস) ও ইকরার (মৌখিক স্বীকৃতি) | Pillars of faith |
+| اکراہ و رضا | জবরদস্তি ও স্বেচ্ছা (ইকরাহ ও রিযা) | Compulsion vs willingness |
+| ضبطِ آئین | বিধানসংহিতা সুশৃঙ্খল রাখা (যবতে আইন) | Legal codification/discipline |
+| ملحد و زندیق | ধর্মবিচ্যুত ও ধর্মদ্রোহী (মুলহিদ ও যিন্দিক) | Heretic & disbelieving dissembler (avoid modern `নাস্তিক` in classical scripture context) |
+| مغالطہ | অপযুক্তি / বিভ্রান্তি (মুগালাতাহ) | Fallacy / sophistry |
+| قدرِ مشترک | অভিন্ন মৌল-অংশ (কদরে মুশতারাক) | Shared common core |
+| حقیقت و مجاز / استعارہ و کنایہ | হাকিকত ও মাজায / ইসতিআরা (রূপক) ও কিনায়া | Literal/figurative speech terms |
