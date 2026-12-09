@@ -68,8 +68,11 @@ When a book comes from a **scanned PDF** (`scripts/import_pdf.py --scanned`), it
    - Transcribe the exact text in the source language (`ar`, `ur`, `fa`, `fr`, `en`, …) into `books/<book_id>/src/NNNN.txt`, preserving chapter/section headings as `## ` lines and separating paragraphs with blank lines.
    - Do **not** translate during OCR, do **not** silently modernize spelling, and mark genuinely illegible words with `[?]`.
    - Strip running headers/footers (repeated book title / page number at the top or bottom margin) so they don't interrupt sentences, while keeping footnotes at the bottom of the page.
+   - **Nastaliq / lithograph typography caution:**
+     - **Overlines vs. honorific glyphs:** Classical Urdu/Arabic lithographs frequently place a plain straight horizontal overline (`—`) over proper names, book titles, or emphasized words. **Never expand a plain overline into an honorific** (`رضی اللہ عنہ`, `رحمہ اللہ`, `صلی اللہ علیہ وسلم`). Expand *only* genuine calligraphic honorific ligatures (`صلعم`/`ص`, `رض`, `رح`, `ع`) or honorifics written out in full.
+     - **Margin boxes vs. headings:** Reserve `## ` strictly for large centered chapter or major section headings. Render margin-boxed side subheadings as inline `**bold:**` lead-ins at the start of their paragraph.
 2. **Verify OCR with a second pass:**
-   - Have an independent reviewer subagent compare `src/NNNN.txt` against `scans/NNNN.png` for missed lines, garbled Urdu/Farsi/Arabic diacritics or dots (`نقطے`), French accents, or split/merged paragraphs.
+   - Have an independent reviewer subagent compare `src/NNNN.txt` against `scans/NNNN.png` stroke-by-stroke for missed lines, garbled Urdu/Farsi/Arabic diacritics or dots (`نقطے`), French accents, split/merged paragraphs, **footnote volume/page numerals**, and **spurious or missed honorific glyphs**.
 3. **Update `meta.json` headings** if chapter headings were discovered during OCR (or run `python3 scripts/import_pdf.py --refresh-toc <book_id>`).
 4. **Lock `src/` as read-only** once verified, then proceed with the standard Bulk Translation Workflow above.
 
@@ -79,3 +82,25 @@ When a book comes from a **scanned PDF** (`scripts/import_pdf.py --scanned`), it
 
 - For **Turath** books (`source_type: "turath"`), `books/<id>/src/` is downloaded verbatim by `scripts/fetch_turath.py`. **Never edit, reformat, or "fix" `src/` files.** Handle missing headings or source quirks in `bn/` per `docs/TRANSLATING.md`.
 - For **EPUB / PDF / Scanned** books, only edit `src/` during initial ingestion or OCR verification (or when fixing a confirmed OCR typo). Once verified, keep `src/` faithful to the source edition.
+
+---
+
+## 4. Model Selection & Multi-Model Quality Strategy
+
+The primary goal is **maximum translation, OCR, and scholarly quality** while using quota smartly. Assign each pipeline role to the model tier and family strongest at that task rather than running every worker on the heaviest model.
+
+### Role-to-Model Allocation
+
+| Pipeline Role | Primary Strength Needed | `invoke_subagent` Tier | `/swarm` Multi-Provider Pinning |
+| --- | --- | --- | --- |
+| **Vision OCR** (`scans/` → `src/`) | High-resolution multilingual script & Nastaliq/Arabic vision | `flash` (use `inherit`/`pro` only for heavily degraded scans) | Gemini (Flash for clean scans; Pro for degraded lithographs) |
+| **Independent OCR Verification** | Stroke-by-stroke scan vs. text diffing (dots, numerals, glyphs vs. overlines) | `flash` | Gemini (different session from OCR worker) |
+| **Bangla Translation** (`src/` → `bn/`) | Idiomatic literary Bangla (`চলিত ভাষা`), scholarly/theological precision, zero calques | `inherit` (top-tier) | Top-tier Claude (Opus/Sonnet) or Gemini Pro |
+| **Reviewer A (Mechanical & Rules Audit)** | Exact checklist verification (honorifics 1-for-1, Uthmani rasm, `সাধু`/style, footnotes, page breaks) | `flash` | Gemini Flash or Claude Sonnet |
+| **Reviewer B (Meaning, Theology & Prose Audit)** | Deep semantic nuance, false friends, fiqh/kalam accuracy, natural Bangla rhythm | `inherit` (or `pro`) | **Cross-family top-tier reviewer** (e.g., Gemini Pro reviewing Claude translation, or Claude Opus/Sonnet reviewing Gemini translation) |
+
+### Operating Guidelines
+
+1. **Cross-family second opinion in `/swarm`:** When running a multi-provider `/swarm`, pairing a Translator from one model family (e.g., Claude) with Reviewer B from another (e.g., Gemini Pro) catches stylistic calques and blind spots that a single model family can share.
+2. **Protect heavy-model quota with concurrency caps:** Run **at most 2–3 concurrent** heavy (`inherit`/`pro`/Opus) workers (Translators + Reviewer B). Feed the pipeline concurrently with `flash` workers for Vision OCR, independent OCR Verification, and Reviewer A so throughput stays high without hitting rate limits (`429 RESOURCE_EXHAUSTED`).
+3. **Never downgrade core craft:** Never use `flash_lite` for translation, theological review, or dense Nastaliq OCR, and never use `flash` as the sole Reviewer B for complex scholarly prose.
