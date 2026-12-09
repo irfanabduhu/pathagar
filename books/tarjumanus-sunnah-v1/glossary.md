@@ -420,3 +420,33 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | استنباط / استخراج | ইসতিমবাত (বিধান উদ্ভাবন) / ইসতিখরাজ (মাসআলা নিষ্কাশন) | Juristic deduction/derivation |
 | اسانیدِ ثابتہ | প্রমাণিত সনদ (আসানিদে সাবিতাহ) | Established chains of transmission |
 | نقشۂ عمل | বাস্তব কর্মরূপরেখা / বাস্তব নমুনা (নকশায়ে আমল) | Practical blueprint / model |
+| انیس | উনাইস | Companion (Unays al-Aslami; follow source honorifics strictly) |
+| حضرت عبدالرحمٰن بن یزید | হযরত আবদুর রহমান ইবনে ইয়াযিদ | Tabi'i (follow source honorifics strictly) |
+| حکم بن ابان | হাকাম ইবনে আবান | Early scholar |
+| عمران بن حصین | ইমরান ইবনে হুসাইন | Companion (follow source honorifics strictly) |
+| شیخ ابنِ ہمام | শায়খ ইবনুল হুমাম | Kamal al-Din Ibn al-Humam (follow source honorifics strictly) |
+| بحر العلوم | বাহরুল উলুম | Allama Abdul Ali Bahrul Ulum Laknawi |
+| امام رازی رحمہ اللہ | ইমাম রাযি ﵀ | Imam Fakhr al-Din al-Razi (follow source honorifics strictly) |
+| مکحول | মাকহুল | Tabi'i jurist (Makhul al-Shami) |
+| حافظ ابو عمر | হাফেজ আবু উমর | Kunyah of Ibn Abd al-Barr |
+| حسان بن عطیہ | হাসসান ইবনে আতিয়্যাহ | Tabi'i scholar |
+| جبرئیل علیہ السلام | জিবরাইল ﵇ | Angel Jibril (follow source honorifics strictly) |
+| وفدِ بنی المنتفق | বনুল মুনতাফিক প্রতিনিধিদল | Delegation of Banu al-Muntafiq |
+| الجامع الصحیح المسند | *আল-জামেউস সহিহুল মুসনাদ* | Full title of *Sahih Bukhari* |
+| رسائل الارکان | *রাসাইলুল আরকান* | *Rasa'il al-Arkan* by Bahrul Ulum |
+| زاد المعاد | *যাদুল মাআদ* | *Zad al-Ma'ad* by Ibn al-Qayyim |
+| مختصر جامع بیان العلم | *মুখতাসার জামে বায়ানিল ইলম* | Abridgement of *Jami' Bayan al-'Ilm* |
+| علم حدیث | *ইলমে হাদিস* | Book by Aslam Jairajpuri |
+| تعزیراتِ ہند | ভারতীয় দণ্ডবিধি (*তা'যিরাতে হিন্দ*) | Indian Penal Code |
+| جوامع الکلم | জাওয়ামিউল কালিম (অল্প কথায় ব্যাপক অর্থবহ বাণী) | Concise yet comprehensive speech |
+| جامعیت | ব্যাপকতা ও পূর্ণাঙ্গতা (জামিয়্যাত) | Comprehensiveness of the Quran / Prophetic speech |
+| سہلِ ممتنع | সাহলে মুমতানা (আপাত-সহজ অথচ অনুকরণের অসাধ্য বাগ্মিতা) | Inimitable simplicity |
+| دلالة طرد ودلالة عكس | দ্বিমুখী অর্থনির্দেশ (দালালাতে তারদ ও দালালাতে আকস) | Positive and converse legal indication |
+| دلالتِ حقیقی / دلالتِ اضافی | প্রকৃত অর্থনির্দেশনা (হাকিকি) / আপেক্ষিক অর্থনির্দেশনা (ইযাফি) | Ibn Qayyim's two modes of textual indication |
+| قائلینِ حدیث | হাদিসের প্রবক্তা (কায়িলিনে হাদিস) | Proponents of Hadith (contrasted with `منکرینِ حدیث`) |
+| ظاہری فرقہ | যাহিরি মাজহাব | Zahiri school |
+| قراض / ام ولد | কিরাজ (মুদারাবা বা মূলধন-শ্রম অংশীদারি ব্যবসা) / উম্মে ওয়ালাদ (মনিবের সন্তানের মা দাসী) | Fiqh terms |
+| وحیِ متلو / غیر متلو | মাতলু ওহি / গাইরে মাতলু ওহি | Recited vs non-recited revelation |
+| تعدیلِ ارکان / قعدۂ اولیٰ / فاتحہ خلف الامام | তা'দিলে আরকান / প্রথম বৈঠক (কা'দায়ে উলা) / ফাতিহা খালফাল ইমাম | Fiqh prayer terms |
+| صیغۂ امر / امر و نہی | আদেশসূচক পদ (সিগায়ে আমর) / আদেশ ও নিষেধ (আমর ও নাহি) | Usul al-fiqh terms |
+| سلف و خلف | সালাফ ও খালাফ | Earlier and later generations of scholars |
