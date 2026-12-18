@@ -32,6 +32,7 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | دارالعلوم دیوبند | দারুল উলুম দেওবন্দ | Darul Uloom Deoband |
 | دار المصنفین | দারুল মুসান্নিফিন | Darul Musannifin, Azamgarh |
 | مکہ معظمہ | মক্কা মুআযযামা | Makkah |
+| علیگڑھ مسلم یونیورسٹی | আলিগড় মুসলিম বিশ্ববিদ্যালয় | Aligarh Muslim University |
 
 ## Books & Periodicals
 
@@ -44,6 +45,13 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | منصب نبوت اور اس کے عالی مقام حاملین | *মানসাবে নবুয়ত ও তার মহান ধারকগণ* (বা *মানসাবে নবুয়ত আওর উসকে আলি মাকাম হামিলিন*) | Book by Maulana Nadwi; use consistent Urdu title in italics `*মানসাবে নবুয়ত আওর উসকে আলি মাকাম হামিলিন*` |
 | پرانے چراغ | *পুরানে চেরাগ* | Biographical sketches by Maulana Nadwi |
 | حدیث پاکستان | *হাদিসে পাকিস্তান* | Speeches in Pakistan by Maulana Nadwi |
+| تحفہ انسانیت | *তুহফায়ে ইনসানিয়াত* | Book by Maulana Nadwi |
+| انسانی علوم کے میدان میں اسلام کا انقلابی و تعمیری کردار | *ইনসানি উলুম কে ময়দান মেঁ ইসলাম কা ইনকিলাবি ও তামিরি কিরদার* | Work by Maulana Nadwi |
+| کاروانِ زندگی | *কারওয়ানে যিন্দেগি* | Autobiography of Maulana Nadwi |
+| تحفہ کشمیر | *তুহফায়ে কাশ্মীর* | Work by Maulana Nadwi |
+| بانگ درا (ماہنامہ، لکھنؤ) | *বাঙ্গে দারা* | Urdu monthly from Lucknow |
+| صبح صادق | *সুবহে সাদিক* | Periodical cited in Ch. 1 Essay 6 |
+| نئی دنیا (قرآن نمبر) | *নয়ি দুনিয়া* কুরআন সংখ্যা | Urdu periodical special issue |
 
 ## Recurring Terms
 
@@ -72,3 +80,20 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | متکلم | মুতাকাল্লিম (ইলমে কালামের পণ্ডিত) | Scholar of kalam |
 | تحتی برّاعظم | উপমহাদেশ | Indian subcontinent |
 | سِرّی نماز | সিররি (অনুচ্চ স্বরে) নামাজ | Silent prayer |
+| اجتباء | ইজতিবা (মনোনয়ন) | Divine selection/choosing |
+| انابت | ইনাবাত (আল্লাহ-অভিমুখিতা) | Penitently turning to Allah |
+| معاد | মাআদ (পরকাল) | The Hereafter |
+| شاذ رائے | শায (ব্যতিক্রমী) মতামত | Isolated/anomalous opinion |
+| افادہ | ইফাদা (জ্ঞান ও উপকারিতা) | Spiritual/scholarly benefit |
+| تدبر | তাদাব্বুর (গভীর চিন্তাভাবনা) | Deep reflection on the Quran |
+| خلافتِ الٰہی | আল্লাহর খিলাফত | Divine vicegerency |
+| مورثِ اعلیٰ | আদি পিতা | Progenitor (Prophet Adam ﵇) |
+| تسبیح و تقدیس | তাসবিহ ও তাকদিস (পবিত্রতা ও মহিমা ঘোষণা) | Glorification and sanctification of Allah |
+| ربوبیتِ عامہ | সর্বব্যাপী রুবুবিয়াত (প্রতিপালকত্ব) | Universal Divine lordship |
+| رحمانیت تامہ | পরিপূর্ণ রহমানিয়াত (দয়াশীলতা) | Complete Divine mercy |
+| انبیاء و مرسلین | আম্বিয়া ও মুরসালিন | Prophets and Messengers |
+| بعثت | বি'সাত (প্রেরিত হওয়া) | Prophetic mission/sending |
+| اشراقیت | ইশরাকিয়াত (মরমি অন্তর্দৃষ্টিবাদ) | Illuminationism |
+| اسوۂ حسنہ | উসওয়ায়ে হাসানা (উত্তম আদর্শ) | Prophetic exemplary conduct |
+| خدا فراموشی / خود فراموشی | আল্লাহ-বিস্মৃতি / আত্মবিস্মৃতি | Forgetting Allah / forgetting oneself |
+| صاحبِ کلام | সাহিবে কালাম (কালামের মালিক) | Author/Owner of the Divine Speech |
