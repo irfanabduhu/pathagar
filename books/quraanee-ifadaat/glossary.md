@@ -19,6 +19,12 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | مولانا سید حسین احمد مدنیؒ | মাওলানা সাইয়্যিদ হুসাইন আহমদ মাদানি ﵀ | Follow source honorifics strictly |
 | مولانا سید سلیمان ندویؒ / سید صاحب | মাওলানা সাইয়্যিদ সুলাইমান নদবি ﵀ / সাইয়্যিদ সাহেব | Follow source honorifics strictly |
 | مولانا حمید الدین فراہیؒ | মাওলানা হামিদুদ্দিন ফারাহি ﵀ | Follow source honorifics strictly |
+| توقلق تیمور / تغلق تیمور | তুকলুক তৈমুর / তুঘলক তৈমুর | Keep `তুকলুক` vs `তুঘলক` matching source spelling |
+| شیخ جمال الدین | শায়খ জামালুদ্দিন | Iranian spiritual figure (follow source honorifics strictly) |
+| فیروز تغلق | ফিরোজ তুঘলক | Sultan Firuz Shah Tughlaq |
+| ڈاکٹر شیخ عنایت اللہ | ড. শায়খ ইনায়াতুল্লাহ | Urdu translator of Thomas W. Arnold's *The Preaching of Islam* |
+| شیخ رشید الدین | শায়খ রশিদুদ্দিন | Son of Shaykh Jamaluddin (follow source honorifics strictly) |
+| آرنلڈ | আর্নল্ড | Sir Thomas W. Arnold |
 
 ## Places & Institutions
 
@@ -33,6 +39,9 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | دار المصنفین | দারুল মুসান্নিফিন | Darul Musannifin, Azamgarh |
 | مکہ معظمہ | মক্কা মুআযযামা | Makkah |
 | علیگڑھ مسلم یونیورسٹی | আলিগড় মুসলিম বিশ্ববিদ্যালয় | Aligarh Muslim University |
+| کاشغر | কাশগর | Kashgar |
+| ترکستان | তুর্কিস্তান | Turkestan |
+| جزیرۃ العرب | আরব উপদ্বীপ | Arabian Peninsula |
 
 ## Books & Periodicals
 
@@ -53,6 +62,8 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | صبح صادق | *সুবহে সাদিক* | Periodical cited in Ch. 1 Essay 6 |
 | نئی دنیا (قرآن نمبر) | *নয়ি দুনিয়া* কুরআন সংখ্যা | Urdu periodical special issue |
 | دعوت و تبلیغ کا معجزانہ اسلوب | *দাওয়াত ও তাবলিগ কা মুজিযানা উসলুব* | Work/essay cited on Ch. 2 cover |
+| دعوت اسلام | *দাওয়াতে ইসলাম* | Urdu translation of T. W. Arnold's *The Preaching of Islam* |
+| تاریخ دعوت و عزیمت | *তারিখে দাওয়াত ও আজিমত* | Historical series by Maulana Nadwi |
 
 ## Recurring Terms
 
@@ -104,3 +115,8 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | مجددین | মুজাদ্দিদগণ (সংস্কারক) | Renewers/reformers of Islam |
 | قیافہ شناسی | কিয়াফা-শনাসি (চেহারা দেখে মানুষ চেনার ক্ষমতা) | Physiognomy / discerning character |
 | ایجابی / سلبی | ইতিবাচক / নেতিবাচক | Positive/constructive vs negative/polemical approach |
+| کلمۂ طیبہ | কালিমায়ে তাইয়্যিবাহ | Good/pure word (Surah Ibrahim 14:24) |
+| شجرۂ طیبہ | শাজারায়ে তাইয়্যিবাহ | Good/pure tree (Surah Ibrahim 14:24) |
+| داعی الی اللہ | দাঈ ইলাল্লাহ (আল্লাহর পথে আহ্বানকারী) | Caller to Allah |
+| موعظتِ حسنہ | মাওয়িযাতে হাসানা (উত্তম উপদেশ) | Good/kindly admonition |
+| مداہنت | মুদাহানাত (নীতিহীন আপসকামিতা) | Unprincipled compromise |
