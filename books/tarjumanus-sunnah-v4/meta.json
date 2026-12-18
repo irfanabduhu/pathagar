@@ -7,17 +7,6 @@
   "author": "مولانا بدر عالم میرٹھی ﵀",
   "source_url": "https://archive.org/details/Tarjuman-us-Sunnah-4Volumes-ByShaykhBadr-e-AalamMeerathir.a",
   "printed_pages": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
     12,
     13,
     14,
@@ -561,5 +550,7 @@
     552,
     553
   ],
-  "headings": []
+  "headings": [],
+  "pdf_start_page": 12,
+  "total_pdf_pages": 553
 }
