@@ -28,6 +28,10 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | ربعی ابن عامرؓ | রিবঈ ইবনে আমির ﵁ | Companion (follow source honorifics strictly) |
 | رستم | রুস্তম | Persian commander |
 | رفیق وفا الدجانی | রফিক ওয়াফা আদ-দাজানি | Jordanian archaeologist |
+| حضرت سیدنا عمر بن خطابؓ | হযরত সাইয়্যিদুনা উমর ইবনে খাত্তাব ﵁ | Second Caliph (follow source honorifics strictly) |
+| امام غزالیؒ | ইমাম গাজ্জালি ﵀ | Imam al-Ghazali (follow source honorifics strictly) |
+| مولانا خالد رومی | মাওলানা খালিদ রুমি | Mawlana Khalid al-Baghdadi / al-Rumi (follow source honorifics strictly) |
+| حضرت شاہ غلام علی صاحب / شاہ غلام صاحب | হযরত শাহ গোলাম আলি সাহেব / শাহ গোলাম সাহেব | Shah Ghulam Ali Dehlawi (follow source honorifics strictly) |
 
 ## Places & Institutions
 
@@ -48,6 +52,10 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | شام و فلسطین | শাম ও ফিলিস্তিন | Levant / Syria and Palestine |
 | رومن امپائر | রোমান সাম্রাজ্য | Roman Empire |
 | شرق اردن | পূর্ব জর্ডান | Transjordan / Jordan |
+| دارِ ارقم | দারে আরকাম | House of al-Arqam in Makkah |
+| شعب ابی طالب | শিআবে আবি তালিব | Valley/pass of Abu Talib |
+| مدینہ طیبہ | মদিনা তাইয়্যিবাহ | Madinah |
+| مکہ مکرمہ | মক্কা মুকাররামা | Makkah |
 
 ## Books & Periodicals
 
@@ -78,6 +86,7 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | معرکۂ ایمان و مادیت | *মা'রাকায়ে ঈমান ও মাদ্দিয়াত* | Maulana Nadwi's book on Surah Al-Kahf |
 | اکتشاف الکہف واصحاب الکہف | *ইকতিশাফুল কাহফ ওয়া আসহাবিল কাহফ* | Book by Rafiq Wafa al-Dajani |
 | تحفہ دکن | *তুহফায়ে দাক্কান* | Book by Maulana Nadwi |
+| ایک اہم دینی دعوت | *এক আহাম দ্বীনি দাওয়াত* | Book by Maulana Nadwi |
 
 ## Recurring Terms
 
@@ -143,3 +152,11 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | اسمائے حسنیٰ | আসমায়ে হুসনা (সুন্দরতম নামসমূহ) | Beautiful Names of Allah |
 | شعائر | নিদর্শনসমূহ (শাআয়ির) | Symbols/rites of Islam |
 | اصحاب کہف | আসহাবে কাহফ | Companions of the Cave |
+| طیبات | তাইয়্যিবাত (পবিত্র বস্তুসমূহ) | Good/pure things & blessings |
+| یقین | ইয়াকিন (দৃঢ় বিশ্বাস) | Certitude / conviction |
+| معرفت | মা'রিফাত (আল্লাহর পরিচয়) | Gnosis / spiritual knowledge of Allah |
+| احسان | ইহসান | Spiritual excellence |
+| مشاہدہ | মুশাহাদা (আল্লাহর সান্নিধ্য প্রত্যক্ষ করা) | Direct spiritual witnessing |
+| غیرتِ خداوندی | আল্লাহর গাইরত (আত্মমর্যাদাবোধ) | Divine jealousy / sense of honor |
+| ریاضات | রিয়াযাত (আত্মিক সাধনা) | Spiritual discipline/striving |
+| رحمتِ مطلق | নিরঙ্কুশ রহমত (রহমতে মুতলাক) | Unqualified / absolute mercy |
