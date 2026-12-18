@@ -27,6 +27,7 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | آرنلڈ | আর্নল্ড | Sir Thomas W. Arnold |
 | ربعی ابن عامرؓ | রিবঈ ইবনে আমির ﵁ | Companion (follow source honorifics strictly) |
 | رستم | রুস্তম | Persian commander |
+| رفیق وفا الدجانی | রফিক ওয়াফা আদ-দাজানি | Jordanian archaeologist |
 
 ## Places & Institutions
 
@@ -44,6 +45,9 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | کاشغر | কাশগর | Kashgar |
 | ترکستان | তুর্কিস্তান | Turkestan |
 | جزیرۃ العرب | আরব উপদ্বীপ | Arabian Peninsula |
+| شام و فلسطین | শাম ও ফিলিস্তিন | Levant / Syria and Palestine |
+| رومن امپائر | রোমান সাম্রাজ্য | Roman Empire |
+| شرق اردن | পূর্ব জর্ডান | Transjordan / Jordan |
 
 ## Books & Periodicals
 
@@ -70,6 +74,10 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | اسلامیت اور مغربیت کی کشمکش | *ইসলামিয়াত আওর মাগরিবিয়াত কি কাশমাকাশ* | Book by Maulana Nadwi |
 | اسلام کے قلعے | *ইসলাম কে কেল্লে* | Book by Maulana Nadwi |
 | الفرقان | *আল-ফুরকান* | Urdu Islamic monthly periodical |
+| دو انسانی چہرے قرآنی مرقع میں | *দো ইনসানি চেহরে কুরআনি মুরাক্কা মেঁ* | Book by Maulana Nadwi |
+| معرکۂ ایمان و مادیت | *মা'রাকায়ে ঈমান ও মাদ্দিয়াত* | Maulana Nadwi's book on Surah Al-Kahf |
+| اکتشاف الکہف واصحاب الکہف | *ইকতিশাফুল কাহফ ওয়া আসহাবিল কাহফ* | Book by Rafiq Wafa al-Dajani |
+| تحفہ دکن | *তুহফায়ে দাক্কান* | Book by Maulana Nadwi |
 
 ## Recurring Terms
 
@@ -130,3 +138,8 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | خیر الأمم | খাইরুল উমাম (সকল উম্মতের শ্রেষ্ঠ) | Best of nations |
 | احتساب | ইহতিসাব (জবাবদিহি নিশ্চিত করা) | Moral accountability/oversight |
 | عبدیت | আবদিয়াত (বন্দেগি) | Servitude/devotion to Allah |
+| ایمان و استقامت | ঈমান ও ইস্তিকামাত | Chapter 3 title |
+| جواں مرد | অকুতোভয় তরুণ | Rendering of Arabic `فِتْيَةٌ` in Essay 12 |
+| اسمائے حسنیٰ | আসমায়ে হুসনা (সুন্দরতম নামসমূহ) | Beautiful Names of Allah |
+| شعائر | নিদর্শনসমূহ (শাআয়ির) | Symbols/rites of Islam |
+| اصحاب کہف | আসহাবে কাহফ | Companions of the Cave |
