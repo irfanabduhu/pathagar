@@ -32,6 +32,11 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | امام غزالیؒ | ইমাম গাজ্জালি ﵀ | Imam al-Ghazali (follow source honorifics strictly) |
 | مولانا خالد رومی | মাওলানা খালিদ রুমি | Mawlana Khalid al-Baghdadi / al-Rumi (follow source honorifics strictly) |
 | حضرت شاہ غلام علی صاحب / شاہ غلام صاحب | হযরত শাহ গোলাম আলি সাহেব / শাহ গোলাম সাহেব | Shah Ghulam Ali Dehlawi (follow source honorifics strictly) |
+| اقبال | ইকবাল | Allama Iqbal (follow source honorifics strictly) |
+| موسیٰ (علیہ السلام) | মুসা ﵇ | Prophet Musa (follow source honorifics strictly) |
+| فرعون | ফেরাউন | Pharaoh |
+| امیر شکیب ارسلان | আমির শাকিব আরসালান | Amir Shakib Arslan (follow source honorifics strictly) |
+| حضرت خالد رضی اللہ تعالیٰ عنہ | হযরত খালিদ ﵁ | Companion Khalid ibn al-Walid (follow source honorifics strictly) |
 
 ## Places & Institutions
 
@@ -87,6 +92,7 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | اکتشاف الکہف واصحاب الکہف | *ইকতিশাফুল কাহফ ওয়া আসহাবিল কাহফ* | Book by Rafiq Wafa al-Dajani |
 | تحفہ دکن | *তুহফায়ে দাক্কান* | Book by Maulana Nadwi |
 | ایک اہم دینی دعوت | *এক আহাম দ্বীনি দাওয়াত* | Book by Maulana Nadwi |
+| نئی دنیا امریکہ میں صاف صاف باتیں | *নয়ি দুনিয়া আমেরিকা মেঁ সাফ সাফ বাতেঁ* | Speeches in America by Maulana Nadwi |
 
 ## Recurring Terms
 
@@ -160,3 +166,10 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | غیرتِ خداوندی | আল্লাহর গাইরত (আত্মমর্যাদাবোধ) | Divine jealousy / sense of honor |
 | ریاضات | রিয়াযাত (আত্মিক সাধনা) | Spiritual discipline/striving |
 | رحمتِ مطلق | নিরঙ্কুশ রহমত (রহমতে মুতলাক) | Unqualified / absolute mercy |
+| صبر | সবর | Patience / steadfastness (especially in lexical discussion) |
+| توکل | তাওয়াক্কুল (আল্লাহর ওপর ভরসা) | Reliance on Allah |
+| رباط | রিবাত | Secure frontier/garrison station where believers stand united |
+| خودی | খুদি (আত্মচেতনা ও আত্মমর্যাদা) | Iqbalian concept of selfhood |
+| اہلِ بدر | আহলে বদর | Companions/fighters of Badr |
+| منشور | ইশতেহার | Charter / manifesto |
+| دستورالعمل | কর্মনির্দেশিকা | Code of conduct / guiding program |
