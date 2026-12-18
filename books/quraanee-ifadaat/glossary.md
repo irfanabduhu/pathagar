@@ -52,6 +52,7 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | بانگ درا (ماہنامہ، لکھنؤ) | *বাঙ্গে দারা* | Urdu monthly from Lucknow |
 | صبح صادق | *সুবহে সাদিক* | Periodical cited in Ch. 1 Essay 6 |
 | نئی دنیا (قرآن نمبر) | *নয়ি দুনিয়া* কুরআন সংখ্যা | Urdu periodical special issue |
+| دعوت و تبلیغ کا معجزانہ اسلوب | *দাওয়াত ও তাবলিগ কা মুজিযানা উসলুব* | Work/essay cited on Ch. 2 cover |
 
 ## Recurring Terms
 
@@ -97,3 +98,9 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | اسوۂ حسنہ | উসওয়ায়ে হাসানা (উত্তম আদর্শ) | Prophetic exemplary conduct |
 | خدا فراموشی / خود فراموشی | আল্লাহ-বিস্মৃতি / আত্মবিস্মৃতি | Forgetting Allah / forgetting oneself |
 | صاحبِ کلام | সাহিবে কালাম (কালামের মালিক) | Author/Owner of the Divine Speech |
+| دعوت و عزیمت | দাওয়াত ও আজিমত | Chapter 2 title |
+| داعی | দাঈ | Islamic caller/preacher (avoid `দায়ী` = culpable) |
+| حکمت | হিকমত (প্রজ্ঞা) | Wisdom |
+| مجددین | মুজাদ্দিদগণ (সংস্কারক) | Renewers/reformers of Islam |
+| قیافہ شناسی | কিয়াফা-শনাসি (চেহারা দেখে মানুষ চেনার ক্ষমতা) | Physiognomy / discerning character |
+| ایجابی / سلبی | ইতিবাচক / নেতিবাচক | Positive/constructive vs negative/polemical approach |
