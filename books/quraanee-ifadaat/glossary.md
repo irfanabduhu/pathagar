@@ -25,6 +25,8 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | ڈاکٹر شیخ عنایت اللہ | ড. শায়খ ইনায়াতুল্লাহ | Urdu translator of Thomas W. Arnold's *The Preaching of Islam* |
 | شیخ رشید الدین | শায়খ রশিদুদ্দিন | Son of Shaykh Jamaluddin (follow source honorifics strictly) |
 | آرنلڈ | আর্নল্ড | Sir Thomas W. Arnold |
+| ربعی ابن عامرؓ | রিবঈ ইবনে আমির ﵁ | Companion (follow source honorifics strictly) |
+| رستم | রুস্তম | Persian commander |
 
 ## Places & Institutions
 
@@ -64,6 +66,10 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | دعوت و تبلیغ کا معجزانہ اسلوب | *দাওয়াত ও তাবলিগ কা মুজিযানা উসলুব* | Work/essay cited on Ch. 2 cover |
 | دعوت اسلام | *দাওয়াতে ইসলাম* | Urdu translation of T. W. Arnold's *The Preaching of Islam* |
 | تاریخ دعوت و عزیمت | *তারিখে দাওয়াত ও আজিমত* | Historical series by Maulana Nadwi |
+| تحفۂ پاکستان | *তুহফায়ে পাকিস্তান* | Book by Maulana Nadwi |
+| اسلامیت اور مغربیت کی کشمکش | *ইসলামিয়াত আওর মাগরিবিয়াত কি কাশমাকাশ* | Book by Maulana Nadwi |
+| اسلام کے قلعے | *ইসলাম কে কেল্লে* | Book by Maulana Nadwi |
+| الفرقان | *আল-ফুরকান* | Urdu Islamic monthly periodical |
 
 ## Recurring Terms
 
@@ -120,3 +126,7 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | داعی الی اللہ | দাঈ ইলাল্লাহ (আল্লাহর পথে আহ্বানকারী) | Caller to Allah |
 | موعظتِ حسنہ | মাওয়িযাতে হাসানা (উত্তম উপদেশ) | Good/kindly admonition |
 | مداہنت | মুদাহানাত (নীতিহীন আপসকামিতা) | Unprincipled compromise |
+| امر بالمعروف و نہی عن المنکر | আমর বিল মা'রুফ ও নাহি আনিল মুনকার (সৎকাজের আদেশ ও অসৎকাজ থেকে নিষেধ) | Enjoining good and forbidding wrong |
+| خیر الأمم | খাইরুল উমাম (সকল উম্মতের শ্রেষ্ঠ) | Best of nations |
+| احتساب | ইহতিসাব (জবাবদিহি নিশ্চিত করা) | Moral accountability/oversight |
+| عبدیت | আবদিয়াত (বন্দেগি) | Servitude/devotion to Allah |
