@@ -49,6 +49,9 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | رابعہ بصریہ | রাবেয়া বসরি | Rabi'ah al-Adawiyyah of Basra (follow source honorifics strictly) |
 | حاتم | হাতেম | Hatim al-Ta'i (`حاتمہ` → `‘হাতেমা’`) |
 | شاہ محمد یعقوب صاحبؒ | শাহ মুহাম্মদ ইয়াকুব সাহেব ﵀ | Hazrat Shah Muhammad Yaqub Mujaddidi Bhopali ﵀ (follow source honorifics strictly) |
+| حفیظ جالندھری | হাফিজ জালন্ধরি | Urdu poet Hafeez Jalandhari |
+| ورقہ بن نوفل | ওয়ারাকা ইবনে নাওফাল | Arab scholar of Torah & Gospel at the time of bi'sath |
+| حضرت داؤد / حضرت سلیمان بن داؤدؑ | হযরত দাউদ / হযরত সুলাইমান ইবনে দাউদ ﵇ | Prophets Dawud & Sulayman (follow source honorifics strictly) |
 
 ## Places & Institutions
 
@@ -114,6 +117,9 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | نبی خاتم و دین کامل | *নবীয়ে খাতাম ও দ্বীনে কামিল* | Treatise by Maulana Nadwi |
 | خلفائے اربعہ کی ترتیب خلافت میں قدرت و حکمت الٰہی کی کار فرمائی | *খুলাফায়ে আরবাআ কি তারতিবে খিলাফত মেঁ কুদরত ও হিকমতে ইলাহি কি কারফারমাঈ* | Treatise/lecture by Maulana Nadwi |
 | عید الفطر کا پیغام | *ঈদুল ফিতর কা পয়গাম* | Printed Eid speech by Maulana Nadwi |
+| تہذیب و تمدن پر اسلام کے اثرات و احسانات | *তাহযিব ও তামাদ্দুন পর ইসলাম কে আসারাত ও ইহসানাত* | Book by Maulana Nadwi |
+| آئندہ نسلوں کے اسلام کی حفاظت | *আয়িন্দা নাসলোঁ কে ইসলাম কি হিফাজত* | Speech by Maulana Nadwi |
+| ایمان کی ذمہ داری | *ঈমান কি যিম্মেদারি* | Speech by Maulana Nadwi |
 
 ## Recurring Terms
 
@@ -241,3 +247,18 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | ایثار / عُرف / فطرتِ سلیم | ইসার (ত্যাগ ও পরার্থপরতা) / উরফ (প্রচলিত সুষ্ঠু রীতি) / সুস্থ স্বভাব (ফিতরাতে সালিম) | Essay 33 ethical terms |
 | اصلاح بین الناس / افساد ذات البین | ইসলাহে বাইনান-নাস (মানুষের মধ্যে মীমাংসা) / ইফসাদে যাত আল-বাইন (পারস্পরিক সম্পর্কের অবনতি ও ভাঙন) | *An-Nisa: 114* reconciliation vs discord |
 | شرفاء / سادات | সম্ভ্রান্ত শ্রেণি (শুরাফা) / সাদাত (সাইয়্যিদ বংশীয়) | Note `শুরাফা` (never `শুরফা` = balcony) |
+| تعلیم و تربیت | শিক্ষা ও তারবিয়াত | Chapter 6 title |
+| نبیٔ امّی | নবীয়ে উম্মি (অক্ষরজ্ঞানহীন নবী) | Unlettered Prophet ﷺ |
+| تزکیۂ نفس | তাযকিয়ায়ে নফস (আত্মশুদ্ধি) | Purification of the soul |
+| اخلاقِ رذیلہ / اخلاقِ فاضلہ | আখলাকে রাযিলা (নিন্দনীয় চরিত্র) / আখলাকে ফাদিলা (উত্তম চরিত্র) | Blameworthy vs praiseworthy character traits |
+| فضلاء | ফুদালা (উচ্চতর দ্বীনি স্নাতক) | Graduates/scholars of Islamic seminaries (consistent `দ` for `ض`) |
+| تفقہ / تفقہ فی الدین | তাফাক্কুহ / তাফাক্কুহ ফিদ-দ্বীন (দ্বীনের গভীর সমঝ) | Deep understanding of religion (*At-Tawbah: 122*) |
+| انذار | ইনযার (সতর্কীকরণ) | Warning/admonition (*At-Tawbah: 122*) |
+| مکلّف | মুকাল্লাফ (দায়িত্বপ্রাপ্ত) | Legally/religiously accountable |
+| مہلکات | মুহলিকাত (ধ্বংসাত্মক বিষয়সমূহ) | Spiritually destructive traits/acts |
+| ارتداد | ইরতিদাদ (ধর্মত্যাগ) | Apostasy |
+| تعمیم و تخصیص | তা'মিম ও তাখসিস (ব্যাপকতা ও নির্দিষ্টকরণ) | Usul al-fiqh terms (generalization & specification) |
+| علت و تعلیل | ইল্লত ও তা'লিল (কারণ ও উদ্দেশ্য) | Legal/grammatical rationale |
+| سابقین اولین | সাবিকিনে আউয়ালিন (প্রথম যুগের অগ্রগামী মুমিনগণ) | Foremost early believers |
+| اجتہاد | ইজতিহাদ | Independent juristic reasoning |
+| اتقان / اتقانِ علمی | ইতকান (নিপুণতা) / ইতকানে ইলমি (ইলমি পরিপক্বতা) | Mastery & scholarly rigor |
