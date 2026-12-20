@@ -62,6 +62,13 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | حضرت شیخ عبدالقادر جیلانیؒ / حضرت مجدد الف ثانیؒ / حضرت شاہ ولی اللہؒ | হযরত শায়খ আবদুল কাদের জিলানি ﵀ / হযরত মুজাদ্দিদে আলফে সানি ﵀ / হযরত শাহ ওয়ালিউল্লাহ ﵀ | Follow source honorifics strictly |
 | امام ابو حنیفہؒ / حضرت امام شافعیؒ / شیخ الاسلام ابن تیمیہؒ | ইমাম আবু হানিফা ﵀ / হযরত ইমাম শাফিঈ ﵀ / শায়খুল ইসলাম ইবনে তাইমিয়্যাহ ﵀ | Follow source honorifics strictly |
 | سیدنا ابو ایوب انصاریؓ / حضرت شاہ عبدالعزیز صاحبؒ | সাইয়্যিদুনা আবু আইয়ুব আনসারি ﵁ / হযরত শাহ আবদুল আজিজ সাহেব ﵀ | Follow source honorifics strictly |
+| حضرت عائشہؓ / حضرت عثمان غنیؓ / حضرت علیؓ بن ابی طالب | হযরত আয়েশা ﵂ / হযরত উসমান গনি ﵁ / হযরত আলি ইবনে আবি তালিব ﵁ | Follow source honorifics strictly |
+| حضرت ابی بن کعبؓ / حضرت زیدؓ بن ثابت / حضرت عبداللہ بن عباسؓ | হযরত উবাই ইবনে কা'ব ﵁ / হযরত যায়িদ ইবনে সাবিত ﵁ / হযরত আবদুল্লাহ ইবনে আব্বাস ﵁ | Follow source honorifics strictly |
+| حضرت عمرو بن العاصؓ / حضرت حمزہؓ / وحشیؓ / حضرت ضرار بن عمروؓ | হযরত আমর ইবনুল আস ﵁ / হযরত হামযা ﵁ / ওয়াহশি ﵁ / হযরত দিরার ইবনে আমর ﵁ | Follow source honorifics strictly |
+| حضرت حسن بصریؒ / حضرت فضیل بن عیاضؒ / حضرت معروف کرخیؒ / جنید بغدادیؒ | হযরত হাসান বসরি ﵀ / হযরত ফুদাইল ইবনে ইয়াদ ﵀ / হযরত মা'রুফ কারখি ﵀ / জুনাইদ বাগদাদি ﵀ | Follow source honorifics strictly |
+| امام احمد بن حنبلؒ / شیخ سعدیؒ / مولانا رومؒ / غالب | ইমাম আহমদ ইবনে হাম্বল ﵀ / শায়খ সাদি ﵀ / মাওলানা রুমি ﵀ / গালিব | Follow source honorifics strictly |
+| خواجہ بہاء الدین نقشبندی / خواجہ معین الدین چشتی / حضرت شہاب الدین سہروردی | খাজা বাহাউদ্দিন নকশবন্দি / খাজা মুঈনুদ্দিন চিশতি / হযরত শিহাবুদ্দিন সোহরাওয়ার্দি | Follow source honorifics strictly |
+| حضرت سید احمد شہیدؒ / حضرت مولانا رشید احمد گنگوہیؒ / حضرت مولانا فضل رحمن گنج مراد آبادی | হযরত সাইয়্যিদ আহমদ শহিদ ﵀ / হযরত মাওলানা রশিদ আহমদ গঙ্গোহি ﵀ / হযরত মাওলানা ফজলে রহমান গঞ্জমুরাদাবাদি | Follow source honorifics strictly |
 
 ## Places & Institutions
 
@@ -89,6 +96,8 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | ہندوستان | হিন্দুস্তান | India (matching Urdu `ہندوستان`) |
 | تکیہ دائرہ شاہ علم اللہ، میدان پور، رائے بریلی | তাকিয়া দায়েরায়ে শাহ আলমুল্লাহ, ময়দানপুর, রায়বেরেলি | Mosque/venue in Maidanpur, Raebareli (follow source honorifics strictly) |
 | مراکش | মরক্কো | Morocco |
+| یثرب / مدینۃ الرسول ﷺ / حجاز | ইয়াসরিব / মদিনাতুর রাসূল ﷺ / হিজাজ | Follow source honorifics strictly |
+| دکن / دہلی / حیدر آباد | দাক্ষিণাত্য / দিল্লি / হায়দরাবাদ | Book title remains `*তুহফায়ে দাক্কান*` |
 
 ## Books & Periodicals
 
@@ -135,6 +144,10 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | دریائے کابل سے دریائے یرموک تک | *দরিয়ায়ে কাবুল সে দরিয়ায়ে ইয়ারমুক তক* | Travelogue by Maulana Nadwi |
 | تحفہ مشرق | *তুহফায়ে মাশরিক* | Book by Maulana Nadwi |
 | روداد چمن | *রুদাদে চমন* | Work cited in Ch. 7 Essay 48 |
+| خواص۔ ملت میں ان کا مقام اور ذمہ داریاں | *খাওয়াস: মিল্লাত মেঁ উনকা মাকাম আওর যিম্মেদারিয়াঁ* | Work by Maulana Nadwi cited in Ch. 8 Essay 50 |
+| فسادات اور ہندوستانی مسلمان | *ফাসাদাত আওর হিন্দুস্তানি মুসলমান* | Work by Maulana Nadwi cited in Ch. 8 Essay 51 |
+| حالات کا نیا رخ اور علمائے دین کی ذمہ داری | *হালাত কা নয়া রুখ আওর উলামায়ে দ্বীন কি যিম্মেদারি* | Booklet/speech by Maulana Nadwi cited in Ch. 8 Essay 56 |
+| مشکوٰۃ / المنجد | *মিশকাত* / *আল-মুনজিদ* | Mishkat al-Masabih / Al-Munjid Arabic dictionary |
 
 ## Recurring Terms
 
@@ -289,3 +302,13 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | تواصی بالحق / تواصی بالصبر | তাওয়াসি বিল-হক (সত্যের উপদেশ) / তাওয়াসি বিস-সবর (ধৈর্যের উপদেশ) | Mutual enjoining of truth & patience (*Al-Asr: 3*) |
 | الوہیت / منہاج | উলুহিয়াত (ইলাহ বা উপাস্যত্ব) / মানহাজ (পদ্ধতি ও আদর্শ) | Divinity / Prophetic methodology |
 | اجتماعی ذہن / انفرادی ذہن | সামষ্টিক মানসিকতা / ব্যক্তিকেন্দ্রিক মানসিকতা | Collective vs individualistic mindset |
+| فرائض و ذمہ داریاں | কর্তব্য ও দায়িত্বসমূহ | Chapter 8 title |
+| مورچہ / معنوی مورچہ | প্রতিরক্ষা-ঘাঁটি (ঘাঁটি) / মা'নবি (আদর্শিক ও আত্মিক) ঘাঁটি | Urdu false friend (`মোরচা` in Bangla = rust) |
+| خواص | খাওয়াস (সমাজের অগ্রগণ্য, শিক্ষিত ও নেতৃস্থানীয় শ্রেণি) | Intellectual/leadership elite of the community |
+| اولو بقیہ (`أُولُو بَقِيَّةٍ`) | উলু বাকিয়্যাহ | Quranic term (*Hud: 116*) for people of living conscience |
+| اقتدار / استعلاء | কর্তৃত্ব ও ক্ষমতা / ইস্তি'লা (উচ্চতর কর্তৃত্ব) | Political authority / authoritative stance (*Al-Hajj: 41*) |
+| قبلہ نما / قطب نما | কিবলানুমা (কিবলা নির্দেশক কম্পাস) / কুতুবনুমা (দিকনির্দেশক কম্পাস) | Qibla compass / directional compass |
+| بعثت مقرونہ / توریث | বি'সাতে মাকরুনাহ (যুগল বি'সাত বা দ্বৈত প্রেরণ) / তাওরিস (উত্তরাধিকার অর্পণ) | Shah Waliullah's term / *Fatir: 32* |
+| رشک | রাশক (সৎ-ঈর্ষা ও বিস্ময়) | Positive emulation/admiration (distinct from `حسد` = envy) |
+| حاملِ قرآن / حاملینِ قرآن | কুরআনের ধারক (হামিলে কুরআন) / কুরআনের ধারকগণ (হামিলিনে কুরআন) | Bearers of the Quran |
+| سلوک / سالک / علم حضوری | সুলুক (আত্মিক সাধনার পথ) / সালিক (আত্মিক পথের পথিক) / ইলমে হুজুরি (প্রত্যক্ষ উপলব্ধি) | Spiritual wayfaring terms |
