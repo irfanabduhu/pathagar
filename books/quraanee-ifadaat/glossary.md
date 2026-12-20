@@ -69,6 +69,9 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | امام احمد بن حنبلؒ / شیخ سعدیؒ / مولانا رومؒ / غالب | ইমাম আহমদ ইবনে হাম্বল ﵀ / শায়খ সাদি ﵀ / মাওলানা রুমি ﵀ / গালিব | Follow source honorifics strictly |
 | خواجہ بہاء الدین نقشبندی / خواجہ معین الدین چشتی / حضرت شہاب الدین سہروردی | খাজা বাহাউদ্দিন নকশবন্দি / খাজা মুঈনুদ্দিন চিশতি / হযরত শিহাবুদ্দিন সোহরাওয়ার্দি | Follow source honorifics strictly |
 | حضرت سید احمد شہیدؒ / حضرت مولانا رشید احمد گنگوہیؒ / حضرت مولانا فضل رحمن گنج مراد آبادی | হযরত সাইয়্যিদ আহমদ শহিদ ﵀ / হযরত মাওলানা রশিদ আহমদ গঙ্গোহি ﵀ / হযরত মাওলানা ফজলে রহমান গঞ্জমুরাদাবাদি | Follow source honorifics strictly |
+| مولوی اسحاق جلیس صاحب | মৌলভি ইসহাক জালিস সাহেব | Maulana Muhammad Ishaq Jalees Nadwi (editor of *Ta'mir-e-Hayat*; follow source honorifics strictly) |
+| بلالؓ | বিলাল ﵁ | Mu'adhdhin of the Prophet ﷺ (follow source honorifics strictly) |
+| عمرو بن لحی / ابرہہ / عبد المطلب | আমর ইবনে লুহাই / আবরাহা / আবদুল মুত্তালিব | Figures in Makkah history (Essays 62–63) |
 
 ## Places & Institutions
 
@@ -98,6 +101,11 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | مراکش | মরক্কো | Morocco |
 | یثرب / مدینۃ الرسول ﷺ / حجاز | ইয়াসরিব / মদিনাতুর রাসূল ﷺ / হিজাজ | Follow source honorifics strictly |
 | دکن / دہلی / حیدر آباد | দাক্ষিণাত্য / দিল্লি / হায়দরাবাদ | Book title remains `*তুহফায়ে দাক্কান*` |
+| بلد امین / البلد الأمین | বালাদে আমিন / আল-বালাদুল আমিন | Makkah (*Surah At-Tin / Ibrahim*) |
+| مدینہ منورہ / طائف / بترا (PETRA) | মদিনা মুনাওয়ারা / তায়েফ / পেত্রা (Petra) | Cities in Ch. 9 |
+| نینوا / دجلہ و فرات | নিনেভা / দজলা ও ফোরাত | Nineveh / Tigris and Euphrates |
+| حرمین شریفین / بیت اللہ شریف / کعبۃ اللہ | হারামাইন শরিফাইন / বাইতুল্লাহ শরিফ / কাবাতুল্লাহ | Two Holy Sanctuaries / Ka'bah |
+| مسجد نبوی / مسجد اقصیٰ | মসজিদে নববি / মসজিদে আকসা | Prophet's Mosque / Al-Aqsa Mosque |
 
 ## Books & Periodicals
 
@@ -148,6 +156,10 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | فسادات اور ہندوستانی مسلمان | *ফাসাদাত আওর হিন্দুস্তানি মুসলমান* | Work by Maulana Nadwi cited in Ch. 8 Essay 51 |
 | حالات کا نیا رخ اور علمائے دین کی ذمہ داری | *হালাত কা নয়া রুখ আওর উলামায়ে দ্বীন কি যিম্মেদারি* | Booklet/speech by Maulana Nadwi cited in Ch. 8 Essay 56 |
 | مشکوٰۃ / المنجد | *মিশকাত* / *আল-মুনজিদ* | Mishkat al-Masabih / Al-Munjid Arabic dictionary |
+| تاریخ زوال روما / تاریخ اخلاق یورپ | *তারিখে যাওয়ালে রোমা* / *তারিখে আখলাকে ইউরোপ* | Gibbon's *Decline and Fall of the Roman Empire* / Lecky's *History of European Morals* |
+| محسن عالم ﷺ / نبی رحمت | *মুহসিনে আলম ﷺ* / *নবীয়ে রহমত* | Works by Maulana Nadwi cited in Ch. 9 |
+| تحفۂ بھٹکل / شفاخانے رحمت کا مظاہرہ | *তুহফায়ে ভাটকল* / *শিফাখানে রহমত কা মুযাহারা* | Speeches/booklets by Maulana Nadwi (`شفاخانے` = plural "Hospitals", not izafat) |
+| حرمین شریفین اور جزیرۃ العرب کے بیرونی مقیمین کی ذمہ داریاں اور اہل وطن کے حقوق | *হারামাইন শরিফাইন আওর জাযিরাতুল আরব কে বাইরুনি মুকিমিন কি যিম্মেদারিয়াঁ আওর আহলে ওয়াতন কে হুকুক* | Short title: `*হারামাইন শরিফাইন কি যিম্মেদারিয়াঁ*` |
 
 ## Recurring Terms
 
@@ -312,3 +324,11 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | رشک | রাশক (সৎ-ঈর্ষা ও বিস্ময়) | Positive emulation/admiration (distinct from `حسد` = envy) |
 | حاملِ قرآن / حاملینِ قرآن | কুরআনের ধারক (হামিলে কুরআন) / কুরআনের ধারকগণ (হামিলিনে কুরআন) | Bearers of the Quran |
 | سلوک / سالک / علم حضوری | সুলুক (আত্মিক সাধনার পথ) / সালিক (আত্মিক পথের পথিক) / ইলমে হুজুরি (প্রত্যক্ষ উপলব্ধি) | Spiritual wayfaring terms |
+| نبیٔ رحمت اور مقدس مقامات | রহমতের নবী ও পবিত্র স্থানসমূহ | Chapter 9 title |
+| رحمۃ للعالمین ﷺ / رحمتِ عالمؐ | রাহমাতুল্লিল আলামিন ﷺ / রহমতে আলম ﷺ | Mercy to the Worlds (*Al-Anbiya: 107*; follow source honorifics strictly) |
+| کمیت / کیفیت | কাম্মিয়্যাত (পরিমাণ) / কাইফিয়্যাত (গুণমান) | Quantity vs. quality |
+| خیر القرون | খাইরুল কুরুন (সর্বোত্তম যুগ) | First three blessed generations of Islam |
+| بیت عتیق / بیت الحرام | বাইতে আতিক (প্রাচীন ও সম্মানিত গৃহ) / বাইতুল হারাম | Epithets of the Ka'bah |
+| عناصر اربعہ / اصحاب فیل | চারটি মূল উপাদান (আনাসিরে আরবাআ) / আসহাবে ফিল (হস্তীবাহিনী) | Four classical elements / People of the Elephant |
+| وادی غیر ذی زرع / اقامت صلوٰۃ | ওয়াদিয়ে গাইরে যি যার' (ফসলহীন উপত্যকা) / ইকামতে সালাত (নামাজ কায়েম) | *Surah Ibrahim: 37* |
+| معاش / اہل بصیرت | জীবিকা (মাআশ) / অন্তর্দৃষ্টিসম্পন্ন মানুষেরা (আহলে বাসিরাত) | Livelihood (paired with `মাআদ`) / people of insight |
