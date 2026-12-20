@@ -37,6 +37,15 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | فرعون | ফেরাউন | Pharaoh |
 | امیر شکیب ارسلان | আমির শাকিব আরসালান | Amir Shakib Arslan (follow source honorifics strictly) |
 | حضرت خالد رضی اللہ تعالیٰ عنہ | হযরত খালিদ ﵁ | Companion Khalid ibn al-Walid (follow source honorifics strictly) |
+| علی میاں ندوی | আলি মিয়াঁ নদবি | Author's popular name (follow source honorifics strictly) |
+| ابراہیمؑ / نوحؑ / ابراہیم و یعقوب علیہما السلام | ইবরাহিম ﵇ / নুহ ﵇ / ইবরাহিম ও ইয়াকুব ﵉ | Prophets (follow source honorifics strictly) |
+| آذر | আযর | Father of Prophet Ibrahim ﵇ |
+| مولانا آزاد | মাওলানা আজাদ | Maulana Abul Kalam Azad (follow source honorifics strictly) |
+| مولانا سید بلال عبدالحئی حسنی ندوی | মাওলানা সাইয়্যিদ বিলাল আবদুল হাই হাসানি নদবি | Transcriber of unpublished Raebareli speech in Essay 20 |
+| حضرت شعیبؑ | হযরত শুআইব ﵇ | Prophet Shu'ayb (follow source honorifics strictly) |
+| سینٹ پال | সেন্ট পল | Saint Paul (non-honorific pronoun `তার` when Nadwi uses `اس کی`) |
+| حضرت ابو بکر صدیق رضی اللہ عنہ | হযরত আবু বকর সিদ্দিক ﵁ | First Caliph (follow source honorifics strictly) |
+| حضرت عبداللہ بن مسعود | হযরত আবদুল্লাহ ইবনে মাসউদ | Companion (follow source honorifics strictly) |
 
 ## Places & Institutions
 
@@ -61,6 +70,8 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | شعب ابی طالب | শিআবে আবি তালিব | Valley/pass of Abu Talib |
 | مدینہ طیبہ | মদিনা তাইয়্যিবাহ | Madinah |
 | مکہ مکرمہ | মক্কা মুকাররামা | Makkah |
+| ہندوستان | হিন্দুস্তান | India (matching Urdu `ہندوستان`) |
+| تکیہ دائرہ شاہ علم اللہ، میدان پور، رائے بریلی | তাকিয়া দায়েরায়ে শাহ আলমুল্লাহ, ময়দানপুর, রায়বেরেলি | Mosque/venue in Maidanpur, Raebareli (follow source honorifics strictly) |
 
 ## Books & Periodicals
 
@@ -93,6 +104,12 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | تحفہ دکن | *তুহফায়ে দাক্কান* | Book by Maulana Nadwi |
 | ایک اہم دینی دعوت | *এক আহাম দ্বীনি দাওয়াত* | Book by Maulana Nadwi |
 | نئی دنیا امریکہ میں صاف صاف باتیں | *নয়ি দুনিয়া আমেরিকা মেঁ সাফ সাফ বাতেঁ* | Speeches in America by Maulana Nadwi |
+| تحفہ دین و دانش | *তুহফায়ে দ্বীন ও দানিশ* | Book by Maulana Nadwi |
+| رمضان اور اس کے تقاضے | *রমজান আওর উসকে তাকাযে* | Lectures/book by Maulana Nadwi |
+| ارکان اربعہ | *আরকানে আরবাআ* | Book by Maulana Nadwi (*The Four Pillars of Islam*) |
+| نبی خاتم و دین کامل | *নবীয়ে খাতাম ও দ্বীনে কামিল* | Treatise by Maulana Nadwi |
+| خلفائے اربعہ کی ترتیب خلافت میں قدرت و حکمت الٰہی کی کار فرمائی | *খুলাফায়ে আরবাআ কি তারতিবে খিলাফত মেঁ কুদরত ও হিকমতে ইলাহি কি কারফারমাঈ* | Treatise/lecture by Maulana Nadwi |
+| عید الفطر کا پیغام | *ঈদুল ফিতর কা পয়গাম* | Printed Eid speech by Maulana Nadwi |
 
 ## Recurring Terms
 
@@ -173,3 +190,32 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | اہلِ بدر | আহলে বদর | Companions/fighters of Badr |
 | منشور | ইশতেহার | Charter / manifesto |
 | دستورالعمل | কর্মনির্দেশিকা | Code of conduct / guiding program |
+| دین و عبادات | দ্বীন ও ইবাদত | Chapter 4 title |
+| حجۃ الوداع | বিদায় হজ (হজ্জাতুল বিদা) | Farewell Pilgrimage |
+| معاملات | মুআমালাত (লেনদেন ও সামাজিক আচরণ) | Transactions / social dealings |
+| حقوق اللہ / حقوق العباد | হক্কুল্লাহ (আল্লাহর হক) / হক্কুল ইবাদ (বান্দার হক) | Rights of Allah / Rights of fellow beings |
+| مرشدِ کامل | পরিপূর্ণ পথপ্রদর্শক (মুরশিদে কামিল) | Perfect spiritual guide |
+| بزرگان دین | বুযুর্গানে দ্বীন | Pious elders of the faith |
+| عبودیت | উবুদিয়াত (দাসত্ব ও বন্দেগি) | Servitude/devotion to Allah |
+| زہد | যুহদ (দুনিয়াবিমুখতা) | Ascetic detachment / renunciation of worldliness |
+| تحریف / تفریط | তাহরিফ (বিকৃতি) / তাফরিত (শৈথিল্য) | Textual/doctrinal distortion / negligence |
+| محبوبیت | মাহবুবিয়াত (প্রিয়ভাজন হওয়ার মর্যাদা) | Status of being beloved to Allah |
+| کلمۂ توحید | কালিমায়ে তাওহিদ | Declaration of divine oneness |
+| لازم / لازمی | লাযিম / লাযিমি (নিজের মধ্যেই সীমাবদ্ধ) | Intransitive / self-contained aspect of worship |
+| متعدی / تعدی | মুতাআদ্দি / তাআদ্দি (প্রভাব-বিস্তারকারী / প্রভাব-বিস্তার) | Transitive / outward-reaching effect of worship |
+| تذکیر / محاسبہ | তাযকির (স্মরণ করিয়ে দেওয়া ও উপদেশ দান) / মুহাসাবা (হিসাব গ্রহণ) | Reminder/admonition / self-reckoning |
+| استحضار | ইস্তিহযার (হৃদয়ে জাগ্রত করা) | Calling vividly to mind / spiritual presence |
+| خشوع / ابتہال | খুশু (বিনম্রতা) / ইবতিহাল (কাকুতি-মিনতি) | Humility in prayer / earnest supplication |
+| استعانت | ইস্তিআনাত (সাহায্য প্রার্থনা) | Seeking assistance (*Surah Al-Fatiha*) |
+| خضوع و استکانت | খুযু ও ইস্তিকানাত (নতিস্বীকার ও হীনমন্য বশ্যতা) | Submissiveness and servile dependence |
+| صراط مستقیم | সিরাতে মুস্তাকিম (সরল-সঠিক পথ) | The Straight Path (*Al-Fatiha: 6*) |
+| المغضوب علیهم / ضالّین | আল-মাগদুব আলাইহিম / দাল্লিন | Those incurring wrath / those gone astray (*Al-Fatiha: 7*) |
+| ضلالت | দালালাত (পথভ্রষ্টতা) | Misguidance / straying from the path |
+| مزاج | মানস-প্রকৃতি (মেজাজ) / স্বভাব-প্রকৃতি (মেজাজ) | Urdu false friend: ingrained temperament/disposition (never bare `মেজাজ` = mood) |
+| ملکہ | মালাকা (অন্তরে বদ্ধমূল প্রবণতা) | Deeply ingrained disposition / habitus |
+| فطرتِ انسانی | মানব-ফিতরাত (সহজাত প্রকৃতি) | Innate human nature |
+| اللہ جل شانہ | আল্লাহ জাল্লা শানুহু | Divine honorific (strictly when in source) |
+| توفیق | তাওফিক | Divine enablement / grace to do good |
+| عید الفطر / عید الاضحیٰ | ঈদুল ফিতর / ঈদুল আজহা | Eid al-Fitr / Eid al-Adha |
+| اشاعتِ دین / حفاظتِ دین | দ্বীনের প্রসার / দ্বীনের সংরক্ষণ | Propagation / preservation of the religion |
+| تمکین فی الارض | পৃথিবীতে সুদৃঢ় প্রতিষ্ঠা লাভ | Establishment/consolidation on earth (*Al-Hajj: 41*) |
