@@ -46,6 +46,9 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | سینٹ پال | সেন্ট পল | Saint Paul (non-honorific pronoun `তার` when Nadwi uses `اس کی`) |
 | حضرت ابو بکر صدیق رضی اللہ عنہ | হযরত আবু বকর সিদ্দিক ﵁ | First Caliph (follow source honorifics strictly) |
 | حضرت عبداللہ بن مسعود | হযরত আবদুল্লাহ ইবনে মাসউদ | Companion (follow source honorifics strictly) |
+| رابعہ بصریہ | রাবেয়া বসরি | Rabi'ah al-Adawiyyah of Basra (follow source honorifics strictly) |
+| حاتم | হাতেম | Hatim al-Ta'i (`حاتمہ` → `‘হাতেমা’`) |
+| شاہ محمد یعقوب صاحبؒ | শাহ মুহাম্মদ ইয়াকুব সাহেব ﵀ | Hazrat Shah Muhammad Yaqub Mujaddidi Bhopali ﵀ (follow source honorifics strictly) |
 
 ## Places & Institutions
 
@@ -72,6 +75,7 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | مکہ مکرمہ | মক্কা মুকাররামা | Makkah |
 | ہندوستان | হিন্দুস্তান | India (matching Urdu `ہندوستان`) |
 | تکیہ دائرہ شاہ علم اللہ، میدان پور، رائے بریلی | তাকিয়া দায়েরায়ে শাহ আলমুল্লাহ, ময়দানপুর, রায়বেরেলি | Mosque/venue in Maidanpur, Raebareli (follow source honorifics strictly) |
+| مراکش | মরক্কো | Morocco |
 
 ## Books & Periodicals
 
@@ -219,3 +223,21 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | عید الفطر / عید الاضحیٰ | ঈদুল ফিতর / ঈদুল আজহা | Eid al-Fitr / Eid al-Adha |
 | اشاعتِ دین / حفاظتِ دین | দ্বীনের প্রসার / দ্বীনের সংরক্ষণ | Propagation / preservation of the religion |
 | تمکین فی الارض | পৃথিবীতে সুদৃঢ় প্রতিষ্ঠা লাভ | Establishment/consolidation on earth (*Al-Hajj: 41*) |
+| تہذیب و معاشرت | সভ্যতা ও সমাজজীবন | Chapter 5 title |
+| اسلامی معاشرہ | ইসলামি সমাজ | Essay 26 title and recurring term |
+| حمیتِ جاہلیت | জাহিলিয়াতের হামিয়্যাত (অন্ধ জেদ ও অহমিকা) | *Al-Fath: 26* (`حَمِيَّةَ الْجَاهِلِيَّةِ`) |
+| لسانی عصبیت | ভাষাগত আসাবিয়্যাত (ভাষাকেন্দ্রিক সংকীর্ণ গোঁড়ামি) | Linguistic chauvinism/factionalism |
+| کلمۂ تقویٰ | কালিমায়ে তাকওয়া (তাকওয়ার কালিমা) | *Al-Fath: 26* (`كَلِمَةَ التَّقْوَىٰ`) |
+| تربیت | তারবিয়াত (প্রশিক্ষণ / প্রতিপালন ও চরিত্রগঠন) | Moral/spiritual upbringing |
+| اضاعت | ইদাআত (নষ্ট বা বিফল করা) | Arabic/Quranic term (*Aal-e-Imran: 195*; consistent `দ` for `ض`) |
+| ولایت / مجاہدہ / وجد | বেলায়েত (আল্লাহর নৈকট্য ও ওলি হওয়ার মর্যাদা) / মুজাহাদা (আত্মিক সাধনা) / ওয়াজদ (আধ্যাত্মিক ভাবোচ্ছ্বাস) | Spiritual concepts |
+| نکرہ / صیغہ | নাকিরাহ (অনির্দিষ্টবাচক) / সিগাহ (শব্দরূপ) | Arabic grammatical terms |
+| نفسِ واحدہ | একক সত্তা (নফসে ওয়াহিদা) | Single soul/origin of humankind (*An-Nisa: 1*) |
+| سائل / مسئول / تساؤل | সায়িল (প্রার্থী) / মাসউল (যার কাছে চাওয়া হয়) / তাসাউল (পারস্পরিক চাওয়া ও সাড়া দেওয়া) | Reciprocal interdependence (*An-Nisa: 1*) |
+| نامحرم | গাইরে মাহরাম | Non-mahram |
+| ازدواجی زندگی / عقد / ایجاب و قبول | দাম্পত্য জীবন / আকদ (বৈবাহিক চুক্তি) / ইজাব ও কবুল (বিবাহের প্রস্তাব ও সম্মতি) | Marriage terminology |
+| عدل / عیال اللہ / وظیفہ | আদল (ন্যায়বিচার) / আল্লাহর পরিবার / ওজিফা (নিত্যপাঠ্য) | Essay 32 recurring terms |
+| قلب قرآن / ثُلُثِ قرآن | কালবে কুরআন (কুরআনের হৃৎপিণ্ড) / সুলুসে কুরআন (কুরআনের এক-তৃতীয়াংশ) | Epithets of *Surah Al-Ikhlas* |
+| ایثار / عُرف / فطرتِ سلیم | ইসার (ত্যাগ ও পরার্থপরতা) / উরফ (প্রচলিত সুষ্ঠু রীতি) / সুস্থ স্বভাব (ফিতরাতে সালিম) | Essay 33 ethical terms |
+| اصلاح بین الناس / افساد ذات البین | ইসলাহে বাইনান-নাস (মানুষের মধ্যে মীমাংসা) / ইফসাদে যাত আল-বাইন (পারস্পরিক সম্পর্কের অবনতি ও ভাঙন) | *An-Nisa: 114* reconciliation vs discord |
+| شرفاء / سادات | সম্ভ্রান্ত শ্রেণি (শুরাফা) / সাদাত (সাইয়্যিদ বংশীয়) | Note `শুরাফা` (never `শুরফা` = balcony) |
