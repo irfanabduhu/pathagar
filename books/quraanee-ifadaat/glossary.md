@@ -52,6 +52,16 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | حفیظ جالندھری | হাফিজ জালন্ধরি | Urdu poet Hafeez Jalandhari |
 | ورقہ بن نوفل | ওয়ারাকা ইবনে নাওফাল | Arab scholar of Torah & Gospel at the time of bi'sath |
 | حضرت داؤد / حضرت سلیمان بن داؤدؑ | হযরত দাউদ / হযরত সুলাইমান ইবনে দাউদ ﵇ | Prophets Dawud & Sulayman (follow source honorifics strictly) |
+| حضرت شاہ عبدالقادر دہلویؒ / شاہ صاحبؒ | হযরত শাহ আবদুল কাদের দেহলবি ﵀ / শাহ সাহেব ﵀ | Follow source honorifics strictly |
+| حضرت مولانا اشرف علی صاحب تھانویؒ | হযরত মাওলানা আশরাফ আলি থানবি ﵀ | Follow source honorifics strictly |
+| مولانا عبدالماجد دریابادیؒ | মাওলানা আবদুল মাজিদ দরিয়াবাদি ﵀ | Follow source honorifics strictly |
+| مولوی فتح محمد صاحب جالندھریؒ | মৌলভি ফতেহ মুহাম্মদ জালন্ধরি ﵀ | Follow source honorifics strictly |
+| حضرت عیسیٰؑ / حضرت لوطؑ | হযরত ঈসা ﵇ / হযরত লুত ﵇ | Prophets Isa & Lut (follow source honorifics strictly) |
+| حضرت خواجہ برہان الدین غریب / حضرت خواجہ زین الدین | হযরত খাজা বোরহানুদ্দিন গরিব / হযরত খাজা যাইনুদ্দিন | Deccan Chishti saints (follow source honorifics strictly) |
+| حالیؔ | হালি | Urdu poet Maulana Altaf Husain Hali |
+| حضرت شیخ عبدالقادر جیلانیؒ / حضرت مجدد الف ثانیؒ / حضرت شاہ ولی اللہؒ | হযরত শায়খ আবদুল কাদের জিলানি ﵀ / হযরত মুজাদ্দিদে আলফে সানি ﵀ / হযরত শাহ ওয়ালিউল্লাহ ﵀ | Follow source honorifics strictly |
+| امام ابو حنیفہؒ / حضرت امام شافعیؒ / شیخ الاسلام ابن تیمیہؒ | ইমাম আবু হানিফা ﵀ / হযরত ইমাম শাফিঈ ﵀ / শায়খুল ইসলাম ইবনে তাইমিয়্যাহ ﵀ | Follow source honorifics strictly |
+| سیدنا ابو ایوب انصاریؓ / حضرت شاہ عبدالعزیز صاحبؒ | সাইয়্যিদুনা আবু আইয়ুব আনসারি ﵁ / হযরত শাহ আবদুল আজিজ সাহেব ﵀ | Follow source honorifics strictly |
 
 ## Places & Institutions
 
@@ -120,6 +130,11 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | تہذیب و تمدن پر اسلام کے اثرات و احسانات | *তাহযিব ও তামাদ্দুন পর ইসলাম কে আসারাত ও ইহসানাত* | Book by Maulana Nadwi |
 | آئندہ نسلوں کے اسلام کی حفاظت | *আয়িন্দা নাসলোঁ কে ইসলাম কি হিফাজত* | Speech by Maulana Nadwi |
 | ایمان کی ذمہ داری | *ঈমান কি যিম্মেদারি* | Speech by Maulana Nadwi |
+| خطرہ ارتداد اور اس کا حل | *খতরায়ে ইরতিদাদ আওর উসকা হল* | Printed speech by Maulana Nadwi |
+| تزکیہ و احسان یا سلوک و تصوف | *তাযকিয়া ও ইহসান ইয়া সুলুক ও তাসাউফ* | Book by Maulana Nadwi |
+| دریائے کابل سے دریائے یرموک تک | *দরিয়ায়ে কাবুল সে দরিয়ায়ে ইয়ারমুক তক* | Travelogue by Maulana Nadwi |
+| تحفہ مشرق | *তুহফায়ে মাশরিক* | Book by Maulana Nadwi |
+| روداد چمن | *রুদাদে চমন* | Work cited in Ch. 7 Essay 48 |
 
 ## Recurring Terms
 
@@ -262,3 +277,15 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | سابقین اولین | সাবিকিনে আউয়ালিন (প্রথম যুগের অগ্রগামী মুমিনগণ) | Foremost early believers |
 | اجتہاد | ইজতিহাদ | Independent juristic reasoning |
 | اتقان / اتقانِ علمی | ইতকান (নিপুণতা) / ইতকানে ইলমি (ইলমি পরিপক্বতা) | Mastery & scholarly rigor |
+| احکام و مطالبات | বিধান ও দাবিসমূহ | Chapter 7 title |
+| سیرت و کردار | চরিত্র ও জীবনাচার | Personal/collective character & conduct (distinct from `سیرت نبویؐ` → `সিরাতে নববি ﷺ`) |
+| آفاق و انفس | আফাক ও আনফুস (বহির্জগৎ ও অন্তর্জগৎ) | External & internal realms (*Fussilat: 53*) |
+| ہفت اقلیم | সপ্ত-ইকলিম (সমগ্র পৃথিবী) | Classical expression for the seven climes / entire world |
+| حَکَم / حاکم | হাকাম (বিচারক ও মীমাংসাকারী) / শাসক (হাকিম) | Arbiter vs ruler |
+| ما بہ الامتیاز / فرقان | স্বাতন্ত্র্যদানকারী বৈশিষ্ট্য (মা বিহিল ইমতিয়ায) / ফুরকান | Distinguishing quality (*Al-Anfal: 29*) |
+| ارادی | ইচ্ছানির্ভর | Urdu false friend: volitional / acquired by will (never `ঐচ্ছিক` = optional) |
+| کشتی نوحؑ / طوفان نوحؑ | নুহ ﵇-এর তরী / নুহ ﵇-এর মহাপ্লাবন | Use `তরী` (avoid Bangla `কিস্তি` = installment) |
+| حسنِ ظن / قطعیات | সুধারণা / অকাট্য বিষয়সমূহ (কাতইয়্যাত) | Good opinion of predecessors / definitive fundamentals |
+| تواصی بالحق / تواصی بالصبر | তাওয়াসি বিল-হক (সত্যের উপদেশ) / তাওয়াসি বিস-সবর (ধৈর্যের উপদেশ) | Mutual enjoining of truth & patience (*Al-Asr: 3*) |
+| الوہیت / منہاج | উলুহিয়াত (ইলাহ বা উপাস্যত্ব) / মানহাজ (পদ্ধতি ও আদর্শ) | Divinity / Prophetic methodology |
+| اجتماعی ذہن / انفرادی ذہن | সামষ্টিক মানসিকতা / ব্যক্তিকেন্দ্রিক মানসিকতা | Collective vs individualistic mindset |
