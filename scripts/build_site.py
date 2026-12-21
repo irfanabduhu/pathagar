@@ -125,6 +125,11 @@ def generate_site(books: list[Book]) -> None:
     # Generate pages for each book
     for b in books:
         src_href, src_label = b.source_link()
+
+        def printed_bn(n: int) -> str:
+            p = b.printed_pages[n - 1] if n - 1 < len(b.printed_pages) else None
+            return bn_num(p if p is not None else n)
+
         toc_data = []
         for ch in b.chapters:
             done_segs = sum(1 for seg in ch.segments if seg.bn is not None)
@@ -143,11 +148,15 @@ def generate_site(books: list[Book]) -> None:
                     "title_bn": ch.title_bn or "",
                     "title_src": ch.title_src,
                     "status": status,
+                    "printed_bn": printed_bn(ch.segments[0].page),
+                    "subs_count_bn": bn_num(len(ch.subs)),
                     "subs": [
                         {
                             "title_bn": sub.title_bn or "",
                             "title_src": sub.title_src,
                             "url": f"books/{b.id}/ch/{ch.no}/#p-{sub.page}",
+                            "page": sub.page,
+                            "printed_bn": printed_bn(sub.page),
                         }
                         for sub in ch.subs
                     ],
@@ -166,6 +175,9 @@ def generate_site(books: list[Book]) -> None:
                 "source_label": src_label,
                 "first_chapter_url": f"books/{b.id}/ch/1/" if b.chapters else "",
                 "toc": toc_data,
+                "chapter_count_bn": bn_num(len(b.chapters)) if len(b.chapters) > 1 else "",
+                # A one-chapter book lists its topics instead of its single chapter.
+                "topic_count_bn": bn_num(len(b.chapters[0].subs)) if len(b.chapters) == 1 and b.chapters[0].subs else "",
             },
         )
 
@@ -206,6 +218,7 @@ def generate_site(books: list[Book]) -> None:
                     "chapter_no_bn": bn_num(ch.no),
                     "chapter_total_bn": bn_num(total_chapters),
                     "chapter_title": ch_title,
+                    "chapter_title_src": ch.title_src if ch.title_bn and ch.title_src != b.name else "",
                     "show_ch_title": ch.no == 1 and bool(segments_data) and not (segments_data[0]["bn_html"] or "").startswith("<h2>"),
                     "page_range": page_range,
                     "first_page_url": f"books/{b.id}/{pages[0]}/",
@@ -213,6 +226,7 @@ def generate_site(books: list[Book]) -> None:
                     "pager": {
                         "prev": f"books/{b.id}/ch/{ch.no - 1}/" if ch.no > 1 else "",
                         "next": f"books/{b.id}/ch/{ch.no + 1}/" if ch.no < total_chapters else "",
+                        "next_title": (b.chapters[ch.no].title_bn or b.chapters[ch.no].title_src) if ch.no < total_chapters else "",
                         "up": f"books/{b.id}/",
                         "unit": "অধ্যায়",
                     },
@@ -241,6 +255,7 @@ def generate_site(books: list[Book]) -> None:
                     "page_no_bn": bn_num(n),
                     "printed_bn": bn_num(printed) if printed is not None and printed != n else "",
                     "chapter_url": f"books/{b.id}/ch/{ch_no}/#p-{n}" if ch_no else "",
+                    "chapter_no": ch_no or 0,
                     "source_href": page_src_href,
                     "source_label": page_src_label,
                     "progress_pct": round((n / b.total) * 100, 2),

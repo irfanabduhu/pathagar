@@ -1,13 +1,13 @@
-{{ $p := .pager }}
-{{ if .compact }}
-<nav class="pager compact" aria-label="পৃষ্ঠা পরিবর্তন">
-  {{ if $p.prev }}<a href="{{ $p.prev | relURL }}" rel="prev" aria-label="আগের {{ $p.unit }}">←</a>{{ else }}<span aria-hidden="true">←</span>{{ end }}
-  {{ if $p.next }}<a href="{{ $p.next | relURL }}" rel="next" aria-label="পরের {{ $p.unit }}">→</a>{{ else }}<span aria-hidden="true">→</span>{{ end }}
+{{/* End of a chapter or page. rel="prev"/"next" also drive keyboard arrows and swipe (reader.js). */}}
+{{ $p := . }}
+<nav class="next" aria-label="{{ $p.unit }}">
+  {{ if $p.next }}
+    <a class="go" href="{{ $p.next | relURL }}" rel="next"><small>পরের {{ $p.unit }}</small><span>{{ with $p.next_title }}{{ . }}{{ else }}পরের {{ $p.unit }}{{ end }}</span></a>
+  {{ else }}
+    <p class="done">এখানেই শেষ।</p>
+  {{ end }}
+  <p class="also">
+    {{ if $p.prev }}<a href="{{ $p.prev | relURL }}" rel="prev">আগের {{ $p.unit }}</a>{{ else }}<span></span>{{ end }}
+    <a href="{{ $p.up | relURL }}">সূচিপত্র</a>
+  </p>
 </nav>
-{{ else }}
-<nav class="pager" aria-label="পৃষ্ঠা পরিবর্তন">
-  {{ if $p.prev }}<a href="{{ $p.prev | relURL }}" rel="prev">← আগের {{ $p.unit }}</a>{{ else }}<span>← আগের {{ $p.unit }}</span>{{ end }}
-  <a href="{{ $p.up | relURL }}">সূচিপত্র</a>
-  {{ if $p.next }}<a href="{{ $p.next | relURL }}" rel="next">পরের {{ $p.unit }} →</a>{{ else }}<span>পরের {{ $p.unit }} →</span>{{ end }}
-</nav>
-{{ end }}

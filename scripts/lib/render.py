@@ -20,6 +20,7 @@ HEADING_BLOCK_RE = re.compile(r"^#{1,6}\s+([\s\S]*)$")
 RTL_LINE_RE = re.compile(r"^([\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF«].*)$", re.M)
 BOLD_RE = re.compile(r"\*\*(.+?)\*\*")
 ITALIC_RE = re.compile(r"\*(.+?)\*")
+FOOTNOTE_RE = re.compile(r"^\([০-৯\d]+\)\s")
 
 # Validation patterns for bn/*.md
 DISALLOWED_HEADING_RE = re.compile(r"^(?:#|###+)\s+", re.M)
@@ -62,7 +63,9 @@ def render_blocks(text: str) -> str:
         body = body.replace("\n", "<br>")
         body = BOLD_RE.sub(r"<strong>\1</strong>", body)
         body = ITALIC_RE.sub(r"<em>\1</em>", body)
-        rendered.append(f"<{tag}>{body}</{tag}>")
+        # A footnote: "(১) …" or "(1) …" at the start of a paragraph.
+        fn = tag == "p" and FOOTNOTE_RE.match(block)
+        rendered.append(f'<{tag} class="fn">{body}</{tag}>' if fn else f"<{tag}>{body}</{tag}>")
     return "\n".join(rendered)
 
 

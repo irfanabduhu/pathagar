@@ -17,6 +17,11 @@ class TestRender(unittest.TestCase):
         self.assertIn('<blockquote><span class="rtl-quote" dir="rtl">﴿بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ﴾</span>', html)
         self.assertIn("<em>(সূরা আল-ফাতিহা: ১)</em></blockquote>", html)
 
+    def test_footnote_paragraph(self) -> None:
+        html = render_blocks("মূল কথা।\n\n(১) সূরা বাকারা: ২")
+        self.assertIn("<p>মূল কথা।</p>", html)
+        self.assertIn('<p class="fn">(১) সূরা বাকারা: ২</p>', html)
+
     def test_escapes_html_and_decodes_turath_entities(self) -> None:
         html = render_blocks("A <script>alert(1)</script> &quot;quote&quot;")
         self.assertNotIn("<script>", html)

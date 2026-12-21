@@ -1,9 +1,9 @@
 {{ define "main" }}
-  <div class="narrow">
+  <div class="plain">
     <h1>{{ .Title }}</h1>
-    <ul class="books">
+    <ul class="list">
       {{ range .Pages }}
-        <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+        <li><a href="{{ .RelPermalink }}"><span class="t">{{ .Title }}</span></a></li>
       {{ end }}
     </ul>
   </div>
