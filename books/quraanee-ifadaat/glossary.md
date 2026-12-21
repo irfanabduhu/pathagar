@@ -81,6 +81,9 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | عقبہ بن نافع / طارق بن زیاد / محمد بن قاسم | উকবা ইবনে নাফি / তারিক ইবনে যিয়াদ / মুহাম্মদ ইবনে কাসিম | Early Muslim conquerors (Essay 79) |
 | حضرت یعقوبؑ / اسماعیلؑ / اسحاقؑ / یوسفؑ | হযরত ইয়াকুব ﵇ / ইসমাইল ﵇ / ইসহাক ﵇ / ইউসুফ ﵇ | Prophets in Essay 86 (follow source honorifics strictly) |
 | استاذ عبدالرزاق فیاض | উস্তাদ আবদুর রাজ্জাক ফাইয়্যাদ | Reciter of *Surah Al-Anbiya* in Ch. 12 closing epigraph (`0538`) |
+| حضرت خضر علیہ السلام / خضرؑ | হযরত খিজির ﵇ / খিজির ﵇ | Follow source honorifics strictly (dual with Musa: `হযরত মুসা ও খিজির ﵉`) |
+| حضرت احنف بن قیسؒ / ابو عبداللہ محمد بن النصر المروزی | হযরত আহনাফ ইবনে কায়স ﵀ / আবু আবদুল্লাহ মুহাম্মদ ইবনুন-নাসর আল-মারওয়াযি | Essay 90 figures (follow source honorifics & printed death date `২৭৫ হিজরি` strictly) |
+| ہامان / عاد / ثمود | হামান / আদ / সামুদ | Quranic archetypes in Essay 90 (`0558`) |
 
 ## Places & Institutions
 
@@ -116,6 +119,7 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | حرمین شریفین / بیت اللہ شریف / کعبۃ اللہ | হারামাইন শরিফাইন / বাইতুল্লাহ শরিফ / কাবাতুল্লাহ | Two Holy Sanctuaries / Ka'bah |
 | مسجد نبوی / مسجد اقصیٰ | মসজিদে নববি / মসজিদে আকসা | Prophet's Mosque / Al-Aqsa Mosque |
 | استنبول و ترکی | ইস্তাম্বুল ও তুরস্ক | Istanbul and Turkey (Essay 85) |
+| بغداد | বাগদাদ | Baghdad (Essay 90) |
 
 ## Books & Periodicals
 
@@ -178,6 +182,7 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | کل مسلمان اور مکمل اسلام / مدارس و مکاتب کا قیام سب سے ضروری چیز | *কুল মুসলমান আওর মুকাম্মাল ইসলাম* / *মাদারিস ও মাকাতিব কা কিয়াম সবসে জরুরি চিজ* | Works/speeches by Maulana Nadwi (Essay 81) |
 | اسلام مکمل دین / نفحات الایمان بین صنعاء وعمان | *ইসলাম মুকাম্মাল দ্বীন* / *নাফাহাতুল ঈমান বাইনা সানা ওয়া আম্মান* | Works by Maulana Nadwi (note `عمان` = Amman, Jordan — Essays 83–84) |
 | آئندہ نسلوں کے ایمان کی حفاظت | *আয়িন্দা নাসলোঁ কে ঈমান কি হিফাজত* | Variant citation in Essay 86 (`0532`, alongside *…ইসলাম কি হিফাজত*) |
+| کتاب قیام اللیل | *কিতাবু কিয়ামিল লাইল* / *কিয়ামুল লাইল* | Work by Abu Abdullah Muhammad ibn al-Nasr al-Marwazi (Essay 90) |
 
 ## Recurring Terms
 
@@ -377,3 +382,7 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | نشاۃ ثانیہ | নবজাগরণ | Spiritual/historical renaissance or rebirth (Essay 85) |
 | پسماندگان / وصیت نامہ / طاغوت / نفی و اثبات | রেখে যাওয়া উত্তরসূরি / ওসিয়তনামা / তাগুত / নফি (অস্বীকৃতি) ও ইসবাত (স্বীকৃতি) | Essay 86 terms (avoid false friend "backward" for `پسماندگان`) |
 | ابن الوقت / زمانہ ساز | সুযোগসন্ধানী (ইবনুল ওয়াক্ত) | Time-servers / opportunists (Essay 87) |
+| قصص و واقعات / سننِ الہیہ | কাহিনি ও ঘটনাবলি / সুনানে ইলাহিয়্যাহ (আল্লাহর চিরন্তন বিধানসমূহ) | Chapter 13 title & epigraph (*Fatir: 43*) |
+| احساسِ تناسب / جمالِ یوسفی / محتمل | পরিমিতিবোধ / ইউসুফি সৌন্দর্য (জামালে ইউসুফি) / ধারণ করতে সক্ষম | Essay 88 terms (`محتمل` = able to bear/absorb, not Bangla `সম্ভাব্য`) |
+| اولوالعزم / عارف باللہ | উলুল আযম (দৃঢ়সংকল্পবদ্ধ) / আরিফ বিল্লাহ (আল্লাহর মা'রিফাতপ্রাপ্ত) | Essay 89 terms |
+| کبار تابعین / بشیر و نذیر | জ্যেষ্ঠ তাবিয়িগণ (কিবারে তাবিয়িন) / বাশির (সুসংবাদদাতা) ও নাযির (সতর্ককারী) | Essay 90 terms |
