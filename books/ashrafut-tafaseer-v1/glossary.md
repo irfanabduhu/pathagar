@@ -27,6 +27,7 @@ Consistent Bangla spellings and preferred renderings for scholars, books, places
 | حضرت مولانا خیر محمد صاحب جالندھری | হযরত মাওলানা খাইর মুহাম্মদ সাহেব জলন্ধরি | Scholar |
 | مولانا محمد قاسم / مولانا محمد یعقوب صاحب | মাওলানা মুহাম্মদ কাসেম / মাওলানা মুহাম্মদ ইয়াকুব সাহেব | Founders of Darul Uloom Deoband (follow source honorifics) |
 | حافظ محمد احمد صاحب | হাফেজ মুহাম্মদ আহমদ সাহেব | Muhtamim of Darul Uloom Deoband |
+| حضرت قاضی ثناء اللہ صاحب پانی پتی | হযরত কাজি সানাউল্লাহ সাহেব পানিপথি | Author of *Tafsir Mazhari* (match source honorifics) |
 
 ## Books & Institutions
 
@@ -60,6 +61,8 @@ Consistent Bangla spellings and preferred renderings for scholars, books, places
 | تیسیر الاصول / رزین | তাইসিরুল উসুল / রাযিন | Hadith collection & scholar cited on p. 76 |
 | عصم الصنوف عن غم الانوف | ইসামুস সুনুফ আন গাম্মিল উনুফ | Maulana Thanvi's wa'z (also abbreviated `وعظ عصم` on p. 37) |
 | الضمیمہ التعلیم / ملفوظات حکیم الامت | দামিমাতুত তা‘লিম / মালফুজাতে হাকিমুল উম্মত | Maulana Thanvi's wa'z/malfuzat collections |
+| حقوق القرآن / تفسیر مظہری / ملت ابراہیم علیہ السلام | হুকুকুল কুরআন / তাফসিরে মাযহারি / মিল্লাতে ইবরাহিম ﵇ | Cited works/wa'z in pp. 95–101 |
+| ضرورت الاسلام والدین | যারুরাতুল ইসলাম ওয়াদ-দ্বীন | Maulana Thanvi's wa'z cited on p. 98 |
 
 ## Recurring Tafsir & Islamic Terms
 
@@ -115,3 +118,5 @@ Consistent Bangla spellings and preferred renderings for scholars, books, places
 | حضرت علی کرم اللہ وجہہ / قاعدہ کلیہ / روشن خیال | হযরত আলি কাররামাল্লাহু ওয়াজহাহু / সার্বিক মূলনীতি (কায়িদায়ে কুল্লিয়াহ) / রওশন-খেয়াল | Honorific & terms in pp. 85–86 |
 | تعلیل / قیاسِ قطعی / مباشر / سبب | তা‘লিল / অকাট্য কিয়াস (কিয়াসে কাত‘য়ি) / প্রত্যক্ষ সম্পাদনকারী (মুবাশির) / পরোক্ষ কারণ (সবব) | Usul & fiqh terms in pp. 89–91 |
 | معتکف / بیع و شرا / سباق و سیاق | মু‘তাকিফ / বেচাকেনা (বাই ও শিরা) / পূর্বাপর প্রসঙ্গ (সিবাক ও সিয়াক) | Fiqh & tafsir terms in pp. 91–101 |
+| شرک خفی / ریا / اطلاق / قید / خوف / حزن | শিরকে খফি / রিয়া / ইতলাক / কাইদ / খাওফ / হুযন | Tafsir & balaghah terms in pp. 87–88 |
+| علم کلام / حق ظاہری / حق باطنی / موقوف علیہ / تدریجاً | ইলমুল কালাম / বাহ্যিক হক (হক্কে যাহিরি) / অভ্যন্তরীণ হক (হক্কে বাতিনি) / পূর্বশর্ত (মাওকুফ আলাইহি) / ক্রমান্বয়ে (তাদরিজান) | Kalam & tilawat terms in pp. 92–94 |
