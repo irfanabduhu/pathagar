@@ -79,6 +79,8 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | امام مالکؒ / امام بخاری / امام مسلمؒ | ইমাম মালিক ﵀ / ইমাম বুখারি / ইমাম মুসলিম ﵀ | Follow source honorifics strictly |
 | امام ابو یوسف / امام محمدؒ / سیدنا علی مرتضیٰ رضی اللہ عنہ | ইমাম আবু ইউসুফ / ইমাম মুহাম্মদ ﵀ / সাইয়্যিদুনা আলি মুরতাদা ﵁ | Follow source honorifics strictly |
 | عقبہ بن نافع / طارق بن زیاد / محمد بن قاسم | উকবা ইবনে নাফি / তারিক ইবনে যিয়াদ / মুহাম্মদ ইবনে কাসিম | Early Muslim conquerors (Essay 79) |
+| حضرت یعقوبؑ / اسماعیلؑ / اسحاقؑ / یوسفؑ | হযরত ইয়াকুব ﵇ / ইসমাইল ﵇ / ইসহাক ﵇ / ইউসুফ ﵇ | Prophets in Essay 86 (follow source honorifics strictly) |
+| استاذ عبدالرزاق فیاض | উস্তাদ আবদুর রাজ্জাক ফাইয়্যাদ | Reciter of *Surah Al-Anbiya* in Ch. 12 closing epigraph (`0538`) |
 
 ## Places & Institutions
 
@@ -113,6 +115,7 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | نینوا / دجلہ و فرات | নিনেভা / দজলা ও ফোরাত | Nineveh / Tigris and Euphrates |
 | حرمین شریفین / بیت اللہ شریف / کعبۃ اللہ | হারামাইন শরিফাইন / বাইতুল্লাহ শরিফ / কাবাতুল্লাহ | Two Holy Sanctuaries / Ka'bah |
 | مسجد نبوی / مسجد اقصیٰ | মসজিদে নববি / মসজিদে আকসা | Prophet's Mosque / Al-Aqsa Mosque |
+| استنبول و ترکی | ইস্তাম্বুল ও তুরস্ক | Istanbul and Turkey (Essay 85) |
 
 ## Books & Periodicals
 
@@ -172,6 +175,9 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | پاجا سراغ زندگی | *পা জা সুরাগে যিন্দেগি* | Book of speeches by Maulana Nadwi (Ch. 11) |
 | پندرہویں صدی ہجری تاریخ کے آئینہ میں | *পন্দ্রহবিঁ সদি হিজরি তারিখ কে আয়িনে মেঁ* | Work cited in Essay 77 |
 | احیاء علوم الدین / تفسیر رازی | *ইহইয়াউ উলুমিদ-দ্বীন* / *তাফসিরে রাযি* | Imam al-Ghazali / Imam al-Razi |
+| کل مسلمان اور مکمل اسلام / مدارس و مکاتب کا قیام سب سے ضروری چیز | *কুল মুসলমান আওর মুকাম্মাল ইসলাম* / *মাদারিস ও মাকাতিব কা কিয়াম সবসে জরুরি চিজ* | Works/speeches by Maulana Nadwi (Essay 81) |
+| اسلام مکمل دین / نفحات الایمان بین صنعاء وعمان | *ইসলাম মুকাম্মাল দ্বীন* / *নাফাহাতুল ঈমান বাইনা সানা ওয়া আম্মান* | Works by Maulana Nadwi (note `عمان` = Amman, Jordan — Essays 83–84) |
+| آئندہ نسلوں کے ایمان کی حفاظت | *আয়িন্দা নাসলোঁ কে ঈমান কি হিফাজত* | Variant citation in Essay 86 (`0532`, alongside *…ইসলাম কি হিফাজত*) |
 
 ## Recurring Terms
 
@@ -363,3 +369,11 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | اسم تفضیل / مخبر صادق / تشخص | ইসমে তাফদিল (অতিশয়ার্থক বিশেষণ) / মুখবিরে সাদিক (সত্য সংবাদদাতা) / স্বকীয়তা | Essay 77 terms |
 | معقولات / خشیت / خشوع و خضوع | যুক্তি-দর্শনশাস্ত্র (মা'কুলাত) / আল্লাহর ভয় (খাশইয়াত) / খুশু ও খুযু (বিনয় ও একাগ্রতা) | Essay 78 terms |
 | خلافتِ راشدہ / خلفائے اربعہ / متقشفانہ | খিলাফতে রাশিদা / খুলাফায়ে আরবাআ / কৃচ্ছ্রসাধনমূলক | Essay 79 terms |
+| عبرت و موعظت / بولتا ہوا مرقع | শিক্ষা ও উপদেশ / বাঙ্ময় চিত্রপট | Chapter 12 title & epigraph phrase |
+| شعار / صاحب کشف / منہیات | প্রতীক-নিদর্শন (শিআর) / সাহিবে কাশফ (আধ্যাত্মিক অন্তর্দৃষ্টির অধিকারী) / নিষিদ্ধ বিষয়সমূহ (মানহিয়্যাত) | Essay 82 terms |
+| القیم والمثل / اقدار و معیار | আল-কিয়াম ওয়াল-মুসুল / মূল্যবোধ ও মানদণ্ড | Ideals and values (Essay 82) |
+| من و سلویٰ / زبانِ حال / زبانِ قال | মান্না ও সালওয়া / অবস্থার ভাষায় (যাবানে হাল) / মুখের ভাষায় (যাবানে কাল) | Essay 83 terms |
+| قومِ سبا / بطر (`بَطَر`) / تقشّف | সাবা জাতি / ‘بَطَر’ (বাতার—সুখ-সমৃদ্ধিতে দম্ভ ও অকৃতজ্ঞ অস্থিরতা) / কৃচ্ছ্রসাধন (তাকাশশুফ) | Essay 84 terms |
+| نشاۃ ثانیہ | নবজাগরণ | Spiritual/historical renaissance or rebirth (Essay 85) |
+| پسماندگان / وصیت نامہ / طاغوت / نفی و اثبات | রেখে যাওয়া উত্তরসূরি / ওসিয়তনামা / তাগুত / নফি (অস্বীকৃতি) ও ইসবাত (স্বীকৃতি) | Essay 86 terms (avoid false friend "backward" for `پسماندگان`) |
+| ابن الوقت / زمانہ ساز | সুযোগসন্ধানী (ইবনুল ওয়াক্ত) | Time-servers / opportunists (Essay 87) |
