@@ -72,6 +72,8 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | مولوی اسحاق جلیس صاحب | মৌলভি ইসহাক জালিস সাহেব | Maulana Muhammad Ishaq Jalees Nadwi (editor of *Ta'mir-e-Hayat*; follow source honorifics strictly) |
 | بلالؓ | বিলাল ﵁ | Mu'adhdhin of the Prophet ﷺ (follow source honorifics strictly) |
 | عمرو بن لحی / ابرہہ / عبد المطلب | আমর ইবনে লুহাই / আবরাহা / আবদুল মুত্তালিব | Figures in Makkah history (Essays 62–63) |
+| قارون | কারুন | Qarun (*Surah Al-Qasas: 78*) |
+| سیدنا عبدالقادرؒ | সাইয়্যিদুনা আবদুল কাদের ﵀ | Shaykh Abdul Qadir Jilani ﵀ (follow source honorifics strictly) |
 
 ## Places & Institutions
 
@@ -160,6 +162,8 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | محسن عالم ﷺ / نبی رحمت | *মুহসিনে আলম ﷺ* / *নবীয়ে রহমত* | Works by Maulana Nadwi cited in Ch. 9 |
 | تحفۂ بھٹکل / شفاخانے رحمت کا مظاہرہ | *তুহফায়ে ভাটকল* / *শিফাখানে রহমত কা মুযাহারা* | Speeches/booklets by Maulana Nadwi (`شفاخانے` = plural "Hospitals", not izafat) |
 | حرمین شریفین اور جزیرۃ العرب کے بیرونی مقیمین کی ذمہ داریاں اور اہل وطن کے حقوق | *হারামাইন শরিফাইন আওর জাযিরাতুল আরব কে বাইরুনি মুকিমিন কি যিম্মেদারিয়াঁ আওর আহলে ওয়াতন কে হুকুক* | Short title: `*হারামাইন শরিফাইন কি যিম্মেদারিয়াঁ*` |
+| قرآن کا مطالبہ: مکمل اطاعت و کامل سپردگی | *কুরআন কা মুতালাবা: মুকাম্মাল ইতাআত ও কামিল সিপুর্দগি* | Speech/booklet by Maulana Nadwi (printed with typo `مطالعہ` in `0435.txt`) |
+| النبوات | *আন-নুবুওয়াত* | Work by Imam Ibn Taymiyyah (cited in Essay 68) |
 
 ## Recurring Terms
 
@@ -332,3 +336,14 @@ Consistent Bangla spellings and preferred renderings for people, places, institu
 | عناصر اربعہ / اصحاب فیل | চারটি মূল উপাদান (আনাসিরে আরবাআ) / আসহাবে ফিল (হস্তীবাহিনী) | Four classical elements / People of the Elephant |
 | وادی غیر ذی زرع / اقامت صلوٰۃ | ওয়াদিয়ে গাইরে যি যার' (ফসলহীন উপত্যকা) / ইকামতে সালাত (নামাজ কায়েম) | *Surah Ibrahim: 37* |
 | معاش / اہل بصیرت | জীবিকা (মাআশ) / অন্তর্দৃষ্টিসম্পন্ন মানুষেরা (আহলে বাসিরাত) | Livelihood (paired with `মাআদ`) / people of insight |
+| مادی افکار و نظریات | বস্তুবাদী চিন্তা ও মতবাদ | Chapter 10 title |
+| ارادۂ الٰہی / مشیت | আল্লাহর ইচ্ছা (ইরাদায়ে ইলাহি) / ইচ্ছা (মাশিয়্যাত) | Divine will (*Al-Kahf: 23–24*) |
+| حشر و نشر / وہبی / ظاہر پرست | হাশর-নশর (পুনরুত্থান) / প্রদত্ত (ওহবি) / বাহ্যিকতার পূজারি | Essay 66 recurring terms |
+| جنت ارضی / صاحب الجنتین | পার্থিব জান্নাত (জান্নাতে আরদি) / সাহিবুল জান্নাতাইন (দুই বাগানের মালিক) | *Surah Al-Kahf: 32–42* |
+| لہو الحدیث | লাহওয়াল হাদিস (`لَهْوَ الْحَدِيثِ`) | Idle/distracting discourse & entertainment (*Luqman: 6*) |
+| واجب الوجود / عقلیات | ওয়াজিবুল উজুদ (অবশ্যম্ভাবী সত্তা আল্লাহ) / বুদ্ধিবৃত্তিক শাস্ত্রসমূহ (আকলিয়্যাত) | Philosophical theology terms (avoid `যুক্তিশাস্ত্র` = logic for `عقلیات`) |
+| مشہودات / موجودات | মাশহুদাত (দৃশ্যমান জগৎ) / মাওজুদাত (অস্তিত্বজগৎ) | Observable realm vs. all existent realities |
+| عقل سلیم / سلامت فہم | সুস্থ বিবেক-বুদ্ধি (আকলে সালিম) / সুস্থ বোধশক্তি (সালামতে ফাহম) | Sound reason / soundness of understanding |
+| تشریعی / عالم اسباب | শরিয়ত-অনুমোদিত (তাশরিঈ) / কার্যকারণের জগৎ (আলমে আসবাব) | Legislative decree / realm of cause and effect |
+| اثاث / فواحش و منکرات | আসাস (আসবাবপত্র) / অশ্লীলতা ও অসৎকাজ | *Maryam: 74* / Essay 71 recurring terms |
+| ایمان بالغیب / اخلاقی انارکی | ঈমান বিল-গাইব (অদৃশ্যের প্রতি বিশ্বাস) / নৈতিক অরাজকতা | Essay 71 terms |
