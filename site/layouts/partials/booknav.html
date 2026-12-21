@@ -1,0 +1,48 @@
+{{/* The reading pages' book panels: contents (opened from the book title in the top bar) and book details (ⓘ). */}}
+{{ $b := .Params.book }}
+{{ $book := site.GetPage (printf "/books/%s" $b.id) }}
+{{ $toc := $book.Params.toc }}
+{{ $chapter := .Params.chapter_no }}
+{{ $scroll := eq .Layout "chapter" }}{{/* the open chapter's whole text is on this page */}}
+{{ $src := printf `class="src-%s" lang="%s" dir="%s"` $b.lang_script $b.lang $b.lang_dir | safeHTMLAttr }}
+{{ $single := eq (len $toc) 1 }}
+{{ $topics := cond $single (index $toc 0).subs slice }}
+<nav id="toc" popover class="drawer" aria-label="সূচি">
+  <p class="drawer-head"><a href="{{ $b.url | relURL }}">{{ $b.title_bn }}</a></p>
+  <ol class="nav-list">
+    {{ if $single }}
+      {{ if not $topics }}<li><a href="{{ (index $toc 0).url | relURL }}">শুরু থেকে</a></li>{{ end }}
+      {{ range $topics }}
+        <li data-page="{{ .page }}"><a href="{{ if $scroll }}#p-{{ .page }}{{ else }}{{ .url | relURL }}{{ end }}">{{ with .title_bn }}{{ . }}{{ else }}<span {{ $src }}>{{ .title_src }}</span>{{ end }}<span class="p">{{ .printed_bn }}</span></a></li>
+      {{ end }}
+    {{ else }}
+      {{ range $toc }}
+        {{ $here := eq .no $chapter }}
+        <li{{ if $here }} aria-current="true"{{ end }}>
+          <a href="{{ .url | relURL }}">{{ with .title_bn }}{{ . }}{{ else }}<span {{ $src }}>{{ .title_src }}</span>{{ end }}<span class="p">{{ .printed_bn }}</span></a>
+          {{ if and $here .subs }}
+            <ol>
+              {{ range .subs }}
+                <li data-page="{{ .page }}"><a href="{{ if $scroll }}#p-{{ .page }}{{ else }}{{ .url | relURL }}{{ end }}">{{ with .title_bn }}{{ . }}{{ else }}<span {{ $src }}>{{ .title_src }}</span>{{ end }}</a></li>
+              {{ end }}
+            </ol>
+          {{ end }}
+        </li>
+      {{ end }}
+    {{ end }}
+  </ol>
+</nav>
+
+<div id="info" popover class="sheet" aria-label="বইয়ের তথ্য">
+  <h2>{{ $b.title_bn }}</h2>
+  <p class="soft"><span {{ $src }}>{{ $b.name }}</span></p>
+  <dl>
+    <dt>লেখক</dt><dd>{{ with $b.author_bn }}{{ . }}{{ else }}<span {{ $src }}>{{ $b.author }}</span>{{ end }}</dd>
+    <dt>আকার</dt><dd>{{ $b.total_bn }} পৃষ্ঠা{{ with $book.Params.topic_count_bn }}, {{ . }}টি বিষয়{{ end }}{{ with $book.Params.chapter_count_bn }}, {{ . }}টি অধ্যায়{{ end }}{{ if not $b.complete }}; অনূদিত {{ $b.translated_count_bn }}{{ end }}</dd>
+    <dt>মূল ভাষা</dt><dd>{{ $b.lang_name_bn }}</dd>
+    {{ with $b.note_bn }}<dt>সংস্করণ</dt><dd>{{ . }}</dd>{{ end }}
+    <dt>উৎস</dt><dd>{{ with $book.Params.source_href }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $book.Params.source_label }}</a>{{ else }}{{ $book.Params.source_label }}{{ end }}</dd>
+  </dl>
+  <p class="small soft">এআই-সহায়তায় অনূদিত, আলেম বা প্রকাশক যাচাই করেননি। ভুল থাকতে পারে; মূল পাঠই নির্ভরযোগ্য।</p>
+  <p class="small"><a href="{{ $b.url | relURL }}">বইয়ের পাতা ও পুরো সূচি</a></p>
+</div>

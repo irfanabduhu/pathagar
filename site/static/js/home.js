@@ -1,22 +1,41 @@
-// Home page: Pagefind search (baseURL-safe), language filter pills, and "Continue reading".
+// Home page: title and full-text search (Pagefind, baseURL-safe), language filter, and "continue reading".
 (() => {
   const bnNum = (n) => String(n).replace(/\d/g, (d) => "০১২৩৪৫৬৭৮৯"[d]);
 
-  // Full-text search via Pagefind
+  // Search
   const form = document.getElementById("search");
   const input = document.getElementById("q");
   const status = document.getElementById("search-status");
   const list = document.getElementById("search-results");
-  const pagefindPath = form?.dataset.pagefindPath || "/pagefind/pagefind.js";
-  let pagefind;
-  let timer;
-  let seq = 0;
+  const found = document.getElementById("found");
+  const titleHits = document.getElementById("title-hits");
+  const books = [...document.querySelectorAll("a[data-book]")];
+  const titleOf = (a) => a.querySelector(".t").firstChild.textContent;
+  const pagefindPath = form.dataset.pagefindPath || "/pagefind/pagefind.js";
 
+  // Book titles (Bangla or original) that contain the query, found at once from the list on the page.
+  function matchTitles(q) {
+    const ul = titleHits.querySelector("ul");
+    const needle = q.trim().toLowerCase();
+    const hits = needle ? books.filter((a) => a.dataset.name.toLowerCase().includes(needle)) : [];
+    ul.replaceChildren(...hits.map((a) => {
+      const li = a.closest("li").cloneNode(true);
+      li.hidden = false;
+      li.querySelector("a").removeAttribute("data-book"); // so "continue reading" never picks the copy
+      return li;
+    }));
+    titleHits.hidden = hits.length === 0;
+  }
+
+  let pagefind, timer, seq = 0;
+  // A failed load is forgotten, so the next search tries again (e.g. after a dropped connection).
   const load = () => (pagefind ??= import(pagefindPath).catch((e) => { pagefind = undefined; throw e; }));
 
   async function run(q) {
-    const mine = ++seq;
+    const mine = ++seq; // a slower earlier query must not overwrite a newer one
     list.replaceChildren();
+    matchTitles(q);
+    found.hidden = !q.trim();
     if (!q.trim()) { status.textContent = ""; return; }
     status.textContent = "খোঁজা হচ্ছে…";
     try {
@@ -30,7 +49,7 @@
         const li = document.createElement("li");
         li.append(Object.assign(document.createElement("a"), { href: r.url, textContent: r.meta.title }));
         const p = document.createElement("p");
-        p.innerHTML = r.excerpt;
+        p.innerHTML = r.excerpt; // excerpt of our own built pages, with Pagefind's <mark> around matches
         li.append(p);
         list.append(li);
       }
@@ -43,51 +62,48 @@
       }
     }
   }
+  input.addEventListener("focus", () => load().catch(() => {}), { once: true }); // warm up; run() reports a failure
+  input.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(() => run(input.value), 250); });
+  form.addEventListener("submit", (e) => { e.preventDefault(); clearTimeout(timer); run(input.value); input.blur(); }); // Enter / mobile "Go"
+  const focusSearch = () => location.hash === "#q" && input.focus();
+  focusSearch();
+  addEventListener("hashchange", focusSearch); // header search button while already on the home page
 
-  if (input && form) {
-    input.addEventListener("focus", () => load().catch(() => {}), { once: true });
-    input.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(() => run(input.value), 250); });
-    form.addEventListener("submit", (e) => { e.preventDefault(); clearTimeout(timer); run(input.value); input.blur(); });
-    const focusSearch = () => location.hash === "#search" && input.focus();
-    focusSearch();
-    addEventListener("hashchange", focusSearch);
-  }
-
-  // Language filter pills
-  const pills = [...document.querySelectorAll(".pill[data-lang]")];
-  const authorSections = [...document.querySelectorAll("section.author")];
+  // Language filter
+  const pills = [...document.querySelectorAll(".filters [data-lang]")];
+  const authors = [...document.querySelectorAll("details.author")];
   for (const pill of pills) {
     pill.addEventListener("click", () => {
       const lang = pill.dataset.lang;
-      pills.forEach((p) => p.classList.toggle("active", p === pill));
-      for (const sec of authorSections) {
+      for (const p of pills) p.setAttribute("aria-pressed", String(p === pill));
+      for (const sec of authors) {
         let visible = 0;
         for (const li of sec.querySelectorAll("li[data-lang]")) {
-          const match = lang === "all" || li.dataset.lang === lang;
-          li.hidden = !match;
-          if (match) visible++;
+          li.hidden = lang !== "all" && li.dataset.lang !== lang;
+          if (!li.hidden) visible++;
         }
         sec.hidden = visible === 0;
       }
     });
   }
 
-  // Continue reading: show up to 3 most recently read books
+  // Continue reading: reader.js saves pathagar:last:<book id> = {url, title, mark, at}. Show the 3 most recently read books.
   const cont = document.getElementById("continue");
-  if (cont) {
-    const read = (id) => { try { return JSON.parse(localStorage.getItem(`pathagar:last:${id}`) || "null"); } catch { return null; } };
-    const seen = [...document.querySelectorAll("a[data-book]")]
-      .map((a) => ({ a, last: read(a.dataset.book) }))
-      .filter((x) => typeof x.last?.url === "string" && typeof x.last.title === "string")
-      .sort((x, y) => (y.last.at || 0) - (x.last.at || 0))
-      .slice(0, 3);
-    for (const { a, last } of seen) {
-      const li = document.createElement("li");
-      li.append(Object.assign(document.createElement("a"), { href: last.url, textContent: a.textContent }));
-      const where = [...last.title.split(" — "), last.mark].filter((s) => s && s !== a.textContent).join(" · ");
-      if (where) li.append(Object.assign(document.createElement("small"), { className: "note", textContent: ` — ${where}` }));
-      cont.querySelector("ul").append(li);
-    }
-    cont.hidden = seen.length === 0;
+  const read = (id) => { try { return JSON.parse(localStorage.getItem(`pathagar:last:${id}`) || "null"); } catch { return null; } };
+  const seen = books
+    .map((a) => ({ a, last: read(a.dataset.book) }))
+    .filter((x) => typeof x.last?.url === "string" && typeof x.last.title === "string")
+    .sort((x, y) => (y.last.at || 0) - (x.last.at || 0))
+    .slice(0, 3);
+  for (const { a, last } of seen) {
+    const li = document.createElement("li");
+    const link = Object.assign(document.createElement("a"), { href: last.url });
+    const t = Object.assign(document.createElement("span"), { className: "t", textContent: titleOf(a) });
+    const where = [...last.title.split(" · ")[0].split(" — "), last.mark].filter((s) => s && !a.dataset.name.includes(s)).join(", ");
+    if (where) t.append(Object.assign(document.createElement("small"), { textContent: where }));
+    link.append(t);
+    li.append(link);
+    cont.querySelector("ul").append(li);
   }
+  cont.hidden = seen.length === 0;
 })();

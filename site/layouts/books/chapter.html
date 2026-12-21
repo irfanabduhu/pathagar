@@ -1,27 +1,20 @@
-{{ define "crumb" }}
-  <span class="sep">›</span><h1 class="booktitle"><a href="{{ .Params.book.url | relURL }}">{{ .Params.book.title_bn }}</a></h1>
-{{ end }}
-
+{{/* Chapter view: all of a chapter's page segments in one continuous scroll, with page markers. */}}
 {{ define "main" }}
   {{ $b := .Params.book }}
-  <div class="pagehead">
-    <p class="meta">
-      অধ্যায় {{ .Params.chapter_no_bn }}/{{ .Params.chapter_total_bn }} · পৃষ্ঠা {{ .Params.page_range }} ·
-      <a href="{{ .Params.first_page_url | relURL }}">পৃষ্ঠা ধরে পড়ুন</a> ·
-      {{ partial "src-toggle.html" $b }}
-    </p>
-    {{ partial "pager.html" (dict "pager" .Params.pager "compact" true) }}
-  </div>
-  <div class="progress" aria-hidden="true"><span style="width:{{ .Params.progress_pct }}%"></span></div>
-  {{ partial "disclaimer.html" (dict "compact" true) }}
-  {{ if .Params.show_ch_title }}<h2 class="chtitle">{{ .Params.chapter_title }}</h2>{{ end }}
-
+  {{ $book := site.GetPage (printf "/books/%s" $b.id) }}
+  {{ $single := not $book.Params.chapter_count_bn }}
+  <header class="chead">
+    {{ if not $single }}<p class="no">অধ্যায় {{ .Params.chapter_no_bn }} / {{ .Params.chapter_total_bn }}</p>{{ end }}
+    <h1>{{ if $single }}{{ $b.title_bn }}{{ else }}{{ .Params.chapter_title }}{{ end }}</h1>
+    {{ with .Params.chapter_title_src }}<p class="src src-{{ $b.lang_script }}" lang="{{ $b.lang }}" dir="{{ $b.lang_dir }}">{{ . }}</p>{{ end }}
+    {{ partial "disclaimer.html" . }}
+  </header>
   {{ range .Params.segments }}
     <div class="segment">
-      <a class="pmark" id="p-{{ .page }}" href="{{ .page_url | relURL }}" title="এই পৃষ্ঠা আলাদাভাবে দেখুন">{{ .mark_label }}</a>
+      <a class="pmark" id="p-{{ .page }}" href="{{ .page_url | relURL }}" title="শুধু এই পৃষ্ঠাটি খুলুন, মূল উৎসের লিংকসহ">{{ .mark_label }}</a>
       <div class="cols">
         <section class="text" lang="bn">
-          {{ if .bn_html }}{{ .bn_html | safeHTML }}{{ else }}<p class="missing">এই অংশের অনুবাদ এখনো হয়নি।</p>{{ end }}
+          {{ with .bn_html }}{{ . | safeHTML }}{{ else }}<p class="missing">এই অংশের অনুবাদ এখনো হয়নি।</p>{{ end }}
         </section>
         <section class="text src-col src-{{ $b.lang_script }}" lang="{{ $b.lang }}" dir="{{ $b.lang_dir }}">
           {{ .src_html | safeHTML }}
@@ -29,6 +22,5 @@
       </div>
     </div>
   {{ end }}
-
-  {{ partial "pager.html" (dict "pager" .Params.pager "compact" false) }}
+  {{ partial "pager.html" .Params.pager }}
 {{ end }}

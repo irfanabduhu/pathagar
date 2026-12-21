@@ -1,52 +1,62 @@
-{{ define "crumb" }}
-  <span class="sep">›</span><span class="booktitle">{{ .Params.book.title_bn }}</span>
-{{ end }}
-
 {{ define "main" }}
   {{ $b := .Params.book }}
-  <div class="narrow">
+  {{ $src := printf `lang="%s" dir="%s"` $b.lang $b.lang_dir | safeHTMLAttr }}
+  {{ $toc := .Params.toc }}
+  <header class="bhead">
     <h1>{{ $b.title_bn }}</h1>
-    <p class="src-{{ $b.lang_script }} src-small" lang="{{ $b.lang }}" dir="{{ $b.lang_dir }}">{{ $b.name }}{{ if $b.author }} — {{ $b.author }}{{ end }}</p>
-    {{ if $b.author_bn }}<p>{{ $b.author_bn }}</p>{{ end }}
-    {{ if $b.note_bn }}<p class="note">{{ $b.note_bn }}</p>{{ end }}
-    {{ partial "disclaimer.html" (dict "compact" false) }}
-    <p class="note">
-      মূল ভাষা: {{ $b.lang_name_bn }} · উৎস:
-      {{ if .Params.source_href }}<a href="{{ .Params.source_href }}" target="_blank" rel="noopener">{{ .Params.source_label }}</a>{{ else }}{{ .Params.source_label }}{{ end }}
-      {{ if $b.category }} · বিভাগ: {{ $b.category }}{{ end }}
-      {{ if not $b.complete }} · অনুবাদ চলছে: {{ $b.translated_count_bn }}/{{ $b.total_bn }} পৃষ্ঠা{{ end }}
+    <p class="also"><span class="src-{{ $b.lang_script }}" {{ $src }}>{{ $b.name }}</span></p>
+    <p class="by">{{ with $b.author_bn }}{{ . }}{{ else }}<span class="src-{{ $b.lang_script }}" {{ $src }}>{{ $b.author }}</span>{{ end }}</p>
+    <p class="facts">
+      <span>{{ $b.total_bn }} পৃষ্ঠা</span>
+      {{ with .Params.chapter_count_bn }}<span>{{ . }}টি অধ্যায়</span>{{ end }}
+      {{ with .Params.topic_count_bn }}<span>{{ . }}টি বিষয়</span>{{ end }}
+      <span>মূল ভাষা {{ $b.lang_name_bn }}</span>
+      {{ if not $b.complete }}<span>অনূদিত {{ $b.translated_count_bn }} পৃষ্ঠা</span>{{ end }}
     </p>
-    <p class="actions">
-      <a id="resume" class="btn primary" data-book="{{ $b.id }}" hidden href="#">আগের জায়গা থেকে পড়ুন → <small></small></a>
-      {{ if .Params.first_chapter_url }}
-        <a class="btn" href="{{ .Params.first_chapter_url | relURL }}">শুরু থেকে পড়ুন</a>
-      {{ end }}
-    </p>
-    <h2>সূচিপত্র</h2>
+    {{ with $b.note_bn }}<p class="note">{{ . }}</p>{{ end }}
+  </header>
+
+  <p class="start">
+    <a id="resume" class="btn primary" data-book="{{ $b.id }}" data-title="{{ $b.title_bn }}" hidden href="#">যেখানে ছিলেন সেখান থেকে <small></small></a>
+    {{ with .Params.first_chapter_url }}<a class="btn primary" href="{{ . | relURL }}">শুরু থেকে পড়ুন</a>{{ end }}
+  </p>
+  {{ partial "disclaimer.html" . }}
+
+  {{ if .Params.topic_count_bn }}
+    <h2 class="toc-h">বিষয়সূচি</h2>
     <ol class="toc">
-      {{ range .Params.toc }}
+      {{ range (index $toc 0).subs }}
         <li>
-          <a href="{{ .url | relURL }}" class="chlink">
-            <span class="num">{{ .no_bn }}.</span>
-            <span class="titles">
-              {{ if .title_bn }}
-                <span>{{ .title_bn }}</span>
-                <span class="src-{{ $b.lang_script }} src-small" lang="{{ $b.lang }}" dir="{{ $b.lang_dir }}">{{ .title_src }}</span>
-              {{ else }}
-                <span class="src-{{ $b.lang_script }}" lang="{{ $b.lang }}" dir="{{ $b.lang_dir }}">{{ .title_src }}</span>
-              {{ end }}
-            </span>
-            <span class="status">{{ .status }}</span>
+          <a href="{{ .url | relURL }}" class="row">
+            {{ with .title_bn }}<span class="t">{{ . }}</span>{{ else }}<span class="t src-{{ $b.lang_script }}" {{ $src }}>{{ .title_src }}</span>{{ end }}
+            <span class="p">{{ .printed_bn }}</span>
           </a>
-          {{ if .subs }}
-            <ul>
-              {{ range .subs }}
-                <li><a href="{{ .url | relURL }}">{{ if .title_bn }}{{ .title_bn }}{{ else }}<span class="src-{{ $b.lang_script }} src-small" lang="{{ $b.lang }}" dir="{{ $b.lang_dir }}">{{ .title_src }}</span>{{ end }}</a></li>
-              {{ end }}
-            </ul>
+        </li>
+      {{ end }}
+    </ol>
+  {{ else if .Params.chapter_count_bn }}
+    <h2 class="toc-h">সূচিপত্র</h2>
+    <ol class="toc">
+      {{ range $toc }}
+        <li>
+          <a href="{{ .url | relURL }}" class="row">
+            {{ with .title_bn }}<span class="t">{{ . }}</span>{{ else }}<span class="t src-{{ $b.lang_script }}" {{ $src }}>{{ .title_src }}</span>{{ end }}
+            <span class="p">{{ if eq .status "" }}অনূদিত হয়নি{{ else if eq .status "✓" }}{{ .printed_bn }}{{ else }}অনূদিত {{ .status }}{{ end }}</span>
+          </a>
+          {{ $count := .subs_count_bn }}
+          {{ with .subs }}
+            <details class="subs">
+              <summary>{{ $count }}টি উপশিরোনাম</summary>
+              <ul>
+                {{ range . }}
+                  <li><a href="{{ .url | relURL }}">{{ with .title_bn }}{{ . }}{{ else }}<span class="src-{{ $b.lang_script }}" {{ $src }}>{{ .title_src }}</span>{{ end }}</a></li>
+                {{ end }}
+              </ul>
+            </details>
           {{ end }}
         </li>
       {{ end }}
     </ol>
-  </div>
+  {{ end }}
+  <p class="srcline">উৎস: {{ with .Params.source_href }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $.Params.source_label }}</a>{{ else }}{{ .Params.source_label }}{{ end }}</p>
 {{ end }}

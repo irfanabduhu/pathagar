@@ -1,60 +1,59 @@
 {{ define "main" }}
   {{ $lib := hugo.Data.library }}
-  <h1>{{ .Site.Params.siteName }}</h1>
-  <p>{{ .Site.Params.tagline }}</p>
-  {{ partial "disclaimer.html" (dict "compact" false) }}
-
-  <form id="search" class="search" role="search" action="{{ "" | relURL }}" data-pagefind-path="{{ "pagefind/pagefind.js" | relURL }}">
-    <label for="q">সব বইয়ে খুঁজুন</label>
-    <input id="q" type="search" placeholder="যেকোনো বাংলা শব্দ বা বিষয় লিখে খুঁজুন…" autocomplete="off" />
-    <p id="search-status" class="note" aria-live="polite"></p>
-    <ol id="search-results" class="results"></ol>
-  </form>
-
-  <section id="continue" hidden>
-    <h2>পড়া চালিয়ে যান</h2>
-    <ul class="books"></ul>
+  <section class="intro">
+    <h1>{{ .Site.Params.siteName }}</h1>
+    <p>{{ .Site.Params.tagline }} {{ $lib.total_books_bn }}টি বই।</p>
+    {{ partial "disclaimer.html" . }}
   </section>
 
-  {{ if $lib.recent }}
-  <h2>নতুন যোগ হয়েছে</h2>
-  <ul class="books">
-    {{ range $lib.recent }}
-      <li>
-        <a href="{{ .url | relURL }}">{{ .title_bn }}</a>
-        <span class="tag">{{ .lang_name_bn }}</span>
-        {{ if .author_bn }}<small class="note"> — {{ .author_bn }}</small>{{ end }}
-        {{ if .progress_label }}<span class="tag progress-tag">{{ .progress_label }}</span>{{ end }}
-      </li>
+  <form id="search" class="search" role="search" action="{{ "" | relURL }}" data-pagefind-path="{{ "pagefind/pagefind.js" | relURL }}">
+    <label for="q" class="visually-hidden">বইয়ের নাম বা লেখার ভেতরে খুঁজুন</label>
+    <input id="q" type="search" placeholder="খুঁজুন: বইয়ের নাম বা বিষয়" autocomplete="off" enterkeyhint="search" />
+  </form>
+
+  <section id="found" class="found" hidden>
+    <div id="title-hits" hidden>
+      <h2>নামে মিলেছে</h2>
+      <ul class="list"></ul>
+    </div>
+    <h2>লেখার ভেতরে</h2>
+    <p id="search-status" class="status" aria-live="polite"></p>
+    <ol id="search-results" class="results"></ol>
+  </section>
+
+  <section id="continue" hidden>
+    <h2 class="shelf-h">পড়া চালিয়ে যান</h2>
+    <ul class="list"></ul>
+  </section>
+
+  {{ with $lib.recent }}
+  <h2 class="shelf-h">সম্প্রতি যোগ হয়েছে</h2>
+  <ul class="list">
+    {{ range . }}
+      <li><a href="{{ .url | relURL }}"><span class="t">{{ .title_bn }}<small>{{ with .author_bn }}{{ . }} · {{ end }}{{ .lang_name_bn }}</small></span><span class="p">{{ if .complete }}{{ .total_bn }} পৃষ্ঠা{{ else }}অনুবাদ চলছে{{ end }}</span></a></li>
     {{ end }}
   </ul>
   {{ end }}
 
-  <h2>লেখক অনুযায়ী সব বই <small class="note">({{ $lib.total_books_bn }})</small></h2>
+  <h2 class="shelf-h">লেখক অনুযায়ী</h2>
   {{ if gt (len $lib.languages) 1 }}
-  <div class="filters" role="group" aria-label="ভাষা অনুযায়ী ফিল্টার">
-    <button type="button" class="pill active" data-lang="all">সব ভাষা</button>
-    {{ range $lib.languages }}
-      <button type="button" class="pill" data-lang="{{ .code }}">{{ .name_bn }}</button>
-    {{ end }}
+  <div class="seg filters" role="group" aria-label="ভাষা অনুযায়ী ফিল্টার">
+    <button type="button" data-lang="all" aria-pressed="true">সব ভাষা</button>
+    {{ range $lib.languages }}<button type="button" data-lang="{{ .code }}" aria-pressed="false">{{ .name_bn }}</button>{{ end }}
   </div>
   {{ end }}
-
-  {{ range $lib.by_author }}
-    <section class="author">
-      <h3>{{ .author }} <small class="note">({{ .count_bn }})</small></h3>
-      <ul class="books">
-        {{ range .books }}
-          <li data-lang="{{ .lang }}">
-            <a href="{{ .url | relURL }}" data-book="{{ .id }}">{{ .title_bn }}</a>
-            <span class="tag">{{ .lang_name_bn }}</span>
-            <span class="src-{{ .lang_script }} src-small" lang="{{ .lang }}" dir="{{ .lang_dir }}">({{ .name }})</span>
-            {{ if .progress_label }}<span class="tag progress-tag">{{ .progress_label }}</span>{{ end }}
-          </li>
-        {{ end }}
-      </ul>
-    </section>
-  {{ end }}
+  <div class="shelf">
+    {{ range $lib.by_author }}
+      <details class="author">
+        <summary><span class="who">{{ .author }}</span><span class="n">{{ .count_bn }}</span></summary>
+        <ul class="list">
+          {{ range .books }}
+            <li data-lang="{{ .lang }}"><a href="{{ .url | relURL }}" data-book="{{ .id }}" data-name="{{ .title_bn }} {{ .name }}"><span class="t">{{ .title_bn }}<small>{{ .lang_name_bn }}</small></span><span class="p">{{ if .complete }}{{ .total_bn }} পৃষ্ঠা{{ else }}অনুবাদ চলছে{{ end }}</span></a></li>
+          {{ end }}
+        </ul>
+      </details>
+    {{ end }}
+  </div>
 {{ end }}
 
 {{ define "scripts" }}
