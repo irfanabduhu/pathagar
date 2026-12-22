@@ -22,3 +22,6 @@ books/*/*.pdf
 books/*/*.epub
 *.pdf
 *.epub
+
+# Local multi-agent pipeline runtime state, logs, and review reports
+.pipeline/
