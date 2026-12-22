@@ -13,6 +13,7 @@ from pathlib import Path
 from typing import Any
 
 from .policy import detect_rate_limit
+from .profile import ProjectProfile
 
 
 @dataclass
@@ -44,7 +45,6 @@ def check_cli_health() -> dict[str, CliHealth]:
     """Probe claude, codex, agy, and rex binaries."""
     results: dict[str, CliHealth] = {}
 
-    # 1. Claude Code
     claude_bin = shutil.which("claude")
     if not claude_bin:
         results["claude"] = CliHealth("claude", False, None, "not found in PATH", "Install Claude Code CLI")
@@ -52,7 +52,6 @@ def check_cli_health() -> dict[str, CliHealth]:
         rc, out = _probe([claude_bin, "--version"])
         results["claude"] = CliHealth("claude", rc == 0, claude_bin, out.splitlines()[0] if out else f"exit {rc}")
 
-    # 2. Codex CLI
     codex_bin = shutil.which("codex")
     if not codex_bin:
         results["codex"] = CliHealth(
@@ -71,7 +70,6 @@ def check_cli_health() -> dict[str, CliHealth]:
             first_line = out.splitlines()[0] if out else f"exit {rc}"
             results["codex"] = CliHealth("codex", False, codex_bin, first_line, hint)
 
-    # 3. AGY CLI
     agy_bin = shutil.which("agy")
     if not agy_bin:
         results["agy"] = CliHealth("agy", False, None, "not found in PATH", "Install Antigravity CLI (`agy`)")
@@ -79,7 +77,6 @@ def check_cli_health() -> dict[str, CliHealth]:
         rc, out = _probe([agy_bin, "--version"])
         results["agy"] = CliHealth("agy", rc == 0, agy_bin, out.splitlines()[0] if out else f"exit {rc}")
 
-    # 4. Rex CLI
     rex_bin = shutil.which("rex")
     if not rex_bin:
         results["rex"] = CliHealth("rex", False, None, "not found in PATH", "Install Rex by Superlogical")
@@ -104,30 +101,35 @@ def build_provider_command(
     stage: str,
     model: str,
     prompt_file: Path,
+    profile: ProjectProfile | None = None,
     output_file: Path | None = None,
     image_files: list[Path] | None = None,
 ) -> list[str]:
-    """Build exact non-interactive CLI argv for a provider + stage.
-
-    Prompts are fed via stdin (from `prompt_file`) by the runner wrapper script
-    to avoid shell quoting or argument length limits.
-    """
+    """Build exact non-interactive CLI argv for a provider + stage + project profile."""
     read_only = stage in ("review_a", "review_b")
-    needs_bash = stage == "fix_commit"
+    needs_bash = stage in ("fix_commit", "execute")
 
     if provider == "claude":
         cmd = ["claude", "-p", "--output-format", "text"]
         if model:
             cmd.extend(["--model", model])
         if read_only:
-            cmd.extend(["--allowedTools", "Read,Glob,Grep"])
+            cmd.extend(["--allowedTools", "Read,Glob,Grep,Bash(git status*),Bash(git diff*)"])
         elif needs_bash:
-            cmd.extend(
-                [
-                    "--allowedTools",
-                    "Read,Edit,Write,Glob,Grep,Bash(make check),Bash(git status*),Bash(git diff*),Bash(git add*),Bash(git commit*),Bash(git push*)",
+            bash_tools = (
+                profile.allowed_bash_patterns()
+                if profile is not None
+                else [
+                    "Bash(make check)",
+                    "Bash(git status*)",
+                    "Bash(git diff*)",
+                    "Bash(git add*)",
+                    "Bash(git commit*)",
+                    "Bash(git push*)",
                 ]
             )
+            tools = ",".join(["Read", "Edit", "Write", "Glob", "Grep", *bash_tools])
+            cmd.extend(["--allowedTools", tools])
         else:
             cmd.extend(["--allowedTools", "Read,Edit,Write,Glob,Grep"])
         return cmd
@@ -143,14 +145,12 @@ def build_provider_command(
         if image_files:
             for img in image_files:
                 cmd.extend(["-i", str(img)])
-        cmd.append("-")  # Read prompt from stdin
+        cmd.append("-")
         return cmd
 
     if provider == "agy":
         cmd = ["agy", "--print", "--output-format", "text"]
         if model:
-            # Split optional effort like "Gemini Neon (High)" -> --model / --effort if needed,
-            # or pass the full display name accepted by agy --model.
             cmd.extend(["--model", model])
         if read_only:
             cmd.extend(["--mode", "plan", "--sandbox"])
@@ -179,11 +179,10 @@ def write_runner_script(
         exit_file.unlink()
 
     quoted_cmd = " ".join(shlex.quote(c) for c in cmd)
-    header = f"=== RUN {script_path.stem} ({cmd[0]}) ===\\n"
+    header = f"=== RUN {script_path.stem} ({cmd[0]} @ {repo_root.name}) ===\\n"
 
     if capture_stdout_to is not None:
         capture_stdout_to.parent.mkdir(parents=True, exist_ok=True)
-        # Tee stdout into both the review report file and the full log file.
         exec_line = (
             f"{quoted_cmd} < {shlex.quote(str(prompt_file))} "
             f"2> >(tee -a {shlex.quote(str(log_file))} >&2) "
@@ -218,12 +217,15 @@ class ActiveProcess:
     job_id: str
     provider: str
     stage: str
+    project_name: str
+    repo_root: Path
     book_id: str
     pages: list[int]
     log_file: Path
     exit_file: Path
     report_file: Path | None
     started_at: float
+    is_task: bool = False
     proc: subprocess.Popen | None = None
     rex_block_id: str | None = None
 
@@ -250,16 +252,18 @@ class RexWorkspace:
     """Manages reusable labeled panes in Rex for live multi-agent observability."""
 
     ROLE_LABELS = {
-        "translate": "Translator",
-        "fix_commit": "Translator",
+        "translate": "Worker",
+        "execute": "Worker",
+        "fix_commit": "Worker",
         "review_a": "Reviewer-A",
         "review_b": "Reviewer-B",
         "ocr": "OCR",
         "ocr_verify": "OCR-Verify",
     }
 
-    def __init__(self, repo_root: Path) -> None:
+    def __init__(self, repo_root: Path, tab_name: str | None = None) -> None:
         self.repo_root = repo_root
+        self.tab_name = tab_name or f"Agents:{repo_root.name}"
         self.panes: dict[str, str] = {}
         self.busy_blocks: set[str] = set()
         self.window_id: str | None = None
@@ -291,13 +295,12 @@ class RexWorkspace:
             self.panes.pop(slot_key, None)
             self.busy_blocks.discard(existing)
 
-        # Create a dedicated "Pathagar-Agents" tab on first dispatch, then split panes inside it.
         if not self.panes:
             created = self._rex_json(
                 [
                     "window",
                     "new",
-                    "Pathagar-Agents",
+                    self.tab_name,
                     "-c",
                     str(self.repo_root),
                     "--focus=false",
@@ -339,7 +342,6 @@ class RexWorkspace:
 
     def launch_in_pane(self, stage: str, script_path: Path) -> str | None:
         base_role = self.ROLE_LABELS.get(stage, "Worker")
-        # Pick the first idle slot for this role so concurrent workers never collide in one pane.
         slot_num = 1
         while True:
             slot_key = base_role if slot_num == 1 else f"{base_role}-{slot_num}"
@@ -366,27 +368,30 @@ def launch_job(
     provider: str,
     stage: str,
     model: str,
+    project_name: str,
     book_id: str,
     pages: list[int],
     repo_root: Path,
-    pipeline_dir: Path,
+    project_state_dir: Path,
     prompt_text: str,
+    profile: ProjectProfile | None = None,
+    is_task: bool = False,
     image_files: list[Path] | None = None,
     rex_workspace: RexWorkspace | None = None,
 ) -> ActiveProcess:
-    prompt_file = pipeline_dir / "prompts" / f"{job_id}.md"
+    prompt_file = project_state_dir / "prompts" / f"{job_id}.md"
     prompt_file.parent.mkdir(parents=True, exist_ok=True)
     prompt_file.write_text(prompt_text, encoding="utf-8")
 
-    log_file = pipeline_dir / "logs" / f"{job_id}.log"
-    exit_file = pipeline_dir / "logs" / f"{job_id}.exit"
-    script_file = pipeline_dir / "runs" / f"{job_id}.sh"
+    log_file = project_state_dir / "logs" / f"{job_id}.log"
+    exit_file = project_state_dir / "logs" / f"{job_id}.exit"
+    script_file = project_state_dir / "runs" / f"{job_id}.sh"
 
     report_file: Path | None = None
     codex_out: Path | None = None
     capture_stdout_to: Path | None = None
     if stage in ("review_a", "review_b"):
-        report_file = pipeline_dir / "reviews" / f"{job_id}.md"
+        report_file = project_state_dir / "reviews" / f"{job_id}.md"
         if provider == "codex":
             codex_out = report_file
         else:
@@ -397,6 +402,7 @@ def launch_job(
         stage=stage,
         model=model,
         prompt_file=prompt_file,
+        profile=profile,
         output_file=codex_out,
         image_files=image_files if provider == "codex" else None,
     )
@@ -417,16 +423,18 @@ def launch_job(
                 job_id=job_id,
                 provider=provider,
                 stage=stage,
+                project_name=project_name,
+                repo_root=repo_root,
                 book_id=book_id,
                 pages=pages,
                 log_file=log_file,
                 exit_file=exit_file,
                 report_file=report_file,
                 started_at=time.time(),
+                is_task=is_task,
                 rex_block_id=block_id,
             )
 
-    # Headless fallback subprocess
     proc = subprocess.Popen(
         ["bash", str(script_file)],
         cwd=str(repo_root),
@@ -438,11 +446,14 @@ def launch_job(
         job_id=job_id,
         provider=provider,
         stage=stage,
+        project_name=project_name,
+        repo_root=repo_root,
         book_id=book_id,
         pages=pages,
         log_file=log_file,
         exit_file=exit_file,
         report_file=report_file,
         started_at=time.time(),
+        is_task=is_task,
         proc=proc,
     )

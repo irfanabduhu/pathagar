@@ -1,4 +1,4 @@
-"""Zero-LLM deterministic pre-check for Bangla translations before invoking reviewers."""
+"""Self-contained zero-LLM deterministic pre-check for translated Markdown pages."""
 
 from __future__ import annotations
 
@@ -7,8 +7,14 @@ import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from scripts.lib.render import GLUED_HEADING_RE, validate_bn_markdown
+from .profile import ProjectProfile, detect_profile
 
+# Core Markdown & format validation rules (self-contained so precheck works across any repo).
+GLUED_HEADING_RE = re.compile(r"([^\n])\n#{1,6}[ \t]+")
+DISALLOWED_HEADING_RE = re.compile(r"^(?:#|###+)\s+", re.M)
+FRONTMATTER_RE = re.compile(r"^\s*---\s*$", re.M)
+HTML_TAG_RE = re.compile(r"</?(?:div|span|p|br|table|tr|td|script|style|a|img|h[1-6])\b", re.I)
+PREAMBLE_RE = re.compile(r"^(?:here is the translation|translation:|নিচে অনুবাদ|অনুবাদ:)", re.I)
 H2_LINE_RE = re.compile(r"^##[ \t]+\S", re.M)
 BULLET_LIST_RE = re.compile(r"^[ \t]*[-+][ \t]+\S", re.M)
 MD_TABLE_RE = re.compile(r"^\|.*\|[ \t]*\n\|[ \t]*:?-{3,}:?[ \t]*\|", re.M)
@@ -37,21 +43,46 @@ class PrecheckResult:
         return "\n".join(lines)
 
 
+def _validate_markdown_subset(text: str, path_label: str) -> list[str]:
+    errors: list[str] = []
+    stripped = text.strip()
+    if not stripped:
+        return errors
+    if stripped.startswith("---\n") or FRONTMATTER_RE.match(stripped):
+        errors.append(f"{path_label}: contains YAML front-matter ('---'), which is not allowed")
+    if DISALLOWED_HEADING_RE.search(stripped):
+        errors.append(f"{path_label}: only '##' headings are allowed (found '#' or '###+')")
+    if HTML_TAG_RE.search(stripped):
+        errors.append(f"{path_label}: raw HTML tags are not allowed")
+    if PREAMBLE_RE.match(stripped):
+        errors.append(f"{path_label}: starts with a translator preamble; remove introductory meta-text")
+    return errors
+
+
 def _real_h2_count(text: str) -> int:
     """Count real `## ` headings, ignoring Turath glued headings."""
     cleaned = GLUED_HEADING_RE.sub(r"\1\n", text)
     return len(H2_LINE_RE.findall(cleaned))
 
 
-def check_batch(repo_root: Path, book_id: str, pages: list[int]) -> PrecheckResult:
-    """Run deterministic mechanical validation on `books/<book_id>/bn/NNNN.md`."""
-    book_dir = repo_root / "books" / book_id
+def check_batch(
+    repo_root: Path,
+    book_id: str,
+    pages: list[int],
+    profile: ProjectProfile | None = None,
+) -> PrecheckResult:
+    """Run deterministic mechanical validation on translated target files for any page-based profile."""
+    profile = profile or detect_profile(repo_root)
+    if profile.kind != "pages" or not profile.precheck_enabled:
+        return PrecheckResult(passed=True)
+
+    book_dir = repo_root / profile.content_root / book_id
     book_json_path = book_dir / "book.json"
     meta_json_path = book_dir / "meta.json"
 
-    style = "general"
+    style = profile.default_style
     if book_json_path.exists():
-        style = json.loads(book_json_path.read_text(encoding="utf-8")).get("style", "general")
+        style = json.loads(book_json_path.read_text(encoding="utf-8")).get("style", style)
 
     toc_headings_by_page: dict[int, int] = {}
     if meta_json_path.exists():
@@ -65,35 +96,36 @@ def check_batch(repo_root: Path, book_id: str, pages: list[int]) -> PrecheckResu
     warnings: list[str] = []
 
     for n in pages:
-        src_path = book_dir / "src" / f"{n:04d}.txt"
-        bn_path = book_dir / "bn" / f"{n:04d}.md"
-        label = f"books/{book_id}/bn/{n:04d}.md"
+        src_rel = f"{profile.content_root}/{book_id}/{profile.src_dir}/{n:04d}{profile.src_ext}"
+        tgt_rel = f"{profile.content_root}/{book_id}/{profile.target_dir}/{n:04d}{profile.target_ext}"
+        src_path = repo_root / src_rel
+        bn_path = repo_root / tgt_rel
 
         if not src_path.exists():
-            errors.append(f"books/{book_id}/src/{n:04d}.txt: missing source file")
+            errors.append(f"{src_rel}: missing source file")
             continue
         if not bn_path.exists():
-            errors.append(f"{label}: missing translation file")
+            errors.append(f"{tgt_rel}: missing target translation file")
             continue
 
         src_text = src_path.read_text(encoding="utf-8")
         bn_text = bn_path.read_text(encoding="utf-8")
         if not bn_text.strip():
-            errors.append(f"{label}: translation file is empty")
+            errors.append(f"{tgt_rel}: translation file is empty")
             continue
 
-        # 1. Reuse pathagar's core Markdown validator (YAML, #/###+, HTML, preambles)
-        errors.extend(validate_bn_markdown(bn_text, label))
+        # 1. Core Markdown subset rules
+        errors.extend(_validate_markdown_subset(bn_text, tgt_rel))
 
-        # 2. Disallowed Markdown constructs (tables, bullet lists, links, Turath page markers)
+        # 2. Disallowed Markdown constructs & Turath leftovers
         if MD_TABLE_RE.search(bn_text):
-            errors.append(f"{label}: Markdown table found (not supported by site renderer)")
+            errors.append(f"{tgt_rel}: Markdown table found (not supported by site renderer)")
         if BULLET_LIST_RE.search(bn_text):
-            errors.append(f"{label}: Markdown bullet list found (use numbered Bangla paragraphs or prose)")
+            errors.append(f"{tgt_rel}: Markdown bullet list found (use numbered Bangla paragraphs or prose)")
         if MD_LINK_RE.search(bn_text):
-            errors.append(f"{label}: Markdown link found (not allowed in bn/*.md)")
+            errors.append(f"{tgt_rel}: Markdown link found (not allowed)")
         if TURATH_PAGE_RE.search(bn_text):
-            errors.append(f"{label}: Turath page marker ⦗...⦘ left untranslated")
+            errors.append(f"{tgt_rel}: Turath page marker ⦗...⦘ left untranslated")
 
         # 3. Heading count alignment vs src/ (and unmarked TOC headings in meta.json)
         src_h2 = _real_h2_count(src_text)
@@ -104,20 +136,20 @@ def check_batch(repo_root: Path, book_id: str, pages: list[int]) -> PrecheckResu
             allowed_counts.add(toc_h)
         if bn_h2 not in allowed_counts:
             errors.append(
-                f"{label}: heading count mismatch (bn has {bn_h2} '## ' headings, "
-                f"src has {src_h2}, meta.json TOC has {toc_h})"
+                f"{tgt_rel}: heading count mismatch (target has {bn_h2} '## ' headings, "
+                f"source has {src_h2}, meta.json TOC has {toc_h})"
             )
 
         # 4. Islamic style checks
         if style == "islamic":
             if BANGLA_PAREN_HONORIFIC_RE.search(bn_text):
                 errors.append(
-                    f"{label}: uses Bangla parenthetical honorific like (সা.)/(রা.)/(রহ.) "
+                    f"{tgt_rel}: uses Bangla parenthetical honorific like (সা.)/(রা.)/(রহ.) "
                     "instead of Arabic glyphs (ﷺ ﵁ ﵀ ﵇)"
                 )
             if NON_ISLAMIC_TERMS_RE.search(bn_text):
                 warnings.append(
-                    f"{label}: contains ঈশ্বর/স্বর্গ/নরক — verify whether intentional comparative quote"
+                    f"{tgt_rel}: contains ঈশ্বর/স্বর্গ/নরক — verify whether intentional comparative quote"
                 )
 
         # 5. Length sanity ratio (catches skipped paragraphs or shifted pages)
@@ -127,11 +159,11 @@ def check_batch(repo_root: Path, book_id: str, pages: list[int]) -> PrecheckResu
             ratio = bn_len / src_len
             if ratio < 0.45:
                 errors.append(
-                    f"{label}: suspiciously short translation ({bn_len} vs {src_len} src chars, ratio={ratio:.2f}) — possible skipped content"
+                    f"{tgt_rel}: suspiciously short translation ({bn_len} vs {src_len} src chars, ratio={ratio:.2f}) — possible skipped content"
                 )
             elif ratio < 0.65 or ratio > 2.3:
                 warnings.append(
-                    f"{label}: unusual length ratio ({bn_len} vs {src_len} src chars, ratio={ratio:.2f})"
+                    f"{tgt_rel}: unusual length ratio ({bn_len} vs {src_len} src chars, ratio={ratio:.2f})"
                 )
 
     return PrecheckResult(passed=(len(errors) == 0), errors=errors, warnings=warnings)

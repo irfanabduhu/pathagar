@@ -1,9 +1,10 @@
-"""Quota policy, rolling 5h/weekly rate-limit tracking, and provider circuit breaker."""
+"""Global quota policy, rolling 5h/weekly rate-limit tracking, workspace registry & circuit breaker."""
 
 from __future__ import annotations
 
 import copy
 import json
+import os
 import re
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
@@ -17,6 +18,7 @@ STAGES = (
     "ocr",
     "ocr_verify",
     "translate",
+    "execute",  # General-purpose task execution for non-translation repos
     "review_a",
     "review_b",
     "fix_commit",
@@ -34,9 +36,9 @@ RATE_LIMIT_PATTERNS = [
 ]
 
 DEFAULT_POLICY: dict[str, Any] = {
-    "version": 1,
-    # Active routing mode. When auto_switch_to is set and expires_at passes,
-    # policy resolves automatically to auto_switch_to without manual edits.
+    "version": 2,
+    # Active global routing mode shared across ALL registered repos.
+    # Auto-switches to `auto_switch_to` once `mode_expires_at` passes.
     "mode": "CLAUDE_SURPLUS",
     "mode_expires_at": "2026-12-24T10:00:00+06:00",
     "auto_switch_to": "STEADY_STATE",
@@ -59,6 +61,7 @@ DEFAULT_POLICY: dict[str, Any] = {
                 "ocr": "sonnet",
                 "ocr_verify": "sonnet",
                 "translate": "opus",
+                "execute": "sonnet",
                 "review_a": "sonnet",
                 "review_b": "opus",
                 "fix_commit": "sonnet",
@@ -77,6 +80,7 @@ DEFAULT_POLICY: dict[str, Any] = {
                 "ocr": "gemini-4-hydrogen-medium",
                 "ocr_verify": "gemini-4-hydrogen-medium",
                 "translate": "gemini-4-neon-high",
+                "execute": "gemini-4-neon-high",
                 "review_a": "gemini-4-hydrogen-medium",
                 "review_b": "gemini-4-neon-high",
                 "fix_commit": "gemini-4-neon-medium",
@@ -94,6 +98,7 @@ DEFAULT_POLICY: dict[str, Any] = {
                 "ocr": "gpt-6.3-astra",
                 "ocr_verify": "gpt-6.3-astra",
                 "translate": "gpt-6.3-astra",
+                "execute": "gpt-6.3-astra",
                 "review_a": "gpt-6.3-astra",
                 "review_b": "gpt-6.3-astra",
                 "fix_commit": "gpt-6.3-astra",
@@ -102,24 +107,22 @@ DEFAULT_POLICY: dict[str, Any] = {
             "consecutive_limits": 0,
         },
     },
-    # Ordered preference lists per stage for each operating mode.
-    # First eligible provider (enabled, not in cooldown, under 5h/weekly cap,
-    # and different family for review_b when possible) is selected.
     "modes": {
         "CLAUDE_SURPLUS": {
             "description": (
-                "Burn expiring Claude weekly quota on high-value translation & OCR verify; "
+                "Burn expiring Claude weekly quota across translation/tasks; "
                 "pair with Codex as cross-family Reviewer B; avoid AGY until reset."
             ),
             "provider_overrides": {
-                "claude": {"max_concurrent": 2, "max_jobs_per_5h": 8, "max_jobs_per_week": 60},
+                "claude": {"enabled": True, "max_concurrent": 2, "max_jobs_per_5h": 8, "max_jobs_per_week": 60},
                 "agy": {"enabled": False},
-                "codex": {"max_concurrent": 1, "max_jobs_per_5h": 5, "max_jobs_per_week": 25},
+                "codex": {"enabled": True, "max_concurrent": 1, "max_jobs_per_5h": 5, "max_jobs_per_week": 25},
             },
             "routing": {
                 "ocr": ["claude", "codex"],
                 "ocr_verify": ["claude", "codex"],
                 "translate": ["claude"],
+                "execute": ["claude", "codex"],
                 "review_a": ["claude"],
                 "review_b": ["codex", "claude"],
                 "fix_commit": ["claude"],
@@ -127,7 +130,7 @@ DEFAULT_POLICY: dict[str, Any] = {
         },
         "STEADY_STATE": {
             "description": (
-                "Normal weeks: 100% AGY Ultra + Codex Reviewer B carry translation; "
+                "Normal weeks: 100% AGY Ultra + Codex Reviewer B carry bulk work; "
                 "Claude stays reserved for engineering (0 auto jobs)."
             ),
             "provider_overrides": {
@@ -139,6 +142,7 @@ DEFAULT_POLICY: dict[str, Any] = {
                 "ocr": ["agy"],
                 "ocr_verify": ["agy"],
                 "translate": ["agy"],
+                "execute": ["agy", "codex"],
                 "review_a": ["agy"],
                 "review_b": ["codex", "agy"],
                 "fix_commit": ["agy"],
@@ -147,7 +151,7 @@ DEFAULT_POLICY: dict[str, Any] = {
         "WEEKEND_BURN": {
             "description": (
                 "Pre-reset surplus window (<36h before Claude reset with >30% left): "
-                "AGY handles OCR & Rev A while Claude drains SRC_VERIFIED with Opus/Sonnet."
+                "AGY handles OCR & Rev A while Claude handles primary translation/execution."
             ),
             "provider_overrides": {
                 "claude": {"enabled": True, "max_concurrent": 2, "max_jobs_per_5h": 6, "max_jobs_per_week": 30},
@@ -158,6 +162,27 @@ DEFAULT_POLICY: dict[str, Any] = {
                 "ocr": ["agy"],
                 "ocr_verify": ["agy"],
                 "translate": ["claude", "agy"],
+                "execute": ["claude", "agy"],
+                "review_a": ["agy", "claude"],
+                "review_b": ["codex", "agy"],
+                "fix_commit": ["claude", "agy"],
+            },
+        },
+        "ENGINEERING": {
+            "description": (
+                "Dedicated engineering mode for non-translation tasks: "
+                "Claude executes, Codex/AGY review independently."
+            ),
+            "provider_overrides": {
+                "claude": {"enabled": True, "max_concurrent": 2, "max_jobs_per_5h": 8, "max_jobs_per_week": 50},
+                "agy": {"enabled": True, "max_concurrent": 2, "max_jobs_per_5h": 12, "max_jobs_per_week": 100},
+                "codex": {"enabled": True, "max_concurrent": 1, "max_jobs_per_5h": 5, "max_jobs_per_week": 30},
+            },
+            "routing": {
+                "ocr": ["agy"],
+                "ocr_verify": ["agy"],
+                "translate": ["agy", "claude"],
+                "execute": ["claude", "agy"],
                 "review_a": ["agy", "claude"],
                 "review_b": ["codex", "agy"],
                 "fix_commit": ["claude", "agy"],
@@ -165,6 +190,13 @@ DEFAULT_POLICY: dict[str, Any] = {
         },
     },
 }
+
+
+def default_global_dir() -> Path:
+    env = os.environ.get("REX_ORCH_HOME")
+    if env:
+        return Path(env).expanduser().resolve()
+    return (Path.home() / ".rex-orchestrator").resolve()
 
 
 def now_utc() -> datetime:
@@ -226,17 +258,61 @@ class ProviderWindowUsage:
         return "ready"
 
 
+class WorkspaceRegistry:
+    """Tracks registered project directories sharing the global quota pool."""
+
+    def __init__(self, global_dir: Path) -> None:
+        self.path = global_dir / "workspaces.json"
+        self.data: dict[str, Any] = self._load()
+
+    def _load(self) -> dict[str, Any]:
+        if self.path.exists():
+            return json.loads(self.path.read_text(encoding="utf-8"))
+        return {"workspaces": {}}
+
+    def save(self) -> None:
+        atomic_write_json(self.path, self.data)
+
+    def register(self, repo_root: Path, alias: str | None = None) -> str:
+        resolved = repo_root.resolve()
+        name = alias or resolved.name
+        self.data.setdefault("workspaces", {})[name] = str(resolved)
+        self.save()
+        return name
+
+    def remove(self, name: str) -> bool:
+        ws = self.data.get("workspaces", {})
+        if name in ws:
+            del ws[name]
+            self.save()
+            return True
+        return False
+
+    def all(self) -> dict[str, Path]:
+        return {k: Path(v) for k, v in sorted(self.data.get("workspaces", {}).items())}
+
+
 class PolicyManager:
-    def __init__(self, pipeline_dir: Path) -> None:
-        self.pipeline_dir = pipeline_dir
-        self.policy_path = pipeline_dir / "policy.json"
-        self.usage_path = pipeline_dir / "usage.json"
+    def __init__(self, global_dir: Path) -> None:
+        self.global_dir = global_dir
+        self.policy_path = global_dir / "policy.json"
+        self.usage_path = global_dir / "usage.json"
         self.policy: dict[str, Any] = self._load_policy()
         self.usage: dict[str, Any] = self._load_usage()
 
     def _load_policy(self) -> dict[str, Any]:
         if self.policy_path.exists():
-            return json.loads(self.policy_path.read_text(encoding="utf-8"))
+            loaded = json.loads(self.policy_path.read_text(encoding="utf-8"))
+            # Forward-fill newly added modes/stages (e.g. `execute`, `ENGINEERING`) without overwriting user edits.
+            for m_name, m_cfg in DEFAULT_POLICY["modes"].items():
+                loaded.setdefault("modes", {}).setdefault(m_name, copy.deepcopy(m_cfg))
+                for st, route in m_cfg["routing"].items():
+                    loaded["modes"][m_name]["routing"].setdefault(st, list(route))
+            for p_name, p_cfg in DEFAULT_POLICY["providers"].items():
+                loaded.setdefault("providers", {}).setdefault(p_name, copy.deepcopy(p_cfg))
+                for st, model in p_cfg["models"].items():
+                    loaded["providers"][p_name]["models"].setdefault(st, model)
+            return loaded
         return copy.deepcopy(DEFAULT_POLICY)
 
     def _load_usage(self) -> dict[str, Any]:
@@ -324,7 +400,7 @@ class PolicyManager:
         prefer_not: str | None = None,
         now: datetime | None = None,
     ) -> tuple[str | None, str]:
-        """Choose the best available provider for `stage` under current mode & caps."""
+        """Choose the best available provider for `stage` under current global mode & caps."""
         now = now or now_utc()
         running_counts = running_counts or {}
         unavailable_clis = unavailable_clis or set()
@@ -363,9 +439,10 @@ class PolicyManager:
         *,
         provider: str,
         stage: str,
-        book_id: str,
-        pages: list[int],
-        exit_code: int,
+        project: str = "",
+        book_id: str = "",
+        pages: list[int] | None = None,
+        exit_code: int = 0,
         rate_limited: bool = False,
         now: datetime | None = None,
     ) -> None:
@@ -375,13 +452,13 @@ class PolicyManager:
                 "ts": now.isoformat(),
                 "provider": provider,
                 "stage": stage,
-                "book_id": book_id,
-                "pages": pages,
+                "project": project,
+                "item_id": book_id,
+                "pages": pages or [],
                 "exit_code": exit_code,
                 "rate_limited": rate_limited,
             }
         )
-        # Prune events older than 14 days to keep usage.json compact.
         cutoff = now - timedelta(days=14)
         self.usage["events"] = [
             ev
@@ -409,7 +486,6 @@ class PolicyManager:
         streak = int(p.get("consecutive_limits", 0)) + 1
         p["consecutive_limits"] = streak
         if minutes is None:
-            # Exponential backoff: 30m -> 2h -> 5h
             schedule = [30, 120, 300]
             minutes = schedule[min(streak - 1, len(schedule) - 1)]
         until = (now + timedelta(minutes=minutes)).astimezone(DEFAULT_TZ).isoformat()

@@ -1,62 +1,106 @@
-# Multi-Agent Translation Pipeline (`docs/PIPELINE.md`)
+# Multi-Repo Quota-Aware Rex Orchestrator (`docs/PIPELINE.md`)
 
-`scripts/orchestrate.py` runs a **quota-aware, disk-backed, Rex-native multi-agent pipeline** across **Claude Code**, **AGY (Ultra)**, and **Codex (`gpt-6.3-astra`)** while strictly enforcing [AGENTS.md](../AGENTS.md) and [docs/TRANSLATING.md](TRANSLATING.md).
-
-All runtime state lives under `.pipeline/` (gitignored):
-- `.pipeline/policy.json` — active routing mode, per-provider 5-hour/weekly caps, models, and cooldowns
-- `.pipeline/state.json` — per-page state machine (`SCAN_PENDING → OCR_DRAFT → SRC_VERIFIED → BN_DRAFT → REVIEWED → PUBLISHED`)
-- `.pipeline/usage.json` — rolling 5-hour and 7-day job log
-- `.pipeline/reviews/`, `.pipeline/prompts/`, `.pipeline/logs/`, `.pipeline/runs/`
+`scripts/orchestrate.py` is a **general-purpose, quota-aware, Rex-native multi-agent orchestrator** that coordinates **Claude Code**, **AGY (Ultra)**, and **Codex (`gpt-6.3-astra`)** across multiple repositories while respecting **one shared 5-hour & weekly rate-limit pool**.
 
 ---
 
-## 1. Routing Modes
+## 1. Architecture: Shared Global Quota + Zero Repo Pollution
 
-| Mode | When to Use | OCR & Verify | Translate & Fix | Reviewer A | Reviewer B (Cross-Family) |
+All shared quota tracking and per-project runtime state live outside target repositories under `~/.rex-orchestrator/` (overridable via `$REX_ORCH_HOME` or `--global-dir`):
+
+```text
+~/.rex-orchestrator/
+├── policy.json          # Shared modes, provider caps, models, and circuit-breaker cooldowns
+├── usage.json           # Shared rolling 5-hour & 7-day usage ledger across ALL repos
+├── workspaces.json      # Registered repos (e.g., pathagar, deen, engineering repos)
+└── projects/<slug>/     # Isolated per-repo state (zero untracked files in target repos!)
+    ├── profile.json     # Auto-detected or customized ProjectProfile
+    ├── state.json       # Page state machine (for page-based repos)
+    ├── tasks.json       # General task queue (for engineering/docs/research repos)
+    ├── prompts/
+    ├── reviews/
+    ├── logs/
+    └── runs/
+```
+
+---
+
+## 2. Auto-Detecting Project Profiles
+
+Point `init` at any directory—the orchestrator auto-detects its workflow and adapts paths, OCR policy, prompts, Claude `--allowedTools`, and validation commands automatically:
+
+| Preset | Auto-Detected From | Source → Target | OCR Verification | Validation Command |
+| :--- | :--- | :--- | :--- | :--- |
+| **`pathagar`** | `books/` + `scripts/build_site.py` / `meta.json` | `books/<id>/scans/` → `src/` → `bn/` | Conservative (`src/` without `bn/` starts as `OCR_DRAFT`) | `make check` |
+| **`deen`** | `content/<id>/ar/` + `meta.json` | `content/<id>/ar/` (read-only) → `bn/` | Auto-verified (`ar/` from Turath starts as `SRC_VERIFIED`, zero OCR) | `npm test && npm run build` |
+| **`task-queue`** | Any other repository | Arbitrary tasks (`PENDING → DRAFT → REVIEWED → DONE`) | N/A (`execute → review_a + review_b → fix_commit`) | Auto-detected (`make check` / `npm test` / `pytest` / `cargo test` / `go test`) |
+| **Custom** | Optional `rex-orch.json` checked into repo (or edit `profile.json`) | Any `content_root` / `src_dir` / `target_dir` or task queue | Configurable | Configurable |
+
+---
+
+## 3. Global Quota Routing Modes
+
+| Mode | When to Use | OCR / Verify | Translate / Execute | Reviewer A | Reviewer B (Cross-Family) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **`CLAUDE_SURPLUS`** | When Claude has expiring weekly surplus (auto-switches to `STEADY_STATE` at `mode_expires_at`) | Claude → Codex | Claude (Opus / Sonnet) | Claude (Sonnet) | **Codex (`gpt-6.3-astra`)** → Claude |
-| **`STEADY_STATE`** | Normal weeks (protects Claude for engineering: `0` auto jobs) | AGY (`gemini-4-hydrogen-medium`) | AGY (`gemini-4-neon-high`) | AGY (`gemini-4-hydrogen-medium`) | **Codex (`gpt-6.3-astra`)** → AGY Neon |
-| **`WEEKEND_BURN`** | Last 24–36h before Claude reset when >30% Claude quota remains | AGY | Claude → AGY | AGY → Claude | **Codex (`gpt-6.3-astra`)** → AGY Neon |
+| **`CLAUDE_SURPLUS`** | Expiring Claude surplus (auto-switches to `STEADY_STATE` at `mode_expires_at`) | Claude → Codex | Claude (`opus` / `sonnet`) | Claude (`sonnet`) | **Codex (`gpt-6.3-astra`)** → Claude |
+| **`STEADY_STATE`** | Normal weeks — protects Claude for engineering (`0` auto jobs) | AGY (`gemini-4-hydrogen-medium`) | AGY (`gemini-4-neon-high`) | AGY (`gemini-4-hydrogen-medium`) | **Codex (`gpt-6.3-astra`)** → AGY Neon |
+| **`WEEKEND_BURN`** | Last 24–36h before Claude reset with >30% Claude quota left | AGY | Claude → AGY | AGY → Claude | **Codex (`gpt-6.3-astra`)** → AGY Neon |
+| **`ENGINEERING`** | Dedicated software engineering / task-queue work | AGY | Claude → AGY | AGY → Claude | **Codex (`gpt-6.3-astra`)** → AGY Neon |
 
-Switch modes anytime:
+---
+
+## 4. Quick Start (Multi-Repo: `pathagar` + `../deen` + Any Repo)
+
+Optional shell alias for running from anywhere:
+```bash
+alias rex-orch='python3 /Users/m4pro/muhannad/pathagar/scripts/orchestrate.py'
+```
+
+### Register & Inspect Repositories
+```bash
+# 1. Check CLIs (claude, codex, agy, rex) and validation commands
+python3 scripts/orchestrate.py doctor --repo .
+python3 scripts/orchestrate.py doctor --repo ../deen
+
+# 2. Register both repos into the shared global quota pool
+python3 scripts/orchestrate.py init --repo .
+python3 scripts/orchestrate.py init --repo ../deen
+
+# 3. Mark pathagar's confirmed verified OCR & WIP ranges (deen's Turath ar/ is auto-verified!)
+python3 scripts/orchestrate.py mark-verified --repo . tarjumanus-sunnah-v1 457-469
+python3 scripts/orchestrate.py mark-state --repo . tarjumanus-sunnah-v1 452-456 BN_DRAFT
+
+# 4. Unified view across ALL repos & shared 5h/weekly quota
+python3 scripts/orchestrate.py status --all
+python3 scripts/orchestrate.py plan --all
+```
+
+### Run Workers Live Inside Rex
+```bash
+# Run on a specific book in ../deen (opens Agents:deen tab in Rex)
+python3 scripts/orchestrate.py run --repo ../deen --book 12992 --rex --max-jobs 6
+
+# Run on pathagar (opens Agents:pathagar tab in Rex)
+python3 scripts/orchestrate.py run --repo . --book tarjumanus-sunnah-v1 --rex --max-jobs 6
+
+# Or run across ALL registered workspaces sharing one global rate-limit budget
+python3 scripts/orchestrate.py run --all --rex --max-jobs 8
+```
+
+### Use on Any Non-Translation Repo (Engineering / Docs / Research)
+```bash
+python3 scripts/orchestrate.py init --repo /path/to/any-project
+python3 scripts/orchestrate.py add-task --repo /path/to/any-project \
+  "Add dark mode toggle" \
+  -i "Add accessible theme switcher in header with localStorage persistence and tests" \
+  --files src/components/Header.astro
+python3 scripts/orchestrate.py mode ENGINEERING
+python3 scripts/orchestrate.py run --repo /path/to/any-project --rex --max-jobs 4
+```
+
+### Switch Modes / Manage Cooldowns
 ```bash
 python3 scripts/orchestrate.py mode STEADY_STATE
 python3 scripts/orchestrate.py mode WEEKEND_BURN --expires-at 2026-12-31T10:00:00+06:00
+python3 scripts/orchestrate.py cooldown codex --clear
 ```
-
----
-
-## 2. Quick Start
-
-```bash
-# 1. Verify CLIs (claude, codex, agy, rex) and `make check`
-python3 scripts/orchestrate.py doctor
-
-# 2. Initialize .pipeline/policy.json and conservatively scan books/
-#    (Any src/ without bn/ defaults to OCR_DRAFT — never assumes verified!)
-python3 scripts/orchestrate.py init
-
-# 3. Explicitly promote confirmed verified OCR ranges & mark WIP drafts
-python3 scripts/orchestrate.py mark-verified tarjumanus-sunnah-v1 457-469
-python3 scripts/orchestrate.py mark-state tarjumanus-sunnah-v1 452-456 BN_DRAFT
-
-# 4. Inspect quota caps, book states, and next planned batches
-python3 scripts/orchestrate.py status
-python3 scripts/orchestrate.py plan
-
-# 5. Dry-run dispatch to inspect exact provider/model routing
-python3 scripts/orchestrate.py run --dry-run --max-jobs 6
-
-# 6. Run live inside Rex (spawns reusable labeled panes in a "Pathagar-Agents" tab)
-python3 scripts/orchestrate.py run --rex --max-jobs 6
-```
-
----
-
-## 3. Built-in Guardrails
-
-- **Conservative OCR seeding:** `src/NNNN.txt` without `bn/NNNN.md` starts in `OCR_DRAFT` and cannot be translated until verified by Stage 2 (`ocr_verify`) or `mark-verified`.
-- **Zero-LLM deterministic pre-check:** Before spending Reviewer A/B tokens, `scripts/pipeline/precheck.py` checks missing files, `## ` heading counts vs. `src/` & `meta.json`, disallowed Markdown (`#`, `###`, HTML, tables, bullets, links), Turath `⦗n⦘` artifacts, Islamic honorific glyphs vs. `(সা.)/(রা.)`, and suspicious length ratios.
-- **Rolling 5-hour & weekly caps + circuit breaker:** Each provider has concurrency, 5h, and 7d caps in `.pipeline/policy.json`. Any `429` / `RESOURCE_EXHAUSTED` / rate-limit output puts only that provider into exponential cooldown (30m → 2h → 5h) and routes eligible stages to fallback providers without losing batch state.
-- **Per-book continuity lock:** At most one writer (`translate` or `fix_commit`) touches a given book at a time, while `review_a` + `review_b` run in parallel (strictly read-only) and `ocr`/`ocr_verify` can run ahead on future scans.
-- **Verified commits:** `fix_commit` runs `make check` locally before promoting pages to `PUBLISHED`. Pass `--auto-push` only when you want automated pushes.
