@@ -11,7 +11,6 @@ books/<id>/scans/ocr.json (gitignored). Existing src/ pages are never overwritte
 from __future__ import annotations
 
 import argparse
-import base64
 import json
 import os
 import re
@@ -24,15 +23,27 @@ ROOT = Path(__file__).resolve().parent.parent
 MODEL = "mistral-ocr-4-1"
 
 
-def api(path: str, body: dict | None = None) -> bytes:
+def api(path: str, body: dict | bytes | None = None, content_type: str = "application/json") -> bytes:
     key = os.environ.get("MISTRAL_API_KEY") or (Path.home() / ".config/mistral/key").read_text().strip()
     request = urllib.request.Request(
         "https://api.mistral.ai/v1/" + path,
-        data=None if body is None else json.dumps(body).encode(),
-        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+        data=json.dumps(body).encode() if isinstance(body, dict) else body,
+        headers={"Authorization": f"Bearer {key}", "Content-Type": content_type},
     )
     with urllib.request.urlopen(request, timeout=600) as response:
         return response.read()
+
+
+def upload(pdf: Path) -> str:
+    """Upload the PDF and return a signed URL. Big files do not fit inline in a request."""
+    edge = "pathagar-ocr-upload"
+    data = (
+        f'--{edge}\r\nContent-Disposition: form-data; name="purpose"\r\n\r\nocr\r\n'
+        f'--{edge}\r\nContent-Disposition: form-data; name="file"; filename="book.pdf"\r\n'
+        "Content-Type: application/pdf\r\n\r\n"
+    ).encode() + pdf.read_bytes() + f"\r\n--{edge}--\r\n".encode()
+    file_id = json.loads(api("files", data, f"multipart/form-data; boundary={edge}"))["id"]
+    return json.loads(api(f"files/{file_id}/url?expiry=24"))["url"]
 
 
 def ocr(pdf: Path, job_file: Path) -> dict:
@@ -40,9 +51,8 @@ def ocr(pdf: Path, job_file: Path) -> dict:
     if job_file.exists():
         job_id = job_file.read_text().strip()
     else:
-        document = "data:application/pdf;base64," + base64.b64encode(pdf.read_bytes()).decode()
         body = {
-            "document": {"type": "document_url", "document_url": document},
+            "document": {"type": "document_url", "document_url": upload(pdf)},
             "extract_header": True,
             "extract_footer": True,
         }
