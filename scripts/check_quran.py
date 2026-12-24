@@ -3,6 +3,7 @@
 
     uv run scripts/check_quran.py <book_id>         # list passages that are not in the Quran
     uv run scripts/check_quran.py <book_id> --fix   # also set ayah-end markers to ﴿n﴾
+    uv run scripts/check_quran.py <book_id> --mushaf  # also set text inside ﴿ … ﴾ to the Quran text
 
 A listed passage is a hadith, a dua, or a damaged ayah: read each one. The comparison
 ignores tashkeel, hamza, alif and ya, so it does not prove that those are right.
@@ -28,23 +29,76 @@ URL = "https://api.alquran.cloud/v1/quran/quran-simple"
 MARK = re.compile(r"﴿[\s\d]*﴾|۝\d*")
 ARABIC = re.compile(r"[\u0600-\u06ff﴿﴾\s]*[\u0621-\u064a][\u0600-\u06ff﴿﴾\s]*")
 TAIL = re.compile(r"[\u0600-\u06ff\s]*$")
+QUOTED = re.compile(r"﴿([^﴾]*[\u0621-\u064a][^﴾]*)﴾")
+BREAK = re.compile(r"(\s*(?:۝\d*|\.{2,}|…)\s*)")  # ayah mark or omission inside a quotation
 
 
 def norm(text: str) -> str:
     """Consonant skeleton, so that spelling conventions do not count as differences."""
     text = "".join(c for c in text if unicodedata.category(c) != "Mn")
+    text = re.sub("(صل|زك|حي)و(?=[ةت])", r"\1ا", text)  # Indo-Pak الصلوة for الصلاة
     text = re.sub("[أإآٱءؤئاىيی]", "", text).replace("ة", "ه").replace("ک", "ك")
     return "".join(c for c in text if "\u0621" <= c <= "\u064a")
+
+
+def bare(text: str) -> str:
+    """Letters only, keeping alif and ya, with their variants joined."""
+    text = "".join(c for c in text if "\u0621" <= c <= "\u064a" or c == "ٱ")
+    return text.translate(str.maketrans("أإآٱىة", "اااايه"))
 
 
 class Quran:
     def __init__(self, ayahs: list[tuple[int, str]]):
         """`ayahs` is (number in surah, text), in mushaf order."""
         self.text, self.starts, self.numbers = "", [], []
+        self.words, self.word_ayah = [], []
         for number, ayah in ayahs:
+            self.words += ayah.split()
+            self.word_ayah += [number] * len(ayah.split())
             self.starts.append(len(self.text))
             self.numbers.append(number)
             self.text += norm(ayah)
+
+    def wording(self, passage: str, ayah: int | None = None) -> str | None:
+        """The Quran text of `passage`, or None if it is short, absent or ambiguous."""
+        key = norm(passage)
+        if len(key) < 8:
+            return None
+        if not hasattr(self, "index"):
+            skeletons = [norm(w) for w in self.words]
+            self.joined, self.index = "".join(skeletons), {}
+            self.word_ends, at = {}, 0
+            for i, skeleton in enumerate(skeletons):
+                if skeleton:
+                    self.index[at] = i
+                    at += len(skeleton)
+                    self.word_ends[at] = i
+        found, at = {}, self.joined.find(key)
+        while at >= 0:
+            if at in self.index and at + len(key) in self.word_ends:
+                first, last = self.index[at], self.word_ends[at + len(key)]
+                # words such as يَا have no skeleton: take them if the passage starts with them
+                if first and not norm(self.words[first - 1]) and bare(self.words[first - 1]):
+                    if bare(passage).startswith(bare(self.words[first - 1])):
+                        first -= 1
+                text = " ".join(self.words[first : last + 1])
+                found.setdefault(bare(text), (text, set()))[1].add(self.word_ayah[last])
+            at = self.joined.find(key, at + 1)
+        texts = [t for t, numbers in found.values() if ayah in numbers] or [t for t, _ in found.values()]
+        return texts[0] if len(texts) == 1 else None
+
+    def mushaf(self, page: str) -> str:
+        """Replace the Arabic inside ﴿ … ﴾ with the Quran text, where that is certain."""
+
+        def quoted(match: re.Match) -> str:
+            parts = BREAK.split(match[1])
+            for i in range(0, len(parts), 2):
+                marker = re.sub(r"\D", "", parts[i + 1]) if i + 1 < len(parts) else ""
+                text = self.wording(parts[i], int(marker) if marker else None)
+                parts[i] = text or parts[i]
+            return f"﴿{''.join(parts)}﴾"
+
+        return QUOTED.sub(quoted, page)
 
     def ayah_ending(self, passage: str, current: int | None) -> int | None:
         """Number of the ayah that `passage` ends in, or None if that is not certain."""
@@ -66,7 +120,11 @@ class Quran:
         for mark in MARK.finditer(page):
             digits = mark[0].strip("﴿﴾۝ ")
             number = self.ayah_ending(TAIL.search(page[last : mark.start()])[0], int(digits) if digits else None)
-            new = f"﴿{str(number).translate(str.maketrans('0123456789', '٠١٢٣٤٥٦٧٨٩'))}﴾" if number else mark[0]
+            digits = str(number).translate(str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩"))
+            # ۝ marks sit inside an outer ﴿ … ﴾ and keep that form
+            before = page[: mark.start()]
+            nested = before.rfind("﴿") > before.rfind("﴾")
+            new = mark[0] if not number else f"۝{digits}" if nested else f"﴿{digits}﴾"
             out += [page[last : mark.start()], new]
             last = mark.end()
         return "".join(out) + page[last:]
@@ -84,6 +142,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("book_id")
     parser.add_argument("--fix", action="store_true", help="Rewrite ayah-end markers as ﴿n﴾")
+    parser.add_argument("--mushaf", action="store_true", help="Set the text inside ﴿ … ﴾ to the Quran text")
     args = parser.parse_args()
 
     book = ROOT / "books" / args.book_id
@@ -94,7 +153,9 @@ def main() -> None:
         if not path.exists():
             continue
         page = path.read_text(encoding="utf-8")
-        if args.fix and (new := quran.renumber(page)) != page:
+        new = quran.renumber(page) if args.fix else page
+        new = quran.mushaf(new) if args.mushaf else new
+        if new != page:
             path.write_text(new, encoding="utf-8")
             page = new
         for passage in quran.missing(page):

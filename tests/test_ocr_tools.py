@@ -15,6 +15,11 @@ class TestOcrTools(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 write_pages(response, Path(tmp), start=2)
 
+    def test_mushaf_text_replaces_only_certain_quotations(self):
+        quran = Quran([(1, "قُلْ هُوَ اللَّهُ أَحَدٌ"), (2, "اللَّهُ الصَّمَدُ")])
+        self.assertEqual(quran.mushaf("﴿قل هو الله احد ۝١﴾"), "﴿قُلْ هُوَ اللَّهُ أَحَدٌ ۝١﴾")
+        self.assertEqual(quran.mushaf("﴿قل هو الرحمن﴾"), "﴿قل هو الرحمن﴾")
+
     def test_quran_check_and_numbering(self):
         quran = Quran([(1, "قُلْ هُوَ اللَّهُ أَحَدٌ"), (2, "اللَّهُ الصَّمَدُ")])
         self.assertEqual(quran.renumber("اللَّهُ الصَّمَدُ ۝"), "اللَّهُ الصَّمَدُ ﴿٢﴾")

@@ -80,6 +80,7 @@ Mistral OCR does the transcription. Agents only check it.
    - It sets ayah-end markers to `﴿n﴾` and lists every Arabic passage that is not in the Quran text. Compare each listed passage with the scan.
    - It ignores tashkeel, hamza, alif and ya. A clean result does not prove those.
    - It sends no book text out. It downloads the Quran text once from api.alquran.cloud.
+   - For Bangla books, format `src/` per `docs/TRANSLATING.md` sections 3 and 4A after proofreading: ayat (`﴿ … ﴾`), hadith, duas and verse in blockquotes, honorific glyphs. Then run `uv run scripts/check_quran.py <id> --mushaf` to set each ayah to the mushaf text. Arabic in a plain paragraph renders in a small fallback font.
 4. **Proofread against the scans** (render them with `import_pdf.py … --scanned`):
    - Proofread every page when the book quotes Arabic or is in Urdu, Farsi or Arabic lithograph type. For plain modern print, proofread a sample of about 10 pages spread over the book, and do all pages if the sample has errors.
    - Use independent agents, about 14 pages each, and let them edit `src/` directly.
