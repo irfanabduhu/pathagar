@@ -69,7 +69,7 @@ Mistral OCR does the transcription. Agents only check it.
    uv run scripts/import_pdf.py <book.pdf> --id <id> --lang <lang> --title "…" --author "…" --scanned --init-only
    uv run scripts/ocr_mistral.py <book.pdf> --id <id>
    ```
-   - The script uses `mistral-ocr-4-1` and reads the key from `MISTRAL_API_KEY` or `~/.config/mistral/key`. Never print or commit the key.
+   - The script uses `mistral-ocr-4-1` through the batch API (half price, can wait in a queue) and reads the key from `MISTRAL_API_KEY` or `~/.config/mistral/key`. Never print or commit the key.
    - If front matter is skipped, set `pdf_start_page` in `meta.json` before the OCR step. `src/0001.txt` is then that PDF page.
 2. **Clean up the OCR output:** strip site watermarks and printed page numbers. Replace Markdown tables with one plain paragraph per row.
    - Leave out pages that mean nothing online: cover, title and imprint pages, the printed contents (the site builds its own), publisher adverts, blank pages and the back cover. Keep prefaces and the author's closing notes. Then number `src/` from `0001.txt` with no gaps, and put the book's printed page numbers in `printed_pages`.

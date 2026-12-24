@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""OCR a scanned PDF into books/<id>/src/NNNN.txt with Mistral OCR.
+"""OCR a scanned PDF into books/<id>/src/NNNN.txt with the Mistral OCR batch API.
 
     uv run scripts/import_pdf.py book.pdf --id my-book --lang bn --scanned --init-only
     uv run scripts/ocr_mistral.py book.pdf --id my-book
@@ -16,6 +16,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.request
 from pathlib import Path
 
@@ -23,24 +24,45 @@ ROOT = Path(__file__).resolve().parent.parent
 MODEL = "mistral-ocr-4-1"
 
 
-def ocr(pdf: Path) -> dict:
+def api(path: str, body: dict | None = None) -> bytes:
     key = os.environ.get("MISTRAL_API_KEY") or (Path.home() / ".config/mistral/key").read_text().strip()
-    body = {
-        "model": MODEL,
-        "document": {
-            "type": "document_url",
-            "document_url": "data:application/pdf;base64," + base64.b64encode(pdf.read_bytes()).decode(),
-        },
-        "extract_header": True,
-        "extract_footer": True,
-    }
     request = urllib.request.Request(
-        "https://api.mistral.ai/v1/ocr",
-        data=json.dumps(body).encode(),
+        "https://api.mistral.ai/v1/" + path,
+        data=None if body is None else json.dumps(body).encode(),
         headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
     )
     with urllib.request.urlopen(request, timeout=600) as response:
-        return json.load(response)
+        return response.read()
+
+
+def ocr(pdf: Path, job_file: Path) -> dict:
+    """OCR through the batch API (half price). job_file lets a rerun resume a paid job."""
+    if job_file.exists():
+        job_id = job_file.read_text().strip()
+    else:
+        document = "data:application/pdf;base64," + base64.b64encode(pdf.read_bytes()).decode()
+        body = {
+            "document": {"type": "document_url", "document_url": document},
+            "extract_header": True,
+            "extract_footer": True,
+        }
+        job = {"model": MODEL, "endpoint": "/v1/ocr", "requests": [{"custom_id": "book", "body": body}]}
+        job_id = json.loads(api("batch/jobs", job))["id"]
+        job_file.write_text(job_id)
+    while True:
+        job = json.loads(api(f"batch/jobs/{job_id}?inline=true"))
+        if job["status"] not in ("QUEUED", "RUNNING"):
+            break
+        print(f"Batch job {job_id}: {job['status']}", flush=True)
+        time.sleep(30)
+    lines = job.get("outputs")
+    if not lines and job.get("output_file"):
+        lines = [json.loads(line) for line in api(f"files/{job['output_file']}/content").splitlines()]
+    result = lines[0].get("response") if lines else None
+    if job["status"] != "SUCCESS" or not result or result["status_code"] != 200:
+        job_file.unlink()
+        sys.exit(f"Error: batch job {job_id} {job['status']}: {job.get('errors') or lines}")
+    return result["body"]
 
 
 def page_text(markdown: str) -> str:
@@ -75,8 +97,8 @@ def main() -> None:
     if raw.exists():  # reuse the paid response
         response = json.loads(raw.read_text(encoding="utf-8"))
     else:
-        response = ocr(args.pdf)
         raw.parent.mkdir(parents=True, exist_ok=True)
+        response = ocr(args.pdf, raw.with_name("ocr_job.txt"))
         raw.write_text(json.dumps(response, ensure_ascii=False), encoding="utf-8")
     count = write_pages(response, book / "src", meta.get("pdf_start_page", 1))
     print(f"Wrote {count} pages -> {book / 'src'}")
