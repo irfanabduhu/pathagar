@@ -97,6 +97,8 @@ Set `--lang bn`. The site reads `src/NNNN.txt` as the Bangla text, so do not cre
 
 The site groups books by the exact `author_bn` string. If the author already has a book, copy that string. Write honorifics as glyphs (`﵀`), not `রহ.`. For a book with several authors, also set `authors_bn` to the list of their names, so the book appears under each one.
 
+In Bangla books, fix clear typos, including typos in the print (`ঘোষনা` → `ঘোষণা`). This overrides "keep the printed spelling" above. Keep accepted variants (`রাসুল`/`রাসূল`), names, and Arabic transliterations. Mistral and agents often read `য` as `য়` (`বুযুর্গ`, `ওযীফা`), so check for it.
+
 ---
 
 ## 3. Source Text Immutability
