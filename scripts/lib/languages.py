@@ -7,6 +7,7 @@ from datetime import date
 RTL_LANGS = {"ar", "ur", "fa", "he", "ps", "sd"}
 
 LANG_META: dict[str, dict[str, str]] = {
+    "bn": {"name_bn": "বাংলা", "name_en": "Bangla", "dir": "ltr", "script": "bangla"},
     "ar": {"name_bn": "আরবি", "name_en": "Arabic", "dir": "rtl", "script": "arabic"},
     "ur": {"name_bn": "উর্দু", "name_en": "Urdu", "dir": "rtl", "script": "urdu"},
     "fa": {"name_bn": "ফারসি", "name_en": "Farsi", "dir": "rtl", "script": "farsi"},

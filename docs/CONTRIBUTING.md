@@ -53,20 +53,17 @@ Uses `pdftotext` (Poppler) to extract one page per `src/NNNN.txt` file, recordin
 
 ---
 
-### Option 4: Scanned PDF (image pages -> AI Vision OCR)
+### Option 4: Scanned PDF (image pages -> Mistral OCR)
 
 ```bash
 # Initialize metadata without rendering all pages at once (ideal for multi-hundred-page PDFs):
 python3 scripts/import_pdf.py <path/to/scanned.pdf> --id <book_id> --lang <lang> --title "<Original Title>" --author "<Original Author>" --scanned --init-only
 
-# Render a batch of pages to PNGs when ready to OCR:
-python3 scripts/import_pdf.py <path/to/scanned.pdf> --id <book_id> --scanned --first 1 --last 20 --dpi 200
+# OCR the PDF into src/ (needs a Mistral API key):
+uv run scripts/ocr_mistral.py <path/to/scanned.pdf> --id <book_id>
 ```
 
-What this does:
-1. Renders each PDF page to `books/<book_id>/scans/0001.png`, `0002.png`, … using `pdftoppm` (`scans/` is gitignored so large images never bloat the repo).
-2. Initializes `meta.json`, `book.json`, and empty `src/` + `bn/` directories.
-3. Follow the **Scanned PDF OCR workflow** in [AGENTS.md](../AGENTS.md) so an AI vision agent transcribes batches of pages into `books/<book_id>/src/NNNN.txt` and verifies accuracy before translation begins.
+Then follow the **Scanned PDF OCR workflow** in [AGENTS.md](../AGENTS.md) to check the text against the scans. A book that is already in Bangla (`--lang bn`) needs no `bn/` files.
 
 ---
 

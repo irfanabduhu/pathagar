@@ -15,6 +15,13 @@ DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 BOOK_ID_RE = re.compile(r"^[a-z0-9][a-z0-9_-]*$")
 
 
+def bn_path(book_dir: Path, lang: str, n: int) -> Path:
+    """Bangla text of page n. A Bangla-original book has no translation: its src is the text."""
+    if lang == "bn":
+        return book_dir / "src" / f"{n:04d}.txt"
+    return book_dir / "bn" / f"{n:04d}.md"
+
+
 @dataclass
 class Book:
     id: str
@@ -47,7 +54,7 @@ class Book:
         return path.read_text(encoding="utf-8") if path.exists() else ""
 
     def read_bn(self, n: int) -> str | None:
-        path = self.dir_path / "bn" / f"{n:04d}.md"
+        path = bn_path(self.dir_path, self.lang, n)
         if not path.exists():
             return None
         text = path.read_text(encoding="utf-8").strip()
@@ -107,11 +114,11 @@ def load_books(books_root: Path, validate: bool = True) -> tuple[list[Book], lis
 
         translated: set[int] = set()
         for n in range(1, total + 1):
-            bn_path = book_dir / "bn" / f"{n:04d}.md"
-            if bn_path.exists():
-                raw = bn_path.read_text(encoding="utf-8")
+            path = bn_path(book_dir, info["code"], n)
+            if path.exists():
+                raw = path.read_text(encoding="utf-8")
                 if validate:
-                    errors.extend(validate_bn_markdown(raw, f"books/{book_id}/bn/{n:04d}.md"))
+                    errors.extend(validate_bn_markdown(raw, f"books/{book_id}/{path.parent.name}/{path.name}"))
                 if raw.strip():
                     translated.add(n)
 

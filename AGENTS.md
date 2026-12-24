@@ -52,6 +52,7 @@ Reads every `bn/NNNN.md` alongside `src/NNNN.txt`, sentence by sentence:
 - Verify each reviewer finding against `src/NNNN.txt`, apply fixes (or send them to the translating subagent), update `glossary.md` if needed, and run:
   ```bash
   make check
+  uv run scripts/check_quran.py <id>   # books that quote the Quran
   ```
 - Only start the next batch after the current batch is clean and verified, so continuity flows smoothly from the revised final page.
 
@@ -59,23 +60,38 @@ Reads every `bn/NNNN.md` alongside `src/NNNN.txt`, sentence by sentence:
 
 ## 2. Scanned PDF OCR Workflow (Before Translating)
 
-When a book comes from a **scanned PDF** (`scripts/import_pdf.py --scanned`), its page images live in `books/<book_id>/scans/NNNN.png` (gitignored).
+**Never translate straight from scan images.** First create and verify `src/NNNN.txt`. This keeps the original text readable side by side on the website.
 
-**Never translate straight from scan images without first creating and verifying `src/NNNN.txt`!** Separating OCR from translation keeps the original text verifiable side by side on the website and dramatically improves translation accuracy.
+Mistral OCR does the transcription. Agents only check it.
 
-1. **Transcribe in batches (3–5 scan images per batch):**
-   - **Check scan-to-page offset first:** If `meta.json` has `pdf_start_page > 1`, `src/NNNN.txt` corresponds to `scans/(NNNN + pdf_start_page - 1).png` (verify against the last existing `src/` file before starting OCR).
-   - Read each `scans/NNNN.png` carefully using vision.
-   - Transcribe the exact text in the source language (`ar`, `ur`, `fa`, `fr`, `en`, …) into `books/<book_id>/src/NNNN.txt`, preserving chapter/section headings as `## ` lines and separating paragraphs with blank lines.
-   - Do **not** translate during OCR, do **not** silently modernize spelling, and mark genuinely illegible words with `[?]`.
-   - Strip running headers/footers (repeated book title / page number at the top or bottom margin) so they don't interrupt sentences, while keeping footnotes at the bottom of the page.
-   - **Nastaliq / lithograph typography caution:**
-     - **Overlines vs. honorific glyphs:** Classical Urdu/Arabic lithographs frequently place a plain straight horizontal overline (`—`) over proper names, book titles, or emphasized words. **Never expand a plain overline into an honorific** (`رضی اللہ عنہ`, `رحمہ اللہ`, `صلی اللہ علیہ وسلم`). Expand *only* genuine calligraphic honorific ligatures (`صلعم`/`ص`, `رض`, `رح`, `ع`) or honorifics written out in full.
-     - **Margin boxes vs. headings:** Reserve `## ` strictly for large centered chapter or major section headings. Render margin-boxed side subheadings as inline `**bold:**` lead-ins at the start of their paragraph.
-2. **Verify OCR with a second pass:**
-   - Have an independent reviewer subagent compare `src/NNNN.txt` against `scans/NNNN.png` stroke-by-stroke for missed lines, garbled Urdu/Farsi/Arabic diacritics or dots (`نقطے`), French accents, split/merged paragraphs, **footnote volume/page numerals**, and **spurious or missed honorific glyphs**.
-3. **Update `meta.json` headings** if chapter headings were discovered during OCR: use `python3 scripts/import_pdf.py --refresh-toc <book_id>` only for flat (`level: 1`) books; for books with nested `level: 1` / `level: 2` headings, append the new headings directly to `meta.json` preserving their levels.
-4. **Lock `src/` as read-only** once verified, then proceed with the standard Bulk Translation Workflow above.
+1. **Import and OCR:**
+   ```bash
+   uv run scripts/import_pdf.py <book.pdf> --id <id> --lang <lang> --title "…" --author "…" --scanned --init-only
+   uv run scripts/ocr_mistral.py <book.pdf> --id <id>
+   ```
+   - The script uses `mistral-ocr-4-1` and reads the key from `MISTRAL_API_KEY` or `~/.config/mistral/key`. Never print or commit the key.
+   - If front matter is skipped, set `pdf_start_page` in `meta.json` before the OCR step. `src/0001.txt` is then that PDF page.
+2. **Clean up the OCR output:** strip site watermarks and printed page numbers. Replace Markdown tables with one plain paragraph per row. The cover page holds only the title.
+3. **Check Quran quotations by script** (books with Arabic in Bangla text; for other books, run it on `bn/` after translating):
+   ```bash
+   uv run scripts/check_quran.py <id> --fix
+   ```
+   - It sets ayah-end markers to `﴿n﴾` and lists every Arabic passage that is not in the Quran text. Compare each listed passage with the scan.
+   - It ignores tashkeel, hamza, alif and ya. A clean result does not prove those.
+   - It sends no book text out. It downloads the Quran text once from api.alquran.cloud.
+4. **Proofread against the scans** (render them with `import_pdf.py … --scanned`):
+   - Proofread every page when the book quotes Arabic or is in Urdu, Farsi or Arabic lithograph type. For plain modern print, proofread a sample of about 10 pages spread over the book, and do all pages if the sample has errors.
+   - Use independent agents, about 14 pages each, and let them edit `src/` directly.
+   - Tell every agent about an error pattern as soon as one agent finds it. Example: Mistral read `বিদ্রূপ` as `বিদ্বেষ` many times in one Bangla book.
+   - Keep the printed spelling. Do not translate or modernize. Mark illegible words with `[?]`.
+   - Invented or wrong ayah numbers, dropped words and wrong dots are the usual Arabic errors.
+   - **Lithograph caution:** a plain overline over a name or title is not an honorific. Expand only real honorific ligatures (`صلعم`/`ص`, `رض`, `رح`, `ع`). Use `## ` only for large chapter or section headings, and `**bold:**` for margin subheadings.
+5. **Rebuild headings:** `uv run scripts/import_pdf.py --refresh-toc <id>` for flat books. For books with `level: 2` headings, edit `meta.json` by hand.
+6. **Lock `src/` as read-only** once verified.
+
+### Books already in Bangla
+
+Set `--lang bn`. The site reads `src/NNNN.txt` as the Bangla text, so do not create `bn/` files and skip translation. The `bn/` Markdown rules apply to `src/`.
 
 ---
 
@@ -94,8 +110,8 @@ The primary goal is **maximum translation, OCR, and scholarly quality** while us
 
 | Pipeline Role | Primary Strength Needed | `invoke_subagent` Tier | `/swarm` Multi-Provider Pinning |
 | --- | --- | --- | --- |
-| **Vision OCR** (`scans/` → `src/`) | High-resolution multilingual script & Nastaliq/Arabic vision | `flash` (use `inherit`/`pro` only for heavily degraded scans) | Gemini (Flash for clean scans; Pro for degraded lithographs) |
-| **Independent OCR Verification** | Stroke-by-stroke scan vs. text diffing (dots, numerals, glyphs vs. overlines) | `flash` | Gemini (different session from OCR worker) |
+| **OCR** (`scans/` → `src/`) | Multilingual script recognition | Mistral OCR (`scripts/ocr_mistral.py`) | Same |
+| **OCR Proofreading** | Stroke-by-stroke scan vs. text diffing (dots, numerals, glyphs vs. overlines) | `flash` | Gemini (different session from OCR worker) |
 | **Bangla Translation** (`src/` → `bn/`) | Idiomatic literary Bangla (`চলিত ভাষা`), scholarly/theological precision, zero calques | `inherit` (top-tier) | Top-tier Claude (Opus/Sonnet) or Gemini Pro |
 | **Reviewer A (Mechanical & Rules Audit)** | Exact checklist verification (honorifics 1-for-1, Uthmani rasm, `সাধু`/style, footnotes, page breaks) | `flash` | Gemini Flash or Claude Sonnet |
 | **Reviewer B (Meaning, Theology & Prose Audit)** | Deep semantic nuance, false friends, fiqh/kalam accuracy, natural Bangla rhythm | `inherit` (or `pro`) | **Cross-family top-tier reviewer** (e.g., Gemini Pro reviewing Claude translation, or Claude Opus/Sonnet reviewing Gemini translation) |
@@ -103,12 +119,13 @@ The primary goal is **maximum translation, OCR, and scholarly quality** while us
 ### Operating Guidelines
 
 1. **Cross-family second opinion in `/swarm`:** When running a multi-provider `/swarm`, pairing a Translator from one model family (e.g., Claude) with Reviewer B from another (e.g., Gemini Pro) catches stylistic calques and blind spots that a single model family can share.
-2. **Protect heavy-model quota with concurrency caps:** Run **at most 2–3 concurrent** heavy (`inherit`/`pro`/Opus) workers (Translators + Reviewer B). Feed the pipeline concurrently with `flash` workers for Vision OCR, independent OCR Verification, and Reviewer A so throughput stays high without hitting rate limits (`429 RESOURCE_EXHAUSTED`).
-3. **Never downgrade core craft:** Never use `flash_lite` for translation, theological review, or dense Nastaliq OCR, and never use `flash` as the sole Reviewer B for complex scholarly prose.
+2. **Protect heavy-model quota with concurrency caps:** Run **at most 2–3 concurrent** heavy (`inherit`/`pro`/Opus) workers (Translators + Reviewer B). Feed the pipeline concurrently with `flash` workers for OCR Proofreading and Reviewer A so throughput stays high without hitting rate limits (`429` errors).
+3. **Never downgrade core craft:** Never use `flash_lite` for translation, theological review, or dense Nastaliq proofreading, and never use `flash` as the sole Reviewer B for complex scholarly prose.
 
 ---
 
 ## 5. Git Workflow (Commit & Push on Completion)
 
 - After finishing a milestone or chunk of work (e.g., completing a surah, para, or requested batch range) and verifying that `make check` passes cleanly, **always stage the relevant files, commit with a concise descriptive message matching repo history, and push to the remote branch** (`git push`) automatically — do not wait to be asked.
+- A push to `main` deploys the public site.
 - Never commit unverified/failing changes or leave generated/temporary files untracked; confirm `git status` is clean after pushing.

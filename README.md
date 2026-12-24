@@ -25,7 +25,9 @@ books/<book_id>/        # One folder per book (source of truth; Hugo never mutat
 scripts/
   fetch_turath.py       # Download a classical Arabic book from Turath
   import_ebook.py       # Import an EPUB, Markdown, or plain-text book into books/<id>/
-  import_pdf.py         # Import a text PDF or render scanned PDF pages to PNGs for vision OCR
+  import_pdf.py         # Import a text PDF or render scanned PDF pages to PNGs
+  ocr_mistral.py        # OCR a scanned PDF into src/ with Mistral
+  check_quran.py        # Check Arabic passages against the Quran text
   build_site.py         # Validate books/ and generate Hugo content + data files
   lib/                  # Shared chapter-slicing, markdown rendering, and validation logic
 
