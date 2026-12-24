@@ -43,6 +43,6 @@
     {{ with $b.note_bn }}<dt>সংস্করণ</dt><dd>{{ . }}</dd>{{ end }}
     <dt>উৎস</dt><dd>{{ with $book.Params.source_href }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $book.Params.source_label }}</a>{{ else }}{{ $book.Params.source_label }}{{ end }}</dd>
   </dl>
-  <p class="small soft">এআই-সহায়তায় অনূদিত, আলেম বা প্রকাশক যাচাই করেননি। ভুল থাকতে পারে; মূল পাঠই নির্ভরযোগ্য।</p>
+  <p class="small soft">{{ if eq $b.lang "bn" }}স্ক্যান থেকে এআই-সহায়তায় লিপিবদ্ধ, আলেম বা প্রকাশক যাচাই করেননি। ভুল থাকতে পারে; ছাপা বইই নির্ভরযোগ্য।{{ else }}এআই-সহায়তায় অনূদিত, আলেম বা প্রকাশক যাচাই করেননি। ভুল থাকতে পারে; মূল পাঠই নির্ভরযোগ্য।{{ end }}</p>
   <p class="small"><a href="{{ $b.url | relURL }}">বইয়ের পাতা ও পুরো সূচি</a></p>
 </div>

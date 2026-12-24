@@ -168,7 +168,7 @@ def generate_site(books: list[Book]) -> None:
             CONTENT_DIR / "books" / b.id / "_index.md",
             {
                 "title": b.title_bn,
-                "description": f"{b.title_bn} — বাংলা অনুবাদ",
+                "description": b.title_bn if b.lang == "bn" else f"{b.title_bn} — বাংলা অনুবাদ",
                 "layout": "book",
                 "book": book_summary(b),
                 "source_href": src_href,
@@ -218,7 +218,7 @@ def generate_site(books: list[Book]) -> None:
                     "chapter_no_bn": bn_num(ch.no),
                     "chapter_total_bn": bn_num(total_chapters),
                     "chapter_title": ch_title,
-                    "chapter_title_src": ch.title_src if ch.title_bn and ch.title_src != b.name else "",
+                    "chapter_title_src": ch.title_src if b.lang != "bn" and ch.title_bn and ch.title_src != b.name else "",
                     "show_ch_title": ch.no == 1 and bool(segments_data) and not (segments_data[0]["bn_html"] or "").startswith("<h2>"),
                     "page_range": page_range,
                     "first_page_url": f"books/{b.id}/{pages[0]}/",
