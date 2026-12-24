@@ -81,9 +81,10 @@ def generate_site(books: list[Book]) -> None:
     )[:8]
 
     by_author_map: dict[str, list[dict]] = defaultdict(list)
-    for s in summaries:
-        key = s["author_bn"] or s["author"] or "অজানা লেখক"
-        by_author_map[key].append(s)
+    for b, s in zip(books, summaries):
+        # A book by several authors lists under each name in book.json "authors_bn".
+        for name in b.authors_bn or [s["author_bn"] or s["author"] or "অজানা লেখক"]:
+            by_author_map[name].append(s)
 
     by_author = [
         {

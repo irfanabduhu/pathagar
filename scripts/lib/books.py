@@ -38,6 +38,7 @@ class Book:
     printed_pages: list[int | str | None]
     title_bn: str
     author_bn: str
+    authors_bn: list[str]
     category: str
     style: str
     note_bn: str
@@ -137,6 +138,7 @@ def load_books(books_root: Path, validate: bool = True) -> tuple[list[Book], lis
             printed_pages=printed_pages or list(range(1, total + 1)),
             title_bn=extra.get("title_bn") or meta.get("name", book_id),
             author_bn=extra.get("author_bn", ""),
+            authors_bn=extra.get("authors_bn", []),
             category=extra.get("category", ""),
             style=style,
             note_bn=extra.get("note_bn", ""),

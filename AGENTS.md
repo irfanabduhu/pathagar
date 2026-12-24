@@ -95,7 +95,7 @@ Mistral OCR does the transcription. Agents only check it.
 
 Set `--lang bn`. The site reads `src/NNNN.txt` as the Bangla text, so do not create `bn/` files and skip translation. The `bn/` Markdown rules apply to `src/`.
 
-The site groups books by the exact `author_bn` string. If the author already has a book, copy that string. Write honorifics as glyphs (`﵀`), not `রহ.`.
+The site groups books by the exact `author_bn` string. If the author already has a book, copy that string. Write honorifics as glyphs (`﵀`), not `রহ.`. For a book with several authors, also set `authors_bn` to the list of their names, so the book appears under each one.
 
 ---
 
