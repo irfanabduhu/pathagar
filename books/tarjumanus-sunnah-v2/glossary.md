@@ -1186,3 +1186,32 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | نجران | নাজরান | Najran (Hadith 424) |
 | مباہلہ / ملاعنۃ | মুবাহালা (পরস্পর অভিসম্পাত) | Mutual imprecation |
 | تألیفِ قلب / دلجوئی | মন জয় করা (তালিফে কালব) | Conciliation of hearts |
+| نباضِ فطرت | মানবপ্রকৃতির সূক্ষ্ম নাড়িজ্ঞানী চিকিৎসক (নাব্বাযে ফিতরত) | Prophetic epithet (Footnote 428) |
+| ابوعبداللہ حلیمی | আবু আবদুল্লাহ হালিমি | Abu Abdullah al-Halimi (*al-Minhaj fi Shu'ab al-Iman*) |
+| شیخ عبدالجلیل | শায়খ আবদুল জলিল | Classical scholar on *Shu'ab al-Iman* |
+| اسحاق بن القرطبی | ইসহাক ইবনুল কুরতুবি | Classical muhaddith on *Shu'ab al-Iman* |
+| امام ابوحفص عمر القزوینی | ইমাম আবু হাফস উমর আল-কাযউইনি | Author of *Mukhtasar Shu'ab al-Iman* |
+| مختصر شعب الایمان | *মুখতাসার শুআবুল ঈমান* | Al-Qazwini's abridgement of al-Bayhaqi's *Shu'ab al-Iman* |
+| بساطت و ترکیب | অখণ্ডতা ও যৌগিকতা (বাসাতাত ও তারকিব) | Kalam debate on simplicity vs. compositeness of Iman |
+| موسى بن خلف البصري العمي | মুসা ইবনে খালাফ আল-বসরি আল-আম্মি | Hadith narrator in *al-Mu'jam al-Awsat* (Hadith 431) |
+| ابو برزہ | আবু বারযাহ | Companion Abu Barzah al-Aslami (follow source honorifics strictly) |
+| ابو شیبہ | আবু শাইবাহ | Narrator from Mu'adh ibn Jabal (Hadith 435) |
+| معقل بن یسار | মা'কিল ইবনে ইয়াসার | Companion Ma'qil ibn Yasar (follow source honorifics strictly) |
+| الجامع الکبیر / جامع کبیر | *আল-জামিউল কাবির* | Al-Suyuti's *al-Jami' al-Kabir* |
+| معاملات | পারস্পরিক লেনদেন-আচরণ (মুআমালাত) | Social/interpersonal dealings |
+| حقوق العباد | বান্দার হক (হুকুকুল ইবাদ) | Rights of fellow creatures |
+| تقرب الی اللہ | আল্লাহর নৈকট্য লাভ (তাকাররুব ইলাল্লাহ) | Seeking nearness to Allah |
+| مسلم شریف | *মুসলিম শরিফ* | Keep `শরিফ` when explicitly printed in `src/` |
+| افشاء السلام / اطعام الطعام | *ইফশায়ে সালাম* (সালামের প্রসার) / *ইতআমে তাআম* (খাবার খাওয়ানো) | Core terms of the chapter starting p. 184 |
+| حج مبرور | হজে মাবরুর (বিশুদ্ধ ও কবুল হজ) | Accepted/righteous Hajj |
+| مواسات | পারস্পরিক সহযোগিতা (মুওয়াসাত) | Practical social solidarity/sharing |
+| میناء | মীনা | Hadith narrator, Mina' |
+| ہانئ / ہانئ ابو شریح | হানি / হানি আবু শুরাইহ | Companion, Hani' ibn Yazid |
+| خرائطی | খারাইতি | Hadith compiler al-Khara'iti |
+| امالی | *আমালি* | Al-'Iraqi's *Amali* |
+| عمرو بن عبسہ | আমর ইবনে আবাসাহ | Companion |
+| ابو مالک اشعری | আবু মালেক আশআরি | Companion |
+| حسن بصریؒ | হাসান বসরি ﵀ | Tabi'i scholar (follow source honorifics strictly) |
+| طفیل بن ابی بن کعب | তুফাইল ইবনে উবাই ইবনে কাব | Tabi'i narrator |
+| حمیر | হিমইয়ার | Yemeni tribe, Himyar |
+| صبر و سماحت | সবর ও সামাহাত | Patience/restraint and generosity |
