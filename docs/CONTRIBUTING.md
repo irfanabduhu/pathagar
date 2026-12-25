@@ -53,13 +53,15 @@ Uses `pdftotext` (Poppler) to extract one page per `src/NNNN.txt` file, recordin
 
 ---
 
-### Option 4: Scanned PDF (image pages -> Mistral OCR)
+### Option 4: Scanned PDF (image pages -> OCR)
+
+**Do not use Mistral OCR on Urdu text** (especially Nastaliq print or lithographs). For Urdu scanned PDFs, render `scans/` with `--scanned` and transcribe with Gemini vision subagents (`flash`), then proofread against high-resolution scans (see [AGENTS.md](../AGENTS.md)).
 
 ```bash
 # Initialize metadata without rendering all pages at once (ideal for multi-hundred-page PDFs):
 python3 scripts/import_pdf.py <path/to/scanned.pdf> --id <book_id> --lang <lang> --title "<Original Title>" --author "<Original Author>" --scanned --init-only
 
-# OCR the PDF into src/ (needs a Mistral API key):
+# Non-Urdu books only (NEVER run on Urdu text; needs a Mistral API key):
 uv run scripts/ocr_mistral.py <path/to/scanned.pdf> --id <book_id>
 ```
 

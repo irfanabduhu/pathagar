@@ -62,14 +62,18 @@ Reads every `bn/NNNN.md` alongside `src/NNNN.txt`, sentence by sentence:
 
 **Never translate straight from scan images.** First create and verify `src/NNNN.txt`. This keeps the original text readable side by side on the website.
 
-Mistral OCR does the transcription. Agents only check it.
+**Do not use Mistral OCR on Urdu text** (especially Nastaliq print or lithographs). For Urdu scanned PDFs, render `scans/` with `import_pdf.py … --scanned`, transcribe `scans/` → `src/NNNN.txt` using Gemini vision subagents (`flash`), and proofread every page with independent Gemini `flash` subagents against high-resolution scans.
+
+For non-Urdu scanned PDFs (e.g., Bangla, English, modern Arabic/Latin print), Mistral OCR does the transcription and agents check it.
 
 1. **Import and OCR:**
    ```bash
    uv run scripts/import_pdf.py <book.pdf> --id <id> --lang <lang> --title "…" --author "…" --scanned --init-only
+   # Non-Urdu books only (NEVER run on Urdu text):
    uv run scripts/ocr_mistral.py <book.pdf> --id <id>
    ```
-   - The script uses `mistral-ocr-4-1` through the batch API (half price, can wait in a queue) and reads the key from `MISTRAL_API_KEY` or `~/.config/mistral/key`. Never print or commit the key.
+   - For Urdu books, skip `ocr_mistral.py`: run `import_pdf.py … --scanned` to render `scans/NNNN.png` and use Gemini vision subagents (`flash`) to transcribe `scans/` → `src/NNNN.txt` in parallel batches before independent proofreading.
+   - For non-Urdu books, `ocr_mistral.py` uses `mistral-ocr-4-1` through the batch API (half price, can wait in a queue) and reads the key from `MISTRAL_API_KEY` or `~/.config/mistral/key`. Never print or commit the key.
    - If front matter is skipped, set `pdf_start_page` in `meta.json` before the OCR step. `src/0001.txt` is then that PDF page.
 2. **Clean up the OCR output:** strip site watermarks and printed page numbers. Replace Markdown tables with one plain paragraph per row.
    - Leave out pages that mean nothing online: cover, title and imprint pages, the printed contents (the site builds its own), publisher adverts, blank pages and the back cover. Keep prefaces and the author's closing notes. Then number `src/` from `0001.txt` with no gaps, and put the book's printed page numbers in `printed_pages`.
@@ -116,7 +120,7 @@ The primary goal is **maximum translation, OCR, and scholarly quality** while us
 
 | Pipeline Role | Primary Strength Needed | `invoke_subagent` Tier | `/swarm` Multi-Provider Pinning |
 | --- | --- | --- | --- |
-| **OCR** (`scans/` → `src/`) | Multilingual script recognition | Mistral OCR (`scripts/ocr_mistral.py`) | Same |
+| **OCR** (`scans/` → `src/`) | Multilingual script recognition | **Urdu:** Gemini vision (`flash`) — NEVER Mistral OCR. **Non-Urdu:** Mistral OCR (`scripts/ocr_mistral.py`) | Same |
 | **OCR Proofreading** | Stroke-by-stroke scan vs. text diffing (dots, numerals, glyphs vs. overlines) | `flash` | Gemini (different session from OCR worker) |
 | **Bangla Translation** (`src/` → `bn/`) | Idiomatic literary Bangla (`চলিত ভাষা`), scholarly/theological precision, zero calques | `inherit` (top-tier) | Top-tier Claude (Opus/Sonnet) or Gemini Pro |
 | **Reviewer A (Mechanical & Rules Audit)** | Exact checklist verification (honorifics 1-for-1, Uthmani rasm, `সাধু`/style, footnotes, page breaks) | `flash` | Gemini Flash or Claude Sonnet |
