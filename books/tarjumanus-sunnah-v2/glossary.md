@@ -1158,3 +1158,31 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | دیت / العقل | দিয়ত (রক্তপণ) | Blood money |
 | مستضعفین فی الارض | মুসতাযআফিনা ফিল-আরয (দেশে দুর্বল ও অসহায়) | Oppressed/helpless ones in the land |
 | معاشرت | সমাজজীবন (মুআশারাত) | Social life/intercourse (distinct from `اجتماعیات` = সমাজব্যবস্থা) |
+| بنی سلیم | বনু সুলাইম | Arab tribe (Hadith 413) |
+| ابوبکر اسمعیلی | আবু বকর ইসমাইলি | Imam Abu Bakr al-Isma'ili |
+| غورث بن الحارث | গাওরাস ইবনুল হারিস | Bedouin in Hadith 414 |
+| غزوہ بنی المصطلق | গাযওয়ায়ে বনুল মুসতালিক | Expedition of Banu al-Mustaliq |
+| واقدی | ওয়াকেদি | Historian al-Waqidi |
+| کتاب الحمیدی / الرياض | *কিতাবুল হুমাইদি* / *আর-রিয়ায* | Hadith citation works |
+| ابو رافع | আবু রাফে | Companion narrator (Hadith 415; follow source honorifics strictly) |
+| آزادی رائے | মতামতের স্বাধীনতা (আযাদিয়ে রায়) | Freedom of opinion/conscience |
+| اقدام قتل | হত্যাচেষ্টা (ইকদামে কতল) | Attempted murder |
+| باز پرس کرنا | জিজ্ঞাসাবাদ করা / কৈফিয়ত তলব করা | Call to account (NEVER `জবাবদিহি করা` which inverts agency) |
+| ثمامہ بن اثال / ثمامہ | সুমামা ইবনে উসাল / সুমামা | Companion, chieftain of Banu Hanifah (follow source honorifics strictly) |
+| بنی حنیفہ | বনু হানিফা | Arab tribe |
+| نجد | নজদ | Region of Najd |
+| یمامہ | ইয়ামামা | Region of al-Yamamah |
+| فیضِ صحبت | সাহচর্যের বরকত ও প্রভাব (ফয়যে সুহবত) | Spiritual influence of prophetic company |
+| قبیلہ غفار / غفار | গিফার গোত্র / গিফার | Arab tribe of Abu Dharr ﵁ |
+| وادی تہامہ | তিহামা উপত্যকা | Coastal valley region of Hijaz |
+| عبداللہ بن سلام | আবদুল্লাহ ইবনে সালাম | Companion (distinct from Tabi'i `আবদুল্লাহ ইবনে সালামা`) |
+| جبریل علیہ السلام | জিবরাইল ﵇ | Angel Jibril ﵇ (follow source honorifics strictly) |
+| ترمذی شریف | *তিরমিজি শরিফ* | Keep faithful when source prints `ترمذی شریف` |
+| مسجد حرام | মসজিদে হারাম | Al-Masjid al-Haram |
+| ضماد | যিমাদ | Companion Dimad al-Azdi (Hadith 423) |
+| قبیلہ ازد شنوءة / ازد شنوءة | আযদ শানুআহ গোত্র / আযদ শানুআহ | Arab tribe of Dimad |
+| فیاض فطرت | সৃষ্টিপ্রকৃতির পরম দাতা (ফাইয়্যাযে ফিতরত) | Literary epithet for Allah |
+| عمرو بن تغلب | আমর ইবনে তাগলিব | Companion (`0172.txt` Urdu prints `عمر بن تغلب`) |
+| نجران | নাজরান | Najran (Hadith 424) |
+| مباہلہ / ملاعنۃ | মুবাহালা (পরস্পর অভিসম্পাত) | Mutual imprecation |
+| تألیفِ قلب / دلجوئی | মন জয় করা (তালিফে কালব) | Conciliation of hearts |
