@@ -1125,3 +1125,36 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | ام عطیہ | উম্মে আতিয়্যাহ | Companion (follow source honorifics strictly) |
 | ام سلیم / ام العلاء / ابو سبرۃ | উম্মে সুলাইম / উম্মুল আলা / আবু সাবরাহ | Companions (Hadith 399) |
 | نوحہ | বিলাপ করে কান্না (নওহা) | Wailing over the dead |
+| عثمان بن ابی العاص | উসমান ইবনে আবিল আস | Companion (Hadith 400) |
+| منذری | মুনযিরি | Hafiz al-Mundhiri |
+| فیصل التفرقہ | *ফয়সালুত তাফরিকাহ* | Imam al-Ghazali's treatise |
+| بنی جذیمہ | বনু জাযিমা | Arab tribe (Hadith 402) |
+| عتبہ بن مالک | উতবাহ ইবনে মালেক | Companion (Hadith 403) |
+| مقلد / تقلیدی ایمان | মুকাল্লিদ / তাকলিদি ঈমান | Faith held without kalam proofs |
+| اذعان | আনুগত্যপূর্ণ বিশ্বাস (ইযআন) | Submissive inner assent/conviction |
+| حدوثِ عالم | জগতের সৃষ্টতা (হুদুসে আলম) | Kalam argument for origination of the universe |
+| شکلِ اول / ایجابِ صغریٰ / کلیۂ کبریٰ | শাকলে আউয়াল (ন্যায়শাস্ত্রের প্রথম আকার) / ইজাবে সুগরা (ক্ষুদ্র আশ্রয়বাক্যের সদর্থকতা) / কুল্লিয়ায়ে কুবরা (বৃহৎ আশ্রয়বাক্যের সার্বিকতা) | Classical mantiq/syllogism terms |
+| عقبہ بن مالک | উকবাহ ইবনে মালেক | Companion narrator (Hadith 405; distinct from `عتبہ بن مالک`) |
+| اسامہ بن زید | উসামা ইবনে যায়েদ | Companion narrator (Hadith 406; follow source honorifics strictly) |
+| قبیلہ حرقہ / الحرقۃ | হুরাকাহ গোত্র | Clan of Juhaynah (Hadith 406) |
+| شرح عقیدہ سفارینی | *শারহে আকিদায়ে সাফফারিনি* | Commentary on *Aqidah al-Saffarini* |
+| معصوم الدم / مباح الدم | মা'সুমুদ-দাম (যার প্রাণ ও রক্ত নিরাপদ) / মুবাহুদ-দাম (যার রক্তপাত বৈধ) | Fiqh terms for inviolable vs. permissible blood |
+| خلافِ حال | বাস্তবতাবিরোধী (খিলাফে হাল) | Contrary to actual position/reality |
+| صمیم قلب | অন্তরের অন্তস্তল (সমিমে কলব) | Depth/core of the heart |
+| ضیاء مقدسی / الضياء المقدسي | যিয়া মাকদিসি | Al-Diya' al-Maqdisi |
+| وفدِ عبد القیس | আবদুল কাইস প্রতিনিধিদল (ওয়াফদে আবদুল কাইস) | Delegation of Abd al-Qays |
+| بنی عقیل | বনু উকাইল | Arab tribe (`عُقَيْل` with damma) |
+| الحرۃ (مدینہ کا سنگستان) | হাররা (মদিনার পাথুরে প্রান্তর) | Volcanic lava tract of Madinah |
+| طبعی کراہت | স্বভাবগত অনীহা (তাবয়ি কারাহাত) | Distinct from `اکراہ` (জবরদস্তি) |
+| انفساح | প্রশস্ততা ও বিস্তার (ইনফিসাহ) | Expansion of the light of Islam |
+| ذیلی قصہ | আনুষঙ্গিক বিবরণ (যাইলি কিসসা) | Secondary/incidental narrative detail |
+| مستنبط | নিঃসৃত (মুসতাম্বাত) | Derived/deduced ruling (avoid `উদ্ভাবিত`) |
+| سعید بن جبیر | সাঈদ ইবনে জুবাইর | Tabi'i narrator (Hadith 411) |
+| جریر بن عبداللہ | জারির ইবনে আবদুল্লাহ | Companion narrator (Hadith 412; follow source honorifics strictly) |
+| قبیلہ خثعم / خثعم | খাসআম গোত্র / খাসআম | Arab tribe (Hadith 412) |
+| اخفاءِ ایمان | ঈমান গোপন রাখা (ইখফায়ে ঈমান) | Concealing one's faith under fear |
+| عصمت مؤثمہ / عصمت مقومہ | ইসমতে মু'সিমাহ / ইসমতে মুকাউওয়িমাহ | Hanafi fiqh: sin-incurring vs. diyat-obligating inviolability |
+| دارالاسلام / دارالحرب | দারুল ইসলাম / দারুল হারব | Abode of Islam vs. Abode of War |
+| دیت / العقل | দিয়ত (রক্তপণ) | Blood money |
+| مستضعفین فی الارض | মুসতাযআফিনা ফিল-আরয (দেশে দুর্বল ও অসহায়) | Oppressed/helpless ones in the land |
+| معاشرت | সমাজজীবন (মুআশারাত) | Social life/intercourse (distinct from `اجتماعیات` = সমাজব্যবস্থা) |
