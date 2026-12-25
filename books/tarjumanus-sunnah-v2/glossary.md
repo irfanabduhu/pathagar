@@ -1291,3 +1291,25 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | نبیذ | নাবিয (খেজুর বা কিশমিশ ভেজানো পানীয়) | Gloss on first occurrence (Fn 513, p. 224) |
 | مقامات تہمت | অপবাদের ক্ষেত্রসমূহ (মাকামাতে তুহমাত) | Fiqh/ethics term (Fn 513, p. 225) |
 | جامع العلوم | *জামিউল উলুম* | Keep faithful when source prints shorthand `جامع العلوم` (vs. full `جامع العلوم والحکم`) |
+| وابصہ بن معبد | ওয়াবিসা ইবনে মা'বাদ | Companion narrator (Hadith 515; follow source honorifics strictly) |
+| فتوحات مدنیہ | *ফুতুহাতে মাদানিয়্যাহ* | Parallel to glossary `*ফুতুহাতে মাক্কিয়্যাহ*` (Fn 515, p. 227) |
+| حسن بن علی بن ابی طالب | হাসান ইবনে আলি ইবনে আবি তালিব | Companion narrator (Hadith 516; follow source honorifics strictly) |
+| عبداللہ بن یزید | আবদুল্লাহ ইবনে ইয়াযিদ | Narrator printed in Hadith 517 (follow source honorifics strictly) |
+| میمون بن مہران | মাইমুন ইবনে মিহরান | Tabi'i jurist (Fn 517, p. 228) |
+| فطرت اسلام / سلامتی فطرت | *ফিতরাতে ইসলাম* (ইসলামের সহজাত স্বভাব-প্রকৃতি) / স্বভাব-প্রকৃতির সুস্থতা ও বিশুদ্ধতা (সালামতিয়ে ফিতরাত) | Fn 515 terms (use `ফিতরাত` consistently) |
+| انشراح صدر | বক্ষের প্রশস্ততা (ইনশিরাহে সদর) | Fn 515 term (p. 227) |
+| بشر بن الحارث | বিশর ইবনুল হারিস | Early ascetic/scholar (Bishr al-Hafi; Fn 517, p. 229) |
+| کلثوم الخزاعی | কুলসুম খুযায়ি | Companion narrator (Hadith 519, p. 230) |
+| مناوی | মুনাওয়ি | Imam 'Abd al-Ra'uf al-Munawi (Hadith 519, p. 230) |
+| طحاوی | তাহাবি | Imam Abu Ja'far al-Tahawi (Hadith 520, p. 231) |
+| مشکل الآثار | *মুশকিলুল আসার* | *Sharh Mushkil al-Athar* by al-Tahawi (Hadith 520, p. 231) |
+| جابیہ | জাবিয়াহ | Historical place in Sham where Umar ﵁ delivered his sermon (Hadith 520, p. 231) |
+| حاسۂ فطرت | স্বভাবজাত অনুভূতিশক্তি (হাসসায়ে ফিতরাত) | Innate moral sense/faculty (Fn 518, pp. 229–230) |
+| قرابادین | *কারাবাদিন* (চিকিৎসাশাস্ত্রের ঔষধ-সংহিতা) | Classical pharmacopoeia/formulary (Fn 518, p. 230) |
+| حسنِ جوار | প্রতিবেশীর সঙ্গে সদাচরণ (হুসনে জিওয়ার) | Good neighborliness (Fn 519, pp. 230–231) |
+| ابورزین عقیلی | আবু রাযিন উকাইলি | Companion narrator, Hadith 521 |
+| ابو خلاد | আবু খাল্লাদ | Companion narrator, Hadith 524 |
+| دار الغرور | প্রতারণার আবাস (দারুল গুরুর) | Hadith 523 & Fn 523 |
+| علم لدنی | ইলমে লাদুন্নি (আল্লাহ-প্রদত্ত বিশেষ জ্ঞান) | Hadith 524 |
+| صفت عبدیت | বন্দেগির গুণ (সিফাতে আবদিয়্যাত) | Fn 522 (consistent with `বন্দেগি (আবদিয়্যাত)`) |
+| صفت لازمہ / متعدی | নিজের মধ্যেই সীমাবদ্ধ গুণ (সিফাতে লাযিমা) / সঞ্চারিত (মুতাআদ্দি) | Fn 524, p. 234 |
