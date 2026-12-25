@@ -959,3 +959,67 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | وصایا عشرہ | দশটি অসিয়ত (ওয়াসায়ায়ে আশারাহ) | Ten Commandments |
 | تسع آیات | *তিসআ আয়াত* (নয়টি নিদর্শন) | Q 17:101 |
 | انقیاد | বশ্যতা স্বীকার (ইনকিয়াদ) | Submission/compliance (Ibn al-Qayyim) |
+| ولید بن عقبہ | ওয়ালিদ ইবনে উকবা | Companion (follow source honorifics strictly) |
+| عروہ بن زبیر | উরওয়া ইবনুয যুবাইর | Tabi'i jurist/narrator |
+| ضمرہ | যামরা | Hadith narrator |
+| ابن لہیعہ | ইবনে লাহিয়াহ | Hadith narrator |
+| حافظ ابو اسحٰق | হাফেজ আবু ইসহাক | Hadith scholar (Ibrahim ibn Duhaym) |
+| حَرّہ | হাররাহ | Rocky volcanic tract of Madinah |
+| التزامِ طاعت | আনুগত্যের অঙ্গীকার (ইলতিযামে তাআত) | Commitment to obedience |
+| جان سپردگی | পরিপূর্ণ আত্মসমর্পণ (জান-সিপুরদগি) | Complete self-surrender |
+| تفسیر ابن کثیر | *তাফসিরে ইবনে কাসির* | *Tafsir Ibn Kathir* |
+| الدعوات الكبير | *আদ-দাআওয়াতুল কাবির* | *Kitab al-Da'awat al-Kabir* by al-Bayhaqi |
+| رزين | রাযিন | Imam Razin al-Abdari |
+| کعب بن مالک | কাব ইবনে মালেক | Companion (follow source honorifics strictly) |
+| ابن ابی حدرد | ইবনে আবি হাদরাদ | Companion |
+| عینی | আইনি | Allama Badr al-Din al-'Ayni (*'Umdat al-Qari*) |
+| شانِ رضا / شانِ رضا و تسلیم | সন্তুষ্টির মহিমা (শানে রিযা) / সন্তুষ্টি ও আত্মসমর্পণের মহিমা (শানে রিযা ও তাসলিম) | Core chapter/footnote theme |
+| قضاء شرعی | শরয়ি বিচারিক ফয়সালা (কাযায়ে শরয়ি) | Formal judicial ruling |
+| حکمِ ناطق | সুস্পষ্ট নির্দেশ (হুকমে নাতিক) | Explicit command |
+| انقیادِ باطن | অন্তরের বশ্যতা (ইনকিয়াদে বাতিন) | Inner compliance |
+| مقتضیاتِ نفس | নফসের চাহিদা (মুকতাযায়াতে নফস) | Demands of the lower self |
+| ابواسید انصاری | আবু উসাইদ আনসারি | Companion (follow source honorifics strictly) |
+| نواس | নাওয়াস | Camel-owner in Hadith 323 |
+| نہایہ | *নিহায়াহ* | *Al-Nihayah fi Gharib al-Hadith* by Ibn al-Athir |
+| قبہ | কুব্বাহ (গম্বুজবিশিষ্ট ঘর) | Domed structure/chamber (Hadith 321) |
+| سرورِ کائنات صلی اللہ علیہ وسلم | সৃষ্টিকুলের সরদার ﷺ | Epithet for the Prophet ﷺ (follow source honorifics strictly) |
+| مصلح اعظم | মহান সংস্কারক (মুসলিহে আযম) | Epithet for the Prophet ﷺ (follow source honorifics strictly) |
+| کلیاتِ دین | দ্বীনের সার্বিক মূলনীতিসমূহ (কুল্লিয়াতে দ্বীন) | Comprehensive principles of the religion |
+| بیع و شراء | ক্রয়-বিক্রয় (বাই ও শিরা) | Commercial sale and purchase |
+| ابو قتادہ | আবু কাতাদাহ | Companion (follow source honorifics strictly) |
+| ثوبان | সাওবান | Companion (follow source honorifics strictly) |
+| ابو سیف القین | কর্মকার আবু সাইফ | Foster-father of Ibrahim ﵇ (Urdu print slip `ابویوسف`) |
+| اقتضاء لغوی / اقتضاء قلبی | আভিধানিক দাবি (ইকতিযায়ে লুগাবি) / অন্তরের দাবি (ইকতিযায়ে কলবি) | Linguistic vs heartfelt implication |
+| جذباتِ محبت | ভালোবাসার আবেগ (জাযবাতে মুহাব্বাত) | Emotions of love |
+| طغرۂ امتیاز | স্বাতন্ত্র্যসূচক রাজকীয় নিশান (তুগরায়ে ইমতিয়ায) | Distinctive royal emblem |
+| انسانِ جامع | পরিপূর্ণ ও সামগ্রিক গুণের অধিকারী মানুষ (ইনসানে জামে) | Comprehensive/complete human being |
+| شدت و قہر / رحمت و کرم | কঠোরতা ও পরাক্রম (শিদ্দত ও কাহার) / দয়া ও অনুগ্রহ (রহমত ও করম) | Contrasting divine/human qualities |
+| حضرت مرزا شہید جان جاناں | হযরত মীর্জা শহিদ জানে জানাঁ | Mirza Mazhar Jan-e-Janan Shahid |
+| مختلف الحدیث | *মুখতালিফুল হাদিস* | Ibn Qutaybah's *Ta'wil Mukhtalif al-Hadith* |
+| شانِ اولیا / شانِ انبیاء | ওলিদের শান (শানে আউলিয়া) / নবীগণ ﵈-এর শান (শানে আম্বিয়া) | Spiritual contrast (follow source honorifics strictly) |
+| توحیدِ مقصد | লক্ষ্যের একনিষ্ঠতা (তাওহিদে মাকসাদ) | Singleness of aim |
+| شانِ غنا / شانِ احتیاج | অমুখাপেক্ষিতার মহিমা (শানে গিনা) / মুখাপেক্ষিতার শান (শানে ইহতিয়াজ) | Divine self-sufficiency vs. human neediness |
+| طبیعیات / الٰہیات | প্রাকৃতিক বিজ্ঞান (তাবিয়িয়াত) / ইলাহিয়্যাত (ধর্মতত্ত্ব ও পরম সত্তাবিষয়ক জ্ঞান) | Natural sciences vs. metaphysics/theology |
+| غرائز طبعیہ | স্বভাবজাত প্রবৃত্তি (গারাইযে তাবইয়্যাহ) | Innate natural dispositions |
+| دحیہ کلبی | দিহইয়া কালবি | Companion Dihyah al-Kalbi |
+| قومِ لوط | লুত ﵇-এর সম্প্রদায় | People of Lut ﵇ (follow source honorifics strictly) |
+| خاتم الانبیاء علیہم السلام | খাতামুল আম্বিয়া ﵈ | Seal of the Prophets |
+| بیت المقدس | বাইতুল মাকদিস | Jerusalem |
+| مجرد / مجردات | নিরাকার ও অশরীরী (মুজাররাদ) / অশরীরী জগৎ (মুজাররাদাত) | Immaterial beings / realm |
+| تشکل و تمثل / مثالی صورت | আকার ও রূপ ধারণ (তাশাক্কুল ও তামাসসুল) / রূপায়িত অবয়ব (মিসালি সুরত) | Angelic embodiment / manifested likeness-form |
+| ملکیت / بشریت | ফেরেশতাসত্তা (মালাকিয়্যাত) / মানবীয় প্রকৃতি বা মানবসত্তা (বাশারিয়্যাত) | Angelic vs. human nature |
+| عالمِ اجسام / عالمِ رؤیا / عالمِ روحانیات | দেহজগৎ (আলামে আজসাম) / স্বপ্নের জগৎ (আলামে রু'য়া) / আধ্যাত্মিক জগৎ (আলামে রুহানিয়্যাত) | Corporeal / dream / spiritual realms |
+| قلبی رجحان / غیر اختیاری | অন্তরের ঝোঁক (কলবি রুজহান) / অনিচ্ছাধীন (গাইরে ইখতিয়ারি) | Involuntary inclination of the heart |
+| بقیع | বাকি | Al-Baqi' cemetery in Madinah |
+| قبیلہ کلب | কালব গোত্র | Tribe of Banu Kalb |
+| بنتِ خارجہ | বিনতে খারেজা | Wife of Umar ﵁ |
+| حضرت حفصہ | হযরত হাফসা | Mother of the Believers (follow source honorifics strictly) |
+| ہجرانِ اسمی / اسمی ہجران | নাম উচ্চারণ না করা (হিজরানে ইসমি) / নাম বর্জন করা (ইসমি হিজরান) | Omitting a name out of affectionate displeasure |
+| حدودِ زوجیت / حدودِ شریعت | দাম্পত্যের সীমা (হুদুদে যাওজিয়্যাত) / শরিয়তের সীমা (হুদুদে শরিয়ত) | Bounds of marital life vs. Shari'ah |
+| بریرہ / حضرت بریرہؓ | বারিরা / হযরত বারিরা ﵂ | Freed slave-woman Companion (follow source honorifics strictly) |
+| مغیث | মুগিস | Husband of Barirah ﵂ |
+| حضرت عباسؓ | হযরত আব্বাস ﵁ | Uncle of the Prophet ﷺ (follow source honorifics strictly) |
+| آیتِ تخیر | আয়াতে তাখইয়ির (বেছে নেওয়ার এখতিয়ার-সংক্রান্ত আয়াত) | Q 33:28–29 |
+| فطری غیرت | স্বভাবজাত ঈর্ষাবোধ (ফিতরি গাইরত) | Natural marital jealousy |
+| حدود شناس | সীমারেখা সম্পর্কে সচেতন (হুদুদ-শিনাস) | Cognizant of Shari'ah boundaries |
+| رضاء الٰہی | আল্লাহর সন্তুষ্টি (রিযায়ে ইলাহি) | Divine pleasure |
