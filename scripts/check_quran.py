@@ -47,6 +47,12 @@ def bare(text: str) -> str:
     return text.translate(str.maketrans("أإآٱىة", "اااايه"))
 
 
+def hamza(text: str) -> str:
+    """Like `bare`, but أ and إ stay apart."""
+    text = "".join(c for c in text if "\u0621" <= c <= "\u064a" or c == "ٱ")
+    return text.translate(str.maketrans("ٱىة", "ايه"))
+
+
 class Quran:
     def __init__(self, ayahs: list[tuple[int, str]]):
         """`ayahs` is (number in surah, text), in mushaf order."""
@@ -82,9 +88,11 @@ class Quran:
                     if bare(passage).startswith(bare(self.words[first - 1])):
                         first -= 1
                 text = " ".join(self.words[first : last + 1])
-                found.setdefault(bare(text), (text, set()))[1].add(self.word_ayah[last])
+                found.setdefault(hamza(text), (text, set()))[1].add(self.word_ayah[last])
             at = self.joined.find(key, at + 1)
         texts = [t for t, numbers in found.values() if ayah in numbers] or [t for t, _ in found.values()]
+        if len(texts) > 1:  # أَنَّ and إِنَّ occurrences: trust the hamza on the page
+            texts = [t for t in texts if hamza(t) == hamza(passage)]
         return texts[0] if len(texts) == 1 else None
 
     def mushaf(self, page: str) -> str:
