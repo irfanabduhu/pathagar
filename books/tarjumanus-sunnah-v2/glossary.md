@@ -1046,3 +1046,47 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | شفاعتِ کبریٰ / شفاعتِ صغریٰ | শাফাআতে কুবরা (মহাসুপারিশ) / শাফাআতে সুগরা (ক্ষুদ্র সুপারিশ) | Major vs. minor intercession |
 | استقامت | ইসতিকামাত (দৃঢ়ভাবে অবিচল থাকা) | Steadfastness in faith and practice |
 | تحریمِ حرام | হারামকে হারাম সাব্যস্ত করা (তাহরিমে হারাম) | Treating the prohibited as prohibited |
+| زید بن خالد | যায়েদ ইবনে খালিদ | Companion (Zayd ibn Khalid al-Juhani; Urdu print slip `یزید بن خالد`) |
+| کرکرہ | কিরকিরাহ | Baggage-keeper in Hadith 355 |
+| مدعم | মিদআম | Slave gifted to the Prophet ﷺ in Hadith 357 |
+| رفاعہ بن زید | রিফাআহ ইবনে যায়েদ | Companion |
+| مواخذہ | পাকড়াও | Calling to account / taking to task |
+| جزئیت | অংশগত (জুযইয়্যাত) | Constituent-part relationship |
+| اسلوبِ بیان | বর্ণনাভঙ্গি (উসলুবে বয়ান) | Rhetorical mode of expression |
+| اوس بن شرحبیل | আওস ইবনে শুরাহবিল | Companion narrator (follow source honorifics strictly) |
+| بہز بن حکیم | বাহয ইবনে হাকিম | Hadith narrator |
+| ایلوا / الصبر | এলওয়া (ঘৃতকুমারীর তিক্ত রস) | Bitter aloe |
+| مداہنت و مساہلت | আপসকামিতা ও শৈথিল্য (মুদাহানাত ও মুসাহালাত) | Religious compromise and laxity |
+| صاحبِ نبوت | সাহেবে নবুওয়াত (নবুওয়াতের অধিকারী) | Epithet for the Prophet ﷺ (follow source honorifics strictly) |
+| ابوسلمہ | আবু সালামা | Tabi'i narrator |
+| عطاء بن يسار | আতা ইবনে ইয়াসার | Tabi'i narrator |
+| حروریہ | হারুরিয়া | Khawarij sect |
+| پل صراط | পুলসিরাত | Bridge over Hell |
+| صلہ رحمی | আত্মীয়তার সম্পর্ক (সিলায়ে রহমি) | Kinship ties |
+| شدت و ضعف | সবলতা ও দুর্বলতা | Strength vs. weakness of deeds |
+| صلہ | সিলাহ | Tabi'i narrator Silah ibn Zufar |
+| ابن عربی | ইবনে আরাবি | Qadi Abu Bakr Ibn al-Arabi al-Maliki |
+| تجدیدِ ایمان | ঈমানের নবায়ন (তাজদিদে ঈমান) | Renewal of faith |
+| سہل بن معاذ | সাহল ইবনে মুআয | Tabi'i narrator |
+| صدقة | সাদাকাহ | Hadith narrator Sadaqah ibn Musa |
+| سلمہ | সালামা | Companion Salamah ibn al-Akwa' (follow source honorifics strictly) |
+| عامر | আমের | Companion Amir ibn al-Akwa' (follow source honorifics strictly) |
+| روح المعانی | *রুহুল মাআনি* | *Ruh al-Ma'ani* by al-Alusi |
+| کشف / الکشف | *কাশফ* | *Al-Kashf 'ala al-Kashshaf* |
+| قوت المغتذی | *কুতুল মুগতাযি* | *Qut al-Mughtadhi* by al-Suyuti |
+| حبطِ عمل | আমল বিনষ্ট হওয়া (হাবতে আমল) | Nullification of deeds |
+| اعمالِ مکفرہ / کبائرِ محبطہ | আমালে মুকাফফিরাহ / কাবায়িরে মুহবিতাহ | Expiatory deeds / deed-nullifying major sins |
+| تکوینی کفر / شرعی کفر | তাকওয়িনি (বাস্তব ও সত্তাগত) কুফর / শরয়ি কুফর | Ontological vs. legal kufr (avoid `সৃষ্টিগত`) |
+| سوءِ خاتمہ / سلبِ ایمان | খারাপ পরিণতি (সুয়ে খাতিমাহ) / ঈমান হরণ (সালবে ঈমান) | Bad end / stripping of faith |
+| حدی | হুদি (উট হাঁকানোর ছন্দময় গান) | Camel-driver chant |
+| سلمہ بن اکوع | সালামা ইবনুল আকওয়া | Companion (follow source honorifics strictly) |
+| معالم السنن | *মাআলিমুস সুনান* | *Ma'alim al-Sunan* by Imam al-Khattabi |
+| سبقت لسانی | মুখ ফসকে যাওয়া (সাবকাতে লিসানি) | Slip of the tongue |
+| لات و عزیٰ | লাত ও উযযা | Pre-Islamic Arabian idols |
+| متواتراتِ دین | দ্বীনের মুতাওয়াতির (অকাট্য ও সর্বজনবিদিত) বিষয়গুলো | Mass-transmitted certainties of religion |
+| کافر صریح | প্রকাশ্য কাফের (কাফেরে সারিহ) | Explicit disbeliever |
+| طفیل بن عمرو الدوسی | তুফাইল ইবনে আমর আদ-দাওসি | Companion (follow source honorifics strictly) |
+| قبیلہ دوس | দাওস গোত্র | Tribe of Banu Daws |
+| مسیلمہ کذاب | মুসাইলামা কাযযাব | False prophet Musaylamah |
+| ضروریاتِ دین | দ্বীনের অকাট্য ও অপরিহার্য বিষয়সমূহ (যারুরিয়াতে দ্বীন) | Essential certainties of Islam |
+| تجزیہ (مغفرت میں) | বিভাজন ও আংশিকতা (তাজযিয়াহ) | Divisibility/partiality in kalam/fiqh (not "analysis") |
