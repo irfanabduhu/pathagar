@@ -1313,3 +1313,30 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | علم لدنی | ইলমে লাদুন্নি (আল্লাহ-প্রদত্ত বিশেষ জ্ঞান) | Hadith 524 |
 | صفت عبدیت | বন্দেগির গুণ (সিফাতে আবদিয়্যাত) | Fn 522 (consistent with `বন্দেগি (আবদিয়্যাত)`) |
 | صفت لازمہ / متعدی | নিজের মধ্যেই সীমাবদ্ধ গুণ (সিফাতে লাযিমা) / সঞ্চারিত (মুতাআদ্দি) | Fn 524, p. 234 |
+| ابوعزہ جمحی | আবু আযযাহ জুমাহি | Makkan poet (Fn 530, p. 237) |
+| ابن ہشام | ইবনে হিশাম | Sirah author Ibn Hisham (Fn 530, p. 238) |
+| تہذیب سیرت | *তাহযিবে সিরাত* | Ibn Hisham's Sirah as cited in Fn 530 (p. 238) |
+| المعتصر | *আল-মু'তাসার* | *Al-Mu'tasar min al-Mukhtasar min Mushkil al-Athar* (pp. 238–239) |
+| مجمع البحار / صاحب مجمع البحار | *মাজমাউল বিহার* / *মাজমাউল বিহার*-প্রণেতা | *Majma' Bihar al-Anwar* by Shaykh Muhammad Tahir Patani (pp. 238–239) |
+| المصنوع | *আল-মাসনু* | Mulla Ali al-Qari's *Al-Masnu'* (p. 238) |
+| الموضوعات الکبیر | *আল-মাওজুআতুল কাবির* | Mulla Ali al-Qari's *Al-Mawdu'at al-Kabir* (use `জ`, matching `মাওজু`) |
+| صغانی | সাগানি | Imam al-Saghani (p. 239) |
+| کنوز الحقائق | *কুনুযুল হাকাইক* | *Kunuz al-Haqa'iq* by al-Munawi (p. 239) |
+| قضاعی | কুযায়ি | Imam al-Quda'i (p. 239) |
+| غرارة / بُلہ | *গারারাত* (সহজ-সরলতা) / *বুলহ* (সহজ-সরল ও সাদাসিধে) | Core terms of Hadith 531 & Fn 531 (pp. 238–239) |
+| حضرت شاہ اسمعیل مرحوم | হযরত মরহুম শাহ ইসমাইল | Shah Ismail Shahid (follow source honorifics strictly) |
+| منصب امامت | *মানসাবে ইমামত* | Work by Shah Ismail Shahid (Fn 532) |
+| ابو نعيم / الطب | আবু নুআইম / *আত-তিব্ব* | Abu Nu'aym al-Isfahani, *al-Tibb al-Nabawi* (Hadith 532) |
+| فراست | *ফিরাসাত* (অন্তর্দৃষ্টি) | Spiritual discernment/insight (Hadith 532 & Fn 532) |
+| مردم شناسی | মানুষ চেনার ক্ষমতা (মরদুম-শিনাসি) | Discernment of character (Hadith 532 & Fn 532) |
+| حظیرۃ القدس | *হাযিরাতুল কুদস* (পবিত্র ঊর্ধ্বজগৎ) | Shah Waliullah's term in *Qurrat al-'Aynayn* (Fn 532) |
+| محدث و ملهم | *মুহাদ্দাস* ও *মুলহাম* (ইলহামপ্রাপ্ত) | Inspired recipient of divine intuition (Fn 532) |
+| نفس ناطقہ | বিবেকবুদ্ধিসম্পন্ন আত্মা (নাফসে নাতিকাহ) | Rational soul (Fn 532) |
+| معیار فہم | বোধশক্তির মানদণ্ড (মি'য়ারে ফাহম) | Criterion of understanding (Fn 532) |
+| فرزانگی / دیوانگی | বিচক্ষণতা (ফারযানগি) / উন্মাদনা (দিওয়ানগি) | Rhetorical contrast (Fn 532, p. 241) |
+| ابو حازم المدینی / الاشجعی | আবু হাযিম মাদিনি / আশজায়ি | Hadith narrators contrasted in Hadith 538 (*al-Maqasid*) |
+| ابو خلف | আবু খালাফ | *Matruk* narrator cited in Footnote 536 |
+| حارثہ بن وہب | হারিসা ইবনে ওয়াহব | Companion narrator, Hadith 539 (follow source honorifics strictly) |
+| حدید الطبع | তেজস্বী ও কঠোর প্রকৃতির (হাদিদুত তাব') | Temperament epithet applied to Umar ﵁ in Footnote 539 |
+| شدت و لین | কঠোরতা ও কোমলতা (শিদ্দত ও লিন) | Contrasting traits in Footnote 539 |
+| زینت و بذاذت | সৌন্দর্য ও অনাড়ম্বরতা (যিনাত ও বাযাযাত) | Contrasting traits in Footnote 539 |
