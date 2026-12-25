@@ -1239,3 +1239,29 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | نصح / نصیحت | নুসহ / নসিহত (কল্যাণকামিতা ও একনিষ্ঠতা) | Core theme of Hadith 481 chapter |
 | ائمہ مسلمین | আইম্মায়ে মুসলিমিন (মুসলমানদের ইমাম ও নেতৃবৃন্দ) | Hadith 481 term |
 | حضرت نوح علیہ السلام / حضرت ہود علیہ السلام / حضرت صالح علیہ السلام | হযরত নুহ ﵇ / হযরত হুদ ﵇ / হযরত সালেহ ﵇ | Prophets cited in Fn 481 (p. 202) |
+| حکیم بن ابی یزید / ابویزیدؓ | হাকিম ইবনে আবি ইয়াযিদ / আবু ইয়াযিদ ﵁ | Hadith 484 narrators (follow source honorifics strictly) |
+| جبیر بن مطعم | জুবাইর ইবনে মুতইম | Companion, Hadith 485 |
+| مسجدِ خیف (منیٰ) | মসজিদে খাইফ (মিনা) | Hadith 485 |
+| ابن عساکر | ইবনে আসাকির | Hadith compiler Ibn 'Asakir (Hadith 492) |
+| کوثر بن حکیم | কাওসার ইবনে হাকিম | *Matruk* narrator in Hadith 492 |
+| یزید بن اسید | ইয়াযিদ ইবনে আসিদ | Companion narrator, Hadith 493 |
+| مرتبۂ فنا | ফানার (আত্মবিলোপের) স্তর (মারতাবায়ে ফানা) | Tasawwuf term, Fn 489 |
+| ریاضات و مجاہدات | রিয়াযাত ও মুজাহাদা (আধ্যাত্মিক সাধনা) | Fn 489 (consistent with `রিয়াযাত` on p. 191) |
+| التاريخ الكبير | *আত-তারিখুল কাবির* | Imam Bukhari's biographical work |
+| بلال بن ابی بردہ | বিলাল ইবনে আবি বুরদাহ | Umayyad Amir/Qadi of Basra, grandson of Abu Musa al-Ash'ari |
+| ابو الولید قرشی | আবুল ওয়ালিদ কুরাশি | Hadith narrator (Hadith 496) |
+| عبد القیس | আবদুল কাইস | Arab tribe (Hadith 496) |
+| طف | তাফ | *Al-Taff* region bordering southern Iraq (Hadith 496) |
+| تولیت | তত্ত্বাবধান (তাওলিয়াত) | Guardianship/administration of wealth or office |
+| جثامہ مزنیہ / حسانہ مزنیہ | জাসসামা মুযানিয়্যাহ / হাসসানা মুযানিয়্যাহ | Companion in Hadith 500 |
+| ابو امامہ ایاس بن ثعلبہ | আবু উমামা ইয়াস ইবনে সা'লাবাহ | Companion narrator (Hadith 501) |
+| عبداللہ بن سرجس | আবদুল্লাহ ইবনে সারজিস | Companion narrator (Hadith 502) |
+| اشج عبدالقیس | আশাজ্জ আবদুল কাইস | Companion (Hadith 504) |
+| سہل بن سعد الساعدی | সাহল ইবনে সাদ আস-সায়িদি | Companion narrator (Hadith 505; follow source honorifics strictly) |
+| قرۃ العینین | *কুররাতুল আইনাইন* | *Qurrat al-'Aynayn* by Shah Waliullah ﵀ |
+| بذاذت | অনাড়ম্বরতা ও মলিন বেশ (বাযাযাত) | Hadith 501 term |
+| تحدیث نعمت | আল্লাহর নিয়ামতের প্রকাশ ও কৃতজ্ঞতা (তাহদিসে নি'মাত) | Fn 501 |
+| سمت حسن / سمت صالح | সামতে হাসান / সামতে সালিহ (উত্তম ও পরিশীলিত চালচলন) | Hadiths 502–503 & Fn 503 |
+| قوت عاقلہ / قوت عاملہ | বোধশক্তি (কুউওয়াতে আকিলাহ) / কর্মশক্তি (কুউওয়াতে আমিলাহ) | Fn 503 (*Qurrat al-'Aynayn*) |
+| قرب ولایت / قرب نبوت | ওলায়াতের নৈকট্য (কুরবে ওলায়াত) / নবুওয়াতের নৈকট্য (কুরবে নবুওয়াত) | Fn 503 tasawwuf distinction |
+| ارباب حقائق | হাকিকতজ্ঞ মনীষীগণ (আরবাবে হাকাইক) | Fn 503 |
