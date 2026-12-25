@@ -1090,3 +1090,38 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | مسیلمہ کذاب | মুসাইলামা কাযযাব | False prophet Musaylamah |
 | ضروریاتِ دین | দ্বীনের অকাট্য ও অপরিহার্য বিষয়সমূহ (যারুরিয়াতে দ্বীন) | Essential certainties of Islam |
 | تجزیہ (مغفرت میں) | বিভাজন ও আংশিকতা (তাজযিয়াহ) | Divisibility/partiality in kalam/fiqh (not "analysis") |
+| معاویہ بن حکم | মুআবিয়া ইবনুল হাকাম | Companion narrator (follow source honorifics strictly) |
+| عبید اللہ بن عبد اللہ | উবাইদুল্লাহ ইবনে আবদুল্লাহ | Tabi'i narrator |
+| موطا مالک | *মুয়াত্তা মালেক* | *Muwatta' Imam Malik* |
+| تنویر الحوالک | *তানওয়িরুল হাওয়ালিক* | Imam al-Suyuti's commentary on *Muwatta'* |
+| تجسیم | তাজসিম (দেহত্ব আরোপ) | Anthropomorphic corporealism (kalam) |
+| مکلف | মুকাল্লাফ (শরয়ি দায়িত্বে আবদ্ধ / বাধ্য) | Legally/theologically obligated (avoid `দায়িত্বশীল`) |
+| اثباتی / سلبی | অস্তিবাচক (ইসবাতি) / নঞর্থক (সালবি) | Affirmative vs. apophatic/negative attributes in kalam (avoid `ইতিবাচক/নেতিবাচক`) |
+| جہتِ علو | ঊর্ধ্বদিক (জিহাতে উলু) | Direction of elevation (kalam) |
+| اربابِ سُکر | আরবাবে সুকর (আধ্যাত্মিক তন্ময়তা ও আত্মহারা ভাবের অধিকারী মনীষীগণ) | People of spiritual intoxication (tasawwuf) |
+| احوال و مواجید | আহওয়াল ও মাওয়াজিদ (আধ্যাত্মিক অবস্থা ও ভাবোচ্ছ্বাস) | Spiritual states and ecstasies |
+| اصحابِ اعراف | আসহাবে আ'রাফ | People of al-A'raf |
+| الشريد (بن سويد) | শারিদ (ইবনে সুওয়াইদ) | Companion narrator (Hadith 384) |
+| ضمام بن ثعلبہ | যিমাম ইবনে সা'লাবাহ | Companion (Footnote 386) |
+| نوبہ | নুবাহ | Nubia / Nubian region (`نُوْبِيَّةٌ`) |
+| خوف و رجا | ভয় ও আশা (খওফ ও রজা) | Spiritual balance term |
+| عبد اللہ بن عتبہ | আবদুল্লাহ ইবনে উতবা | Tabi'i narrator (Hadith 390) |
+| مالک بن دخشم | মালেক ইবনে দুখশুম | Companion (Hadith 391) |
+| زائغین | যায়িগিন (বক্রহৃদয়) | Those with deviation in their hearts (Q 3:7) |
+| رسوخ فی العلم | রুসুখ ফিল-ইলম (গভীর জ্ঞান) | Firm grounding in knowledge |
+| وقف (عقائد میں) | ওয়াকফ (দ্বিধাগ্রস্ত হয়ে থেমে থাকা) | Suspending belief/judgment on creedal essentials |
+| عبرانی | ইবরানি (হিব্রু) | Hebrew language |
+| ابن عائذ | ইবনে আয়িয | Narrator (Hadith 392) |
+| خالد بن ولید | খালিদ ইবনুল ওয়ালিদ | Companion (follow source honorifics strictly) |
+| نصر بن عاصم لیثی | নসর ইবনে আসিম লাইসি | Tabi'i narrator (Hadith 394) |
+| فضالہ لیثی | ফাযালাহ লাইসি | Companion narrator (follow source honorifics strictly) |
+| عصرین | আসরাইন | Fajr and Asr prayers (Hadith 395) |
+| شرط فاسد | ফাসিদ (অশুদ্ধ) শর্ত | Invalid/defective stipulation |
+| شریعت حنیفہ | শরিয়তে হানিফা | Pure/upright Shari'ah |
+| حکیم بن حزام | হাকিম ইবনে হিযাম | Companion (follow source honorifics strictly) |
+| ابو عبید | আবু উবাইদ | Imam Abu Ubayd al-Qasim ibn Sallam (Urdu print slip `ابوعبیدہ` on p. 143) |
+| سدوسی / ابن الخصاصیہ | সাদুসি / ইবনুল খাসাসিয়াহ | Companion Bashir ibn al-Khasasiyyah |
+| وفدِ ثقیف | সাকিফ প্রতিনিধিদল | Delegation of Banu Thaqif |
+| ام عطیہ | উম্মে আতিয়্যাহ | Companion (follow source honorifics strictly) |
+| ام سلیم / ام العلاء / ابو سبرۃ | উম্মে সুলাইম / উম্মুল আলা / আবু সাবরাহ | Companions (Hadith 399) |
+| نوحہ | বিলাপ করে কান্না (নওহা) | Wailing over the dead |
