@@ -1265,3 +1265,29 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | قوت عاقلہ / قوت عاملہ | বোধশক্তি (কুউওয়াতে আকিলাহ) / কর্মশক্তি (কুউওয়াতে আমিলাহ) | Fn 503 (*Qurrat al-'Aynayn*) |
 | قرب ولایت / قرب نبوت | ওলায়াতের নৈকট্য (কুরবে ওলায়াত) / নবুওয়াতের নৈকট্য (কুরবে নবুওয়াত) | Fn 503 tasawwuf distinction |
 | ارباب حقائق | হাকিকতজ্ঞ মনীষীগণ (আরবাবে হাকাইক) | Fn 503 |
+| عبد المہیمن بن عباس | আবদুল মুহাইমিন ইবনে আব্বাস | Hadith narrator, Hadith 505 |
+| عبداللہ بن معاویہ عامری | আবদুল্লাহ ইবনে মুআবিয়া আমেরি | Companion narrator, Hadith 507 (follow source honorifics strictly) |
+| عبادہ بن صامت | উবাদাহ ইবনে সামিত | Companion, Hadith 508 (follow source honorifics strictly) |
+| حاضر و ناظر | হাজির ও নাজির (উপস্থিত ও সর্বদ্রষ্টা) | Kalam-accurate rendering of Allah's presence & omniscience |
+| مرتبۂ احسان | ইহসানের স্তর (মারতাবায়ে ইহসান) | Spiritual station in Footnote 509 |
+| قول فی النفس / قراءت فی النفس | *কওল ফিন-নফস* / *কিরাআত ফিন-নফস* | Hadith/fiqh terms in Footnote 509 |
+| منار و علامت | মানার (পথনির্দেশক স্তম্ভ) ও আলামত (নিদর্শন) | Hadith 506 commentary |
+| عمرو بن الجموح / عمرو بن جموح | আমর ইবনুল জামুহ | Companion narrator (Hadith 511; follow source honorifics strictly) |
+| طارق بن شہاب | তারিক ইবনে শিহাব | Narrator in Sahih Muslim (Footnote 512) |
+| ولایتِ خاصہ | বিশেষ ওলায়াত (ওলায়াতে খাসসা) | Tasawwuf term (Footnote 511; consistent with `ওলায়াত`) |
+| تغییر بالید / انکارِ قلبی | *তাগয়ির বিল-ইয়াদ* (হাত দিয়ে পরিবর্তন করা) / *ইনকারে কলবি* (অন্তরে প্রত্যাখ্যান করা) | Hadith 512 commentary terms |
+| ازالۂ منکر | মুনকার দূর করা (ইযালায়ে মুনকার) | Hadith 512 commentary term |
+| بحرالرائق / صاحب بحرالرائق | *বাহরুর রায়িক* / *বাহরুর রায়িক*-প্রণেতা | Classical Hanafi fiqh work by Ibn Nujaym |
+| کتاب الاحکام السلطانیہ | *কিতাবুল আহকামিস সুলতানিয়্যাহ* | Work by Qadi Abu Ya'la |
+| قاضی ابویعلیٰ | কাজি আবু ইয়ালা | Hanbali jurist Qadi Abu Ya'la |
+| نکاح متعہ | নিকাহে মুতআহ (অস্থায়ী বিবাহ) | Temporary marriage (Fn 512) |
+| مواقع انکار | আপত্তি ও প্রতিবাদের ক্ষেত্রসমূহ (মাওয়াকিয়ে ইনকার) | Proper occasions for *inkar al-munkar* |
+| ابو عبد اللہ النعمان بن بشیر / نعمان بن بشیر | আবু আবদুল্লাহ নুমান ইবনে বাশির / নুমান ইবনে বাশির | Companion narrator (Hadith 513; follow source honorifics strictly) |
+| اتقاء عن الشبهات | *ইত্তিকা আনিশ-শুবুহাত* (সংশয়পূর্ণ বিষয় থেকে বেঁচে থাকা) | Avoiding doubtful matters |
+| تورع | *তাওয়াররু* (পরহেজগারি) | Scrupulousness/piety |
+| سلامتیِ قلب | অন্তরের বিশুদ্ধতা (কলবের সালামতি) | Soundness of heart |
+| حضرت صفیہؓ / صفیہؓ | হযরত সাফিয়্যাহ ﵂ / সাফিয়্যাহ ﵂ | Mother of the Believers (feminine glyph `﵂`; follow source honorifics strictly) |
+| نواس بن سمعان / النواس بن سمعان | নাওয়াস ইবনে সিমআন | Companion narrator (Hadith 514; vocalized `سِمْعَانَ`; follow source honorifics strictly) |
+| نبیذ | নাবিয (খেজুর বা কিশমিশ ভেজানো পানীয়) | Gloss on first occurrence (Fn 513, p. 224) |
+| مقامات تہمت | অপবাদের ক্ষেত্রসমূহ (মাকামাতে তুহমাত) | Fiqh/ethics term (Fn 513, p. 225) |
+| جامع العلوم | *জামিউল উলুম* | Keep faithful when source prints shorthand `جامع العلوم` (vs. full `جامع العلوم والحکم`) |
