@@ -1340,3 +1340,19 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | حدید الطبع | তেজস্বী ও কঠোর প্রকৃতির (হাদিদুত তাব') | Temperament epithet applied to Umar ﵁ in Footnote 539 |
 | شدت و لین | কঠোরতা ও কোমলতা (শিদ্দত ও লিন) | Contrasting traits in Footnote 539 |
 | زینت و بذاذت | সৌন্দর্য ও অনাড়ম্বরতা (যিনাত ও বাযাযাত) | Contrasting traits in Footnote 539 |
+| زمخشری | যামাখশারি | Classical linguist/exegete al-Zamakhshari (Fn 542, p. 246) |
+| ابو موسیٰ | আবু মুসা | Companion Abu Musa al-Ash'ari (Hadith 547, p. 248; follow source honorifics strictly) |
+| مخموم القلب | *মাখমুমুল কালব* | Hadith 543 term (pure, sin-free, malice-free heart) |
+| سلامتیِ صدر | অন্তরের পরিচ্ছন্নতা (সালামতিয়ে সদর) | Fn 544 term (p. 247) |
+| رقت و لین | হৃদয়ের কোমলতা ও নম্রতা (রিক্কাত ও লিন) | Fn 541 term (p. 246) |
+| عزتِ نفس | আত্মমর্যাদা | Hadith 551 chapter & Fn 551 (pp. 250–251) |
+| عطاءِ ربانی | আল্লাহর দান (আতায়ে রাব্বানি) | Fn 549 term (p. 250) |
+| اسلوبِ بیان | বর্ণনাভঙ্গি (উসলুবে বয়ান) | Fn 552 term (p. 251) |
+| المختارة | *আল-মুখতারাহ* | Al-Diya' al-Maqdisi's *Al-Ahadith al-Mukhtarah* (Hadith 553, p. 252) |
+| صہیبؓ | সুহাইব ﵁ | Companion Suhayb al-Rumi (Hadith 557, p. 254; follow source honorifics strictly) |
+| حمادون | হাম্মাদুন (অধিক প্রশংসাকারী) | Epithet of the Ummah (Fn 556, p. 254) |
+| رقة القلب / رقیق القلب | হৃদয়ের কোমলতা (*রিক্কাতুল কালব*) / কোমলহৃদয় (রাকিকুল কালব) | Hadith 558 & Fn 558 (p. 255) |
+| قساوت / قلوب قاسیہ | অন্তরের কঠোরতা (*কাসাওয়াত*) / কঠিন অন্তর (*কুলুবে কাসিয়াহ*) | Fn 558 (p. 255) |
+| نزاہت لسان | জবানের পবিত্রতা (*নাযাহাতে লিসান*) | Hadith 559 chapter & Fn 562 (pp. 256–257) |
+| بنو تمیم | বনু তামিম | Arab tribe (Fn 558, p. 255) |
+| ظاہر بیں / ظاہر پرست / نظر حقیقت بیں | বাহ্যদৃষ্টিসম্পন্ন (যাহির-বিন) / বাহ্যিকতাপূজারি (যাহির-পরস্ত) / সত্যদর্শী দৃষ্টিভঙ্গি (নযরে হাকিকত-বিন) | Fn 562 (p. 257) |
