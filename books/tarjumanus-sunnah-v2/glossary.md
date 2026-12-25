@@ -1356,3 +1356,31 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | نزاہت لسان | জবানের পবিত্রতা (*নাযাহাতে লিসান*) | Hadith 559 chapter & Fn 562 (pp. 256–257) |
 | بنو تمیم | বনু তামিম | Arab tribe (Fn 558, p. 255) |
 | ظاہر بیں / ظاہر پرست / نظر حقیقت بیں | বাহ্যদৃষ্টিসম্পন্ন (যাহির-বিন) / বাহ্যিকতাপূজারি (যাহির-পরস্ত) / সত্যদর্শী দৃষ্টিভঙ্গি (নযরে হাকিকত-বিন) | Fn 562 (p. 257) |
+| صفوان بن سلیم | সাফওয়ান ইবনে সুলাইম | Tabi'i narrator (Hadith 564, p. 258) |
+| عبداللہ بن جراد | আবদুল্লাহ ইবনে জারাদ | Companion narrator (Hadith 566, p. 259) |
+| لقمان حکیم | লুকমান হাকিম | Luqman al-Hakim (Hadith 567, p. 259) |
+| ملکی نطق | ফেরেশতাসুলভ কথন (*মালাকি নুতক*) | Fn 568 (p. 259) |
+| عصمت | *ইসমাত* (ভুল-ভ্রান্তি থেকে সংরক্ষণ) | Fn 568 cont. (p. 260) |
+| جد و مزاح | গাম্ভীর্য ও রসিকতা (*জিদ্দ ও মিযাহ*) | Fn 569 (p. 260) |
+| نظر ربوبیت | রুবুবিয়্যাতের দৃষ্টি ও তত্ত্বাবধান (*নযরে রুবুবিয়্যাত*) | Fn 569 (p. 260) |
+| ام کلثومؓ | উম্মে কুলসুম ﵂ | Companion Umm Kulthum bint Uqbah (feminine `﵂`, Hadith 572, p. 262) |
+| اسماء بنت یزید | আসমা বিনতে ইয়াযিদ | Companion (Hadith 572, p. 262) |
+| سفیان بن اسید الحضرمی | সুফিয়ান ইবনে আসিদ হাদরামি | Companion (Hadith 573, p. 263) |
+| سوید بن حنظلہ | সুওয়াইদ ইবনে হানযালা | Companion (Hadith 574, p. 263) |
+| وائل بن حجر | ওয়াইল ইবনে হুজর | Companion (Hadith 574, p. 263) |
+| شیخ محی الدین نوویؒ / نوویؒ | শায়খ মুহিউদ্দিন নববি ﵀ / নববি ﵀ | Imam al-Nawawi (follow source honorifics strictly; Fn 572–573) |
+| کتاب الاذکار | *কিতাবুল আযকার* | Imam al-Nawawi's *Kitab al-Adhkar* (Fn 572–573) |
+| توریہ | *তাওরিয়া* | Equivocation / double-entendre (Fn 572–573, Ch. p. 263) |
+| مبالغہ | অতিরঞ্জন (*মুবালাগাহ*) | Hyperbole/exaggeration (Fn 573, p. 263) |
+| جبارین | *জাব্বারিন* (উদ্ধত ও অত্যাচারী স্বৈরাচারী) | Fn 571 (p. 261) |
+| ابوطلحہؓ | আবু তালহা ﵁ | Companion Abu Talha al-Ansari (follow source honorifics strictly; pp. 264–265) |
+| حضرت ابراہیم علیہ السلام / حضرت ابراہیم خلیل اللہ | হযরত ইবরাহিম ﵇ / হযরত ইবরাহিম খলিলুল্লাহ | Follow source honorifics strictly (pp. 264–266) |
+| حضرت سارہ / سارہ | হযরত সারা / সারা | Wife of Prophet Ibrahim ﵇ (follow source honorifics strictly; pp. 264–266) |
+| عاریہ | ধার (আরিয়া) | Loaned item in fiqh/hadith (Fn 575, p. 265) |
+| مفسدہ و مصلحت | অকল্যাণ ও কল্যাণ (মাফসাদাহ ও মাসলাহাত) | Harm vs. benefit (Fn 574, p. 264) |
+| علم نجوم | জ্যোতিষশাস্ত্র (ইলমে নুজুম) | Astrology/astronomy (Fn 576, p. 266) |
+| حضرت ہاجرہ / ہاجرہ | হযরত হাজেরা / হাজেরা | Mother of Prophet Isma'il ﵇ (Hadith 576, p. 267) |
+| عبدالرحمٰن بن قراد | আবদুর রহমান ইবনে কুরাদ | Companion narrator (Hadith 577, p. 268) |
+| ابومسعودؓ | আবু মাসউদ ﵁ | Companion Abu Mas'ud al-Ansari (Hadith 580, p. 269; follow source honorifics strictly) |
+| جذب و سلوک / مجذوب / سالک | *জযব* ও *সুলুক* / মাজযুব / সালিক | Tasawwuf terms — distinguish `جذب` (*জযব*) from `جذبہ` (Fn 577, p. 268) |
+| الفتك / اچانک قتل | অতর্কিত হত্যা | Sudden/treacherous killing (Ch. & Hadith 581, p. 269) |
