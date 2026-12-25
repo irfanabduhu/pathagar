@@ -877,3 +877,7 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | صدیق اکبر | সিদ্দিকে আকবর | Epithet of Abu Bakr ﵁ |
 | بہیمیت | পাশবিকতা (বাহিমিয়্যাত) | Bestiality / animal passion (Fn 274) |
 | عقیدۂ جازم | দৃঢ় আকিদা (আকিদায়ে জাযিম) | Firm conviction (Fn 278) |
+| سعد بن عبادہ | সাদ ইবনে উবাদাহ | Companion |
+| عمیر بن حمام | উমাইর ইবনুল হুমাম | Companion, martyr of Badr |
+| برک الغماد | বারকুল গিমাদ | Historical place name |
+| سعدی | সা'দি | Shaykh Sa'di Shirazi |
