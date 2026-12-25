@@ -938,3 +938,24 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | اہلِ قبلہ / تکفیر | আহলে কিবলা (কিবলাপন্থী) / তাকফির (কাফের ঘোষণা করা) | Kalam terms (Fn 305) |
 | مابہ الامتیاز / حدِ فاصل | পার্থক্যসূচক বৈশিষ্ট্য (মা-বিহিল ইমতিয়ায) / বিভাজনরেখা (হদ্দে ফাসিল) | Distinguishing criterion / boundary line |
 | ابنیتِ مسیح علیہ السلام | মসিহ ﵇-কে (আল্লাহর) পুত্র মনে করা (ইবনিয়্যাতে মসিহ ﵇) | Christian doctrine of divine sonship |
+| دیلم حمیری | দাইলাম হিমইয়ারি | Companion (Daylam al-Himyari; follow source honorifics strictly) |
+| حافظ زیلعیؒ | হাফেজ যাইলায়ি ﵀ | Jamal al-Din al-Zayla'i (follow source honorifics strictly) |
+| حضرت قبیصہ | হযরত কাবিসা | Qabisah ibn Uqbah (follow source honorifics strictly) |
+| منہاج السنہ | *মিনহাজুস সুন্নাহ* | Ibn Taymiyyah's *Minhaj al-Sunnah* |
+| رسالہ اکفار الملحدین | *ইকফারুল মুলহিদিন* পুস্তিকা | Allama Anwar Shah Kashmiri's treatise *Ikfar al-Mulhidin* |
+| ارتداد | ইরতিদাদ (ধর্মত্যাগ) | Apostasy |
+| منعِ زکوٰۃ / مانعینِ زکوٰۃ | যাকাত দিতে অস্বীকৃতি জানানো (মানয়ে যাকাত) / যাকাত দিতে অস্বীকারকারী (মানিয়িনে যাকাত) | Withholding zakat / withholders of zakat |
+| ہرقل | হিরাকল (হিরাক্লিয়াস) | First mention with parenthetical, then `হিরাকল` |
+| ابن الناطور | ইবনুন নাতুর | Governor of Iliya (Hadith 313) |
+| ایلیاء | ইলিয়া | Jerusalem / Aelia (Hadith 313) |
+| غسان | গাসসান | Ghassanid kingdom (Hadith 313) |
+| اختیاری عمل / فعلِ اختیاری | ইচ্ছাধীন আমল / ইচ্ছাধীন কর্ম (ফে'লে ইখতিয়ারি) | Avoid `ঐচ্ছিক` (false friend meaning "optional") |
+| اضطراری تصدیق | বাধ্যতাজাত (ইযতিরারি) সত্যায়ন | Involuntary/compelled assent vs volitional surrender |
+| حال و مقام | *হাল* ও *মাকাম* | Spiritual state vs enduring station |
+| کیفیتِ احسان | ইহসানের অবস্থা (কাইফিয়্যাতে ইহসান) | Spiritual state of *ihsan* |
+| حارث بن ضرار خزاعی | হারিস ইবনে যিরার খুযায়ি | Companion (Hadith 315) |
+| عبد اللہ بن سلمہ | আবদুল্লাহ ইবনে সালামা | Kufan Tabi'i narrator (distinct from `عبد اللہ بن سلام` = `আবদুল্লাহ ইবনে সালাম`) |
+| رومیہ / حمص | রুমিয়াহ (রোম) / হিমস | Historical places (Hadith 313) |
+| وصایا عشرہ | দশটি অসিয়ত (ওয়াসায়ায়ে আশারাহ) | Ten Commandments |
+| تسع آیات | *তিসআ আয়াত* (নয়টি নিদর্শন) | Q 17:101 |
+| انقیاد | বশ্যতা স্বীকার (ইনকিয়াদ) | Submission/compliance (Ibn al-Qayyim) |
