@@ -1215,3 +1215,27 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | طفیل بن ابی بن کعب | তুফাইল ইবনে উবাই ইবনে কাব | Tabi'i narrator |
 | حمیر | হিমইয়ার | Yemeni tribe, Himyar |
 | صبر و سماحت | সবর ও সামাহাত | Patience/restraint and generosity |
+| عمران بن حصین | ইমরান ইবনে হুসাইন | Companion narrator (follow source honorifics strictly) |
+| ابوایوب | আবু আইয়ুব | Companion Abu Ayyub al-Ansari (follow source honorifics strictly) |
+| زید بن طلحہ | যায়েদ ইবনে তালহা | Narrator of Hadith 465 |
+| حمید بن زنجویہ | হুমাইদ ইবনে যানজুওয়াইহ | Classical scholar, author of *Kitab al-Adab* |
+| کتاب الادب | *কিতাবুল আদাব* | Book by Humayd ibn Zanjawayh |
+| بذاء / جفاء | নির্লজ্জতা ও অশ্লীল কথাবার্তা (বাযা) / স্বভাবের রুক্ষতা ও নিষ্ঠুরতা (জাফা) | Hadith 464 pair |
+| عروہ وثقیٰ | ইসলামের সুদৃঢ় রজ্জু (উরওয়ায়ে উসকা) | Firm handhold of Islam |
+| اہلِ مروت | ভদ্র ও মর্যাদাবান মানুষ (আহলে মুরুওয়াত) | People of chivalry/dignity |
+| ام سلیم | উম্মে সুলাইম | Companion Umm Sulaym |
+| حیاء اکتسابی | অর্জনলব্ধ লজ্জাশীলতা (হায়ায়ে ইকতিসাবি) | Acquired/cultivated *haya* |
+| نسبتِ احسان | নিসবতে ইহসান | Spiritual consciousness/station of *ihsan* |
+| معالیِ اخلاق | মহৎ চারিত্রিক গুণাবলি (মাআলিয়ে আখলাক) | Lofty moral virtues |
+| غیرت | গাইরত (আত্মমর্যাদা ও সম্ভ্রমবোধ) | Chapter topic (p. 198); distinct from `فطری غیرت` (সতিনসুলভ স্বভাবজাত ঈর্ষাবোধ) |
+| الجواب الکافی | *আল-জাওয়াবুল কাফি* | Cited in Fn 477 (p. 198) |
+| مصداق | ক্ষেত্র ও প্রয়োগ (মিসদাক) | Object/application of an attribute (Fn 477) |
+| صریح منکرات | সুস্পষ্ট গর্হিত কাজ (সারিহ মুনকারাত) | Explicit evils/wrongdoings (Fn 480) |
+| تمیم داری | তামিম দারি | Companion Tamim al-Dari (follow source honorifics strictly) |
+| امام مازری | ইমাম মাযিরি | Imam al-Mazari (lithograph scribe slip `امام ماندی` on p. 201) |
+| محکم | *মুহকাম* | *Al-Muhkam wal-Muhit al-A'zam* by Ibn Sidah |
+| ابن طریف | ইবনে তারিফ | Andalusi lexicographer Ibn Tarif (*Kitab al-Af'al*) |
+| محمد بن نصر | মুহাম্মদ ইবনে নসর | Imam Muhammad ibn Nasr al-Marwazi |
+| نصح / نصیحت | নুসহ / নসিহত (কল্যাণকামিতা ও একনিষ্ঠতা) | Core theme of Hadith 481 chapter |
+| ائمہ مسلمین | আইম্মায়ে মুসলিমিন (মুসলমানদের ইমাম ও নেতৃবৃন্দ) | Hadith 481 term |
+| حضرت نوح علیہ السلام / حضرت ہود علیہ السلام / حضرت صالح علیہ السلام | হযরত নুহ ﵇ / হযরত হুদ ﵇ / হযরত সালেহ ﵇ | Prophets cited in Fn 481 (p. 202) |
