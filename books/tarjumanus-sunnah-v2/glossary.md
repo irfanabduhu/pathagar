@@ -1023,3 +1023,26 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | فطری غیرت | স্বভাবজাত ঈর্ষাবোধ (ফিতরি গাইরত) | Natural marital jealousy |
 | حدود شناس | সীমারেখা সম্পর্কে সচেতন (হুদুদ-শিনাস) | Cognizant of Shari'ah boundaries |
 | رضاء الٰہی | আল্লাহর সন্তুষ্টি (রিযায়ে ইলাহি) | Divine pleasure |
+| ابو جحیفہ | আবু জুহাইফা | Companion (Abu Juhayfah; Urdu print slip `ابو حجیفہ`; follow source honorifics strictly) |
+| قاسم بن عوف الشیبانی | কাসেম ইবনে আওফ শাইবানি | Tabi'i narrator |
+| ارجاء | ইরজা (মুরজিয়া মতবাদ) | Murji'ah doctrine |
+| وقتی مصالح | সমকালীন কল্যাণ (ওয়াক্তি মাসালিহ) | Contextual exigencies of the time (avoid `সাময়িক`) |
+| اعمال جوارح | অঙ্গপ্রত্যঙ্গের আমলসমূহ (আমালে জাওয়ারিহ) | Bodily/outward deeds |
+| ازلی / ابدی | অনাদি (আযলি) / অনন্ত (আবদি) | Pre-eternal vs. post-eternal |
+| خلود | চিরস্থায়িত্ব (খুলুদ) | Eternal abode in Paradise or Hell |
+| قادر مطلق | সর্বশক্তিমান (কাদিরে মুতলাক) | Absolute Omnipotent One |
+| حدود شناسی | সীমারেখা সম্পর্কে সচেতনতা (হুদুদ-শিনাসি) | Cognizance of doctrinal/Shari'ah limits |
+| بارگاہ صمدیت | মহান অমুখাপেক্ষী আল্লাহর দরবার (বারগাহে সামাদিয়্যাত) | Court of the Eternally Self-Sufficient |
+| ابوسعید خدریؓ | আবু সাঈদ খুদরি ﵁ | Companion (follow source honorifics strictly) |
+| نہرِ حیا / نہرِ حیات | নহরে হায়া (বৃষ্টির নহর) / নহরে হায়াত (জীবনের নহর) | Gloss `হায়া` to prevent confusion with `حَيَاء` |
+| عتقاء الرحمن | উতাকাউর রহমান | Those freed from Hell by al-Rahman |
+| عاصی مومن | গুনাহগার (আসি) মুমিন | Sinful believer |
+| مستقر | আবাসস্থল (মুসতাকার) | Abode/dwelling place |
+| نعمان بن قوقل | নুমান ইবনে কাওকাল | Companion (follow source honorifics strictly) |
+| سفیان بن عبداللہ ثقفی | সুফিয়ান ইবনে আবদুল্লাহ সাকাফি | Companion (follow source honorifics strictly) |
+| اصحابِ فترہ | আসহাবে ফাতরাহ | People living in an interval between prophets |
+| تنزیہ و تشبیہ | তানযিহ ও তাশবিহ | Transcendence vs. anthropomorphism/resemblance |
+| عقلِ ہیولانی | প্রাথমিক অগঠিত বুদ্ধি (আকলে হায়ুলানি) | Material/potential intellect |
+| شفاعتِ کبریٰ / شفاعتِ صغریٰ | শাফাআতে কুবরা (মহাসুপারিশ) / শাফাআতে সুগরা (ক্ষুদ্র সুপারিশ) | Major vs. minor intercession |
+| استقامت | ইসতিকামাত (দৃঢ়ভাবে অবিচল থাকা) | Steadfastness in faith and practice |
+| تحریمِ حرام | হারামকে হারাম সাব্যস্ত করা (তাহরিমে হারাম) | Treating the prohibited as prohibited |
