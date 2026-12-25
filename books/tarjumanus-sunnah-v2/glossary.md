@@ -881,3 +881,60 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | عمیر بن حمام | উমাইর ইবনুল হুমাম | Companion, martyr of Badr |
 | برک الغماد | বারকুল গিমাদ | Historical place name |
 | سعدی | সা'দি | Shaykh Sa'di Shirazi |
+| حضرت ابوذرؓ | হযরত আবু যর ﵁ | Companion (follow source honorifics strictly) |
+| بطحا مکہ | মক্কার বাতহা উপত্যকা | Valley of al-Batha' in Makkah |
+| شرح فقہ اکبر | *শারহু ফিকহিল আকবার* | Mulla Ali al-Qari's commentary on *al-Fiqh al-Akbar* |
+| حدیث البطاقۃ | হাদিসে বিতাকাহ | Hadith of the Card/Parchment |
+| خلافتِ نبوہ | নবুওয়াতের খিলাফত | Caliphate on the Prophetic pattern |
+| ملک گیری | রাজতন্ত্র (মুলকগিরি) | Monarchy/kingship |
+| حنظلہ بن ربیع الاسیدی | হানযালা ইবনে রাবি আল-উসাইয়িদি | Companion (follow source honorifics strictly) |
+| خواجہ حافظ | খাজা হাফেজ | Hafiz Shirazi |
+| نسبتِ احسان | ইহসানের সম্পর্ক (নিসবাতে ইহসান) | Spiritual state of *ihsan* |
+| موہبتِ الٰہی | আল্লাহর বিশেষ দান (মাওহিবতে ইলাহি) | Divinely bestowed grace |
+| قلبِ ماہیت | মূল সত্তা ও প্রকৃতির রূপান্তর (কালবে মাহিয়্যাত) | Transformation of essence/nature |
+| غیبت و حضور | অনুপস্থিতি ও উপস্থিতি (গাইবাত ও হুযুর) | Spiritual states of absence and presence |
+| وصلِ دوام | অবিরত মিলন (ওয়াসলে দাওয়াম) | Perpetual spiritual union |
+| غسان بن برزين | গাসসান ইবনে বারযিন | Hadith narrator (Hadith 289) |
+| حضرت مجدد الف ثانی رحمہ اللہ | হযরত মুজাদ্দিদে আলফে সানি ﵀ | Shaykh Ahmad Sirhindi (follow source honorifics strictly) |
+| اجزاء لاینفک | অবিচ্ছেদ্য অংশ (আজযায়ে লা-ইয়ানফাক্ক) | Inseparable constituent parts |
+| شرائع سماویہ | আসমানি শরিয়তসমূহ (শারায়েয়ে সামাবিয়াহ) | Revealed laws |
+| صفتِ وجوب / استحقاقِ عبادت | অপরিহার্য অস্তিত্বের গুণ (সিফাতে উজুব) / ইবাদতের যোগ্যতা (ইসতিহকাকে ইবাদত) | Kalam distinction in *Maktubat* |
+| اوامر و نواہی / مرضیات و نامرضیات | আদেশ ও নিষেধ (আওয়ামির ও নাওয়াহি) / সন্তুষ্টি ও অসন্তুষ্টির বিষয়সমূহ (মারযিয়্যাত ও না-মারযিয়্যাত) | Commands/prohibitions & divine pleasure/displeasure |
+| الصارم المسلول | *আস-সারিমুল মাসলুল* | Ibn Taymiyyah's work (*al-Sarim al-Maslul*) |
+| كتاب الرد على البكري | *কিতাবুর রাদ্দ আলাল বাকরি* | Ibn Taymiyyah's refutation of al-Bakri |
+| النصر على البكري | *আন-নাসর আলাল বাকরি* | Title variant printed in `src/0051.txt` |
+| حضرت مسیح علیہ السلام | হযরত মসিহ ﵇ | Prophet Isa ﵇ (follow source honorifics strictly) |
+| حضرت استاد قدس سرہ | হযরত উস্তাদ (কুদ্দিসা সিররুহু) | Gloss `—আল্লাহ তাঁর রুহ পবিত্র করুন` on first use in volume |
+| توحید فی العبادۃ | তাওহিদ ফিল-ইবাদাত (ইবাদতে আল্লাহর একত্ববাদ) | Core theological concept (p. 51) |
+| شہادتین | শাহাদাতাইন (তাওহিদ ও রিসালাতের সাক্ষ্যদ্বয়) | The two testimonies of faith |
+| توحیدِ خالص | খাঁটি তাওহিদ (তাওহিদে খালিস) | Pure monotheism |
+| زندقہ | ধর্মদ্রোহিতা (যানদাকাহ) | Noun corresponding to `زندیق` |
+| عبادہ بن صامت | উবাদাহ ইবনে সামিত | Companion |
+| یوسف بن عبد اللہ بن سلام | ইউসুফ ইবনে আবদুল্লাহ ইবনে সালাম | Hadith narrator |
+| الافراد (دارقطنی) | *আল-আফরাদ* | al-Daraqutni's work |
+| اضافتِ تشریف | ইযাফাতে তাশরিফ (সম্মানসূচক সম্বন্ধ) | Grammatical/theological term |
+| عقیدۂ تثلیث | ত্রিত্ববাদের আকিদা (আকিদায়ে তাসলিস) | Christian Trinity |
+| یومِ میثاق | অঙ্গীকারের দিন (ইয়ওমে মিসাক) | Day of the Covenant |
+| راہِ اعتدال | ভারসাম্যের পথ (রাহে ই'তিদাল) | Middle path |
+| محمود بن ربیع | মাহমুদ ইবনে রাবি | Companion |
+| عتبان بن مالک انصاری | ইতবান ইবনে মালেক আনসারি | Companion |
+| رفاعہ جہنی | রিফাআহ জুহানি | Companion |
+| عدنی | আদানি | Muhammad ibn Yahya al-'Adani |
+| ابن قانع | ইবনে কানি' | Hadith compiler Ibn Qani' |
+| کدید / قدید | কুদাইদ / ক্বুদাইদ | Place name variant (`كُدَيْد` vs `قُدَيْد`) |
+| صاحب التنقيح | *আত-তানকিহ*-প্রণেতা | Author of *al-Tanqih* (Hadith 297) |
+| مرقاۃ شرح مشکوٰۃ | *মিরকাত শরহে মিশকাত* | Mulla Ali al-Qari's commentary on *Mishkat* (Fn 298) |
+| کلمۂ اخلاص / کلمۂ تقویٰ | কালিমাতুল ইখলাস / কালিমাতুত তাকওয়া | Epithets for *la ilaha illallah* (Hadith 296) |
+| نکتہ نوازی / شانِ بے نیازی | সূক্ষ্ম বদান্যতা (নুকতা-নাওয়াযি) / অমুখাপেক্ষিতার মহিমা (শানে বেনিয়াযি) | Theological expressions (Fn 298) |
+| آئینِ فضل | অনুগ্রহের বিধান (আইনে ফযল) | Theological expression (Fn 298) |
+| توحیدِ وجودی / توحیدِ شہودی | তাওহিদে উজুদি / তাওহিদে শুহুদি | Mystical concepts of unity (Fn 300) |
+| وحدتِ موجود / وحدتِ وجود | ওয়াহদাতে মাওজুদ (অস্তিত্বমানের একত্ব) / ওয়াহদাতে উজুদ (অস্তিত্বের একত্ব) | Maulana Qasim Nanautawi's distinction (Fn 300) |
+| اخص الخواص | বিশিষ্টতম ব্যক্তিবর্গ (আখাসসুল খাওয়াস) | Spiritual elite (Fn 300) |
+| مصالحت | সন্ধি (মুসালাহাত) | Peace treaty (Fn 303) |
+| کتاب الجہاد | *কিতাবুল জিহাদ* | Chapter/book of Jihad |
+| الحلیہ | *আল-হিলইয়াহ* | *Hilyat al-Awliya* by Abu Nu'aym al-Isfahani |
+| شعائرِ اسلام / شعار | ইসলামের নিদর্শনাবলি (শাআয়িরে ইসলাম) / শিআর | Distinctive emblems/rites of Islam |
+| ذبیحہ / اکلِ ذبیحہ مسلم | যাবিহা (জবেহকৃত পশুর গোশত) / আকলে যাবিহায়ে মুসলিম | Lawfully slaughtered animal/meat |
+| اہلِ قبلہ / تکفیر | আহলে কিবলা (কিবলাপন্থী) / তাকফির (কাফের ঘোষণা করা) | Kalam terms (Fn 305) |
+| مابہ الامتیاز / حدِ فاصل | পার্থক্যসূচক বৈশিষ্ট্য (মা-বিহিল ইমতিয়ায) / বিভাজনরেখা (হদ্দে ফাসিল) | Distinguishing criterion / boundary line |
+| ابنیتِ مسیح علیہ السلام | মসিহ ﵇-কে (আল্লাহর) পুত্র মনে করা (ইবনিয়্যাতে মসিহ ﵇) | Christian doctrine of divine sonship |
