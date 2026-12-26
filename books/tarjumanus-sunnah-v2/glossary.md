@@ -1497,3 +1497,27 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | مصعب بن عمیر | মুসআব ইবনে উমাইর | Companion, martyr of Uhud (Hadith 627, p. 324; follow source honorifics strictly) |
 | عتبة بن يقظان | উতবাহ ইবনে ইয়াকযান | Weak narrator in *al-Mustadrak* (printed `عتبة يقظان`, Hadith 628, p. 325) |
 | تقریبِ استدلال | দলিল গ্রহণের যুক্তিসূত্র (তাকরিবে ইসতিদলাল) | Logical bridge of textual proof (Fn 628, p. 324) |
+| عدی بن حاتم طائی | আদি ইবনে হাতিম তায়ি | Companion (Hadith 632, p. 327; follow source honorifics strictly) |
+| ابن جدعان | ইবনে জুদআন | Abdullah ibn Jud'an (Hadith 633, p. 327) |
+| امام قرطبی | ইমাম কুরতুবি | Imam al-Qurtubi (Fn 631 cont., p. 327; follow source honorifics strictly) |
+| زہری | যুহরি | Ibn Shihab al-Zuhri (Hadith 634, p. 328) |
+| ثویبہ | সুওয়াইবা | Thuwaybah, freed slave of Abu Lahab (Hadith 634, p. 328) |
+| ابو لہب | আবু লাহাব | Abu Lahab (Hadith 634, p. 328) |
+| عاص بن وائل | আস ইবনে ওয়াইল | Al-'As ibn Wa'il (Hadith 635, p. 328) |
+| ہشام | হিশাম | Hisham ibn al-'As (Hadith 635, p. 328) |
+| سلمہ بن یزید الجعفی | সালামা ইবনে ইয়াযিদ জু'ফি | Companion narrator (Hadith 636, p. 329; *Mushkil al-Athar* variant `سلمہ بن زید` = `সালামা ইবনে যায়েদ`) |
+| ملیکہ | মুলাইকা | Mother of Salamah ibn Yazid al-Ju'fi (Hadith 636, p. 329) |
+| حسناء | হাসনা | Female narrator in *Sunan Abi Dawud* (Fn 636, p. 329) |
+| اسباب الورود | *আসবাবুল উরুদ* | *Asbab Wurud al-Hadith* (Hadith 636, p. 329) |
+| کتاب الجنائز | *কিতাবুল জানাইয* | Chapter/book of funerals (Fn 636, p. 329) |
+| ابن بطال | ইবনে বাত্তাল | Maliki commentator of *Sahih Bukhari* (Fn 637, p. 330) |
+| ابن المنير / ابن منیر | ইবনে মুনাইয়ির | Nasir al-Din Ibn al-Munayyir (Fn 637, p. 330) |
+| اطفال مشرکین | মুশরিকদের শিশুসন্তান (আতফালে মুশরিকিন) | Theological/hadith topic (Fn 636, p. 329) |
+| عبادات، طاعات و قربات | ইবাদত, তাআত (আনুগত্যমূলক আমল) ও কুরবাত (নৈকট্যলাভের কাজ) | Fiqh/kalam triad (Fn 637 cont., p. 331) |
+| رحمة المهداة / الرحمة المهداة | *রাহমাতুল মুহদাত* / *আর-রাহমাতুল মুহদাত* | Hadith compilation cited on p. 64 & p. 332 |
+| حصین | হুসাইন | Father of Companion Imran ibn Husayn (Hadith 638, pp. 333–334) |
+| مشیۃ الٰہیہ | আল্লাহর ইচ্ছা (মাশিয়্যাতে ইলাহিয়া) | Divine will (Fn 637 cont., p. 333) |
+| عذابِ مقدر | নির্ধারিত আজাব (আজাবে মুকাদ্দার) | Decreed punishment (Fn 637 cont., p. 333) |
+| ذہنی امر | মানসিক ও ধারণাগত বিষয় (যিহনি আমর) | Mental/conceptual distinction vs. `خارج` (Fn 637 cont., p. 333) |
+| توحید فی العبادت | *তাওহিদ ফিল-ইবাদাত* (ইবাদতে আল্লাহর একত্ব) | Counterpart to `*শিরক ফিল-ইবাদাত*` (pp. 291, 334) |
+| کیمیا اثر صحبت | পরশপাথরতুল্য (কিমিয়া-আসার) সাহচর্য | Transformative Prophetic companionship (Fn 638, p. 333) |
