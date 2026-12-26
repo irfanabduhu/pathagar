@@ -1384,3 +1384,22 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | ابومسعودؓ | আবু মাসউদ ﵁ | Companion Abu Mas'ud al-Ansari (Hadith 580, p. 269; follow source honorifics strictly) |
 | جذب و سلوک / مجذوب / سالک | *জযব* ও *সুলুক* / মাজযুব / সালিক | Tasawwuf terms — distinguish `جذب` (*জযব*) from `جذبہ` (Fn 577, p. 268) |
 | الفتك / اچانک قتل | অতর্কিত হত্যা | Sudden/treacherous killing (Ch. & Hadith 581, p. 269) |
+| عبدالرحمٰن بن ابی لیلیٰ | আবদুর রহমান ইবনে আবি লাইলা | Tabi'i narrator (Hadith 583, p. 271; follow source honorifics strictly) |
+| الزين العراقي | যাইন ইরাকি | Hafiz Zayn al-Din al-'Iraqi (Hadith 583, p. 271; lithograph prints `الذين العراقى`) |
+| عمارہ بن حزم | উমারাহ ইবনে হাযম | Companion (Hadith 584, p. 271; follow source honorifics strictly) |
+| حسن معاشرت | সুন্দর জীবনযাপন ও সদাচরণ (হুসনে মুআশারাত) | Marital/social conduct (Fn 582, p. 270) |
+| اسامہ بن شریک | উসামা ইবনে শারিক | Companion narrator (Hadith 593, p. 275; follow source honorifics strictly) |
+| جزاء من جنس العمل | *জাযাউন মিন জিনসিল আমাল* (কর্মের অনুরূপ প্রতিদান) | Hadith principle (Fn 587, p. 273) |
+| خلیفہ عدل | ন্যায়বিচারের প্রতিনিধি (খলিফায়ে আদল) | Epithet for a just ruler (Fn 592 cont., p. 275) |
+| شرعی نصب العین | শরিয়তের মূল লক্ষ্য ও আদর্শ (শরয়ি নসবুল আইন) | Fn 594 (p. 275) |
+| واثلہ بن الخطاب | ওয়াসিলা ইবনুল খাত্তাব | Companion narrator (Hadith 595, p. 276; follow source honorifics strictly) |
+| سعید بن زید | সাঈদ ইবনে যায়েদ | Companion narrator (Hadith 596, p. 277; follow source honorifics strictly) |
+| خالد بن معدان | খালিদ ইবনে মা'দান | Tabi'i narrator (Hadith 597, p. 277; follow source honorifics strictly) |
+| معاذ بن انس | মুআয ইবনে আনাস | Companion narrator (Hadith 598, p. 277; follow source honorifics strictly) |
+| حضرت یوسف علیہ السلام | হযরত ইউসুফ ﵇ | Prophet Yusuf ﵇ (Fn 597, p. 277; follow source honorifics strictly) |
+| اکرام مسلم | মুসলমানদের সম্মান প্রদর্শন (ইকরামে মুসলিম) | Core chapter/footnote term (Fn 595, p. 276) |
+| تحقیر مسلم | কোনো মুসলমানকে তুচ্ছ-তাচ্ছিল্য করা (তাহকিরে মুসলিম) | Fn 594 cont. (p. 276) |
+| رہبانیت | বৈরাগ্যবাদ (রাহবানিয়্যাত) | Fn 594 cont. (p. 276) |
+| شرح السنہ | *শারহুস সুন্নাহ* | *Sharh al-Sunnah* by Imam al-Baghawi (Hadith 601, p. 279) |
+| سنتِ ستر | দোষ গোপন রাখার (সতরের) সুন্নাত | Prophetic sunnah of concealing faults (Fn 599, p. 278) |
+| اتباعِ عورت | ইত্তিবায়ে আওরাত (গোপন দোষের পেছনে লাগা) | Searching out hidden faults of Muslims (Fn 599, p. 278) |
