@@ -1521,3 +1521,19 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | ذہنی امر | মানসিক ও ধারণাগত বিষয় (যিহনি আমর) | Mental/conceptual distinction vs. `خارج` (Fn 637 cont., p. 333) |
 | توحید فی العبادت | *তাওহিদ ফিল-ইবাদাত* (ইবাদতে আল্লাহর একত্ব) | Counterpart to `*শিরক ফিল-ইবাদাত*` (pp. 291, 334) |
 | کیمیا اثر صحبت | পরশপাথরতুল্য (কিমিয়া-আসার) সাহচর্য | Transformative Prophetic companionship (Fn 638, p. 333) |
+| ربیعہ بن کعب | রাবিয়াহ ইবনে কাব | Companion narrator (Hadith 642, p. 335; follow source honorifics strictly) |
+| فاطمہ رضی اللہ تعالیٰ عنہا | ফাতিমা ﵂ | Daughter of the Prophet ﷺ (Hadith 643, p. 337; follow source honorifics strictly) |
+| غلول | খেয়ানত (গনিমতের মাল আত্মসাৎ) | Misappropriation of war booty (Hadith 644, p. 337) |
+| تجلیاتِ الٰہیہ | আল্লাহর তাজাল্লিয়াত (ঐশী জ্যোতির উদ্ভাসন) | Divine self-disclosures (Fn 642 cont., p. 336) |
+| عبدیت و عجز | বন্দেগি (আবদিয়্যাত) ও অক্ষমতা | Servitude and helplessness — always `বন্দেগি` for `عبدیت` (Fn 642 cont., p. 336) |
+| جامی | জামি | Maulana Abdur Rahman Jami (Persian couplet in Fn 644 cont., p. 338) |
+| ثابت بنانی / ثابت البنانی | সাবিত বুনানি | Tabi'i narrator Thabit al-Bunani (Hadith 646, p. 339) |
+| آدابِ عبودیت / شانِ عبدیت | বন্দেগির আদব (আদাবে উবুদিয়্যাত) / বন্দেগির শান (শানে আবদিয়্যাত) | Consistent with `বন্দেগি (আবদিয়্যাত)` (Fn 645, p. 338) |
+| مسافرِ آخرت | আখিরাতের পথিক (মুসাফিরে আখিরাত) | Fn 645 cont. (p. 339) |
+| شہود و غیبوبت | উপস্থিতি ও অনুপস্থিতি (শুহুদ ও গাইবুবাত) | Kalam contrast (Fn 648, p. 340) |
+| وعد و وعید | প্রতিশ্রুতি ও সতর্কবাণী (ওয়া'দ ও ওয়াইদ) | Theological pair (Fn 649, p. 340) |
+| فاعلیت | প্রকৃত কর্তা হওয়া / প্রকৃত ক্রিয়াশীলতা (ফায়িলিয়্যাত) | Core tawhid term (Ch. heading & Fn 651, p. 341) |
+| موحد | মুওয়াহহিদ (একত্ববাদী) | Fn 650 & Fn 654 (pp. 341, 343) |
+| اعطاء و منع / منع و اعطا | দান করা ও তা রুদ্ধ রাখা (ই'তা ও মান' / মান' ও ই'তা) | Variant of `عطاء و منع` (Fn 651 & Fn 654, pp. 341, 343) |
+| اصل متصرف | প্রকৃত নিয়ন্তা ও পরিচালনাকারী (আসল মুতাসাররিফ) | Divine agency term (Fn 652, p. 342) |
+| انعام ایزدی | আল্লাহর পক্ষ থেকে দান (ইনআমে ইযদি) | Parallel to `فضلِ ایزدی` (Fn 653 cont., p. 343) |
