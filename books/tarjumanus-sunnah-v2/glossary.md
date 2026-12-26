@@ -1435,3 +1435,29 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | نذر و نیاز | নযর-নেয়ায (মানত ও উৎসর্গ) | Votive offerings (p. 290) |
 | شرک فی العبادۃ | *শিরক ফিল-ইবাদাত* (ইবাদতে শিরক) | Counterpart to `توحید فی العبادۃ` (p. 291) |
 | توحید الوہیت | *তাওহিদে উলুহিয়্যাত* (খোদাত্ব বা পরম ইলাহ হওয়ার একত্ব) | Paired with `توحید فی العبادۃ` (p. 291) |
+| شرک فی الذات | *শিরক ফিয-যাত* (আল্লাহর সত্তায় শিরক) | Contrasted with `شرک فی العبادۃ` (p. 292) |
+| اطرا | অতিশয়োক্তিপূর্ণ প্রশংসা (*ইতরা*) | Excessive praise forbidden by the Prophet ﷺ (p. 292) |
+| خوف و طمع | ভয় ও প্রত্যাশা (খওফ ও তামা') | Devotional fear and hope — avoid false friend `লোভ` (p. 292) |
+| سببِ حقیقی / سببِ ظاہری | প্রকৃত কারণ (সববে হাকিকি) / বাহ্যিক কারণ (সববে যাহিরি) | Divine vs. apparent worldly cause (p. 293) |
+| مبروص | শ্বেতরোগী (মাবরুস) | Leprous/vitiligo man in the hadith of the three tested men (p. 293) |
+| عبارتی و لفظی مساوات / تعبیری مساوات | বাক্যগত ও শব্দগত সমতা (ইবারতি ও লাফযি মুসাওয়াত) / প্রকাশভঙ্গিগত সমতা (তা'বিরি মুসাওয়াত) | Verbal parity with Allah's Name (p. 293) |
+| تعبیری اصلاح / تعبیری گرفت | প্রকাশভঙ্গিগত সংশোধন (তা'বিরি ইসলাহ) / প্রকাশভঙ্গির ওপর সূক্ষ্ম আপত্তি (তা'বিরি গিরিফত) | Prophetic refinement of speech (p. 294) |
+| علم النفس | মনোবিজ্ঞান (ইলমুন নাফস) | Psychology of habit/faith formation (p. 294) |
+| ذوقِ احسان / نشۂ توحید | ইহসানের স্বাদ (যওকে ইহসান) / তাওহিদের আবেশ (নাশায়ে তাওহিদ) | Spiritual tasting of ihsan and tawhid (p. 294) |
+| ذات انواط | যাতু আনওয়াত | Tree used by pre-Islamic Arabs to hang weapons (p. 295) |
+| سترہ | সুতরা (নামাজির সামনের আড়াল) | Prayer barrier/marker (p. 295) |
+| شانِ تقدیس و تنزیہ | পবিত্রতা ও অতুলনীয়তার মহিমা (শানে তাকদিস ও তানযিহ) | Divine transcendence and sanctity (p. 296) |
+| وضع و قطع | বেশভূষা ও চালচলন (ওয়াযআ ও কাতআ) | Outward dress, bearing, and demeanor (p. 296) |
+| نعرۂ مستانہ | প্রেমমত্ত ধ্বনি (না'রায়ে মাস্তানা) | Ecstatic/rapturous cry of devotion (p. 297) |
+| مثبت و منفی | সদর্থক (মুসবাত) ও নঞর্থক (মানফি) | Affirmative and negative poles of tawhid (pp. 298–300) |
+| لقاءِ رب | *লিকায়ে রব* (প্রতিপালকের সাক্ষাৎ) | Meeting one's Lord (p. 299) |
+| ریا و شہرت پسندی | রিয়া (লোকদেখানো ভাব) ও খ্যাতিপ্রীতি (শুহরত-পসন্দি) | Ostentation and love of fame (pp. 299–300) |
+| شرکِ جلی / شرکِ خفی | *শিরকে জলি* (প্রকাশ্য শিরক) / *শিরকে খফি* (গোপন শিরক) | Manifest vs. subtle/hidden shirk (pp. 299–300) |
+| ابنیت | *ইবনিয়্যাত* (পুত্রত্ববাদ) | Christian doctrine of Divine Sonship (p. 300) |
+| شرک فی الصفات / شرک فی التسمیہ | *শিরক ফিস-সিফাত* / *শিরক ফিত-তাসমিয়াহ* (নামকরণ ও সম্বোধনে শিরক) | Shirk in attributes / naming (single `ي` in `تَسْمِيَة`, p. 300) |
+| محققِ امت | উম্মাহর গবেষক (মুহাক্কিকে উম্মত) | Honorific epithet for Shah Abdul Aziz ﵀ (p. 300) |
+| شرک فی الطاعت | *শিরক ফিত-তাআত* (আনুগত্যে শিরক) | Shah Abdul Aziz ﵀'s category of shirk (p. 301) |
+| مستقل اطاعت / غیر مستقل اطاعت | স্বতন্ত্র আনুগত্য (*মুসতাকিল ইতাআত*) / অস্বতন্ত্র (অধীনস্থ) আনুগত্য (*গাইরে মুসতাকিল ইতাআত*) | Autonomous vs. subordinate obedience — avoid `স্থায়ী` and `অস্বাধীন` (pp. 301–302) |
+| اتخاذِ ارباب | *ইত্তিখাযে আরবাব* (আল্লাহ ব্যতীত অন্যদের রব বানানো) | Q 9:31 theological concept (p. 301) |
+| غایتِ تذلل | চরম দীনতা ও বিনয়াবনতি (গায়াতে তাযাল্লুল) | Core definition of *ibadah* vs. *ita'ah* (p. 301) |
+| اولوالامر | *উলুল আমর* (দায়িত্বশীল শাসক ও নেতৃবৃন্দ) | Those vested with authority (p. 302) |
