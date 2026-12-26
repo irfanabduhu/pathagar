@@ -1461,3 +1461,18 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | اتخاذِ ارباب | *ইত্তিখাযে আরবাব* (আল্লাহ ব্যতীত অন্যদের রব বানানো) | Q 9:31 theological concept (p. 301) |
 | غایتِ تذلل | চরম দীনতা ও বিনয়াবনতি (গায়াতে তাযাল্লুল) | Core definition of *ibadah* vs. *ita'ah* (p. 301) |
 | اولوالامر | *উলুল আমর* (দায়িত্বশীল শাসক ও নেতৃবৃন্দ) | Those vested with authority (p. 302) |
+| عیاض بن حمار مجاشعی | ইয়ায ইবনে হিমার মুজাশিয়ি | Companion narrator (Hadith 602, p. 303) |
+| زید بن سلام / ابوسلام | যায়েদ ইবনে সাল্লাম / আবু সাল্লাম | Narrators with shaddah on *lam* (Hadith 603, p. 304) |
+| حارث اشعری | হারিস আশআরি | Companion narrator (Hadith 603, p. 304) |
+| حضرت یحییٰ علیہ السلام / یحییٰ بن زکریا | হযরত ইয়াহইয়া ﵇ / হযরত ইয়াহইয়া ইবনে যাকারিয়া ﵇ | Prophet Yahya ﵇ (Hadith 603, pp. 304–305; follow source honorifics strictly) |
+| بحیرہ، سائبہ، وصیلہ | বাহিরা, সায়িবা, ওয়াসিলা | Pre-Islamic consecrated animals (Fn 602, p. 303) |
+| عمرو بن شرحبیل | আমর ইবনে শুরাহবিল | Tabi'i narrator (Hadith 604, p. 307) |
+| کتاب البعث والنشور | *কিতাবুল বা'স ওয়ান-নুশুর* | *Kitab al-Ba'th wan-Nushur* by Imam al-Bayhaqi (Hadiths 608–609, p. 308) |
+| ابوایوب انصاری | আবু আইয়ুব আনসারি | Companion (follow source honorifics strictly; Hadiths 607, 610) |
+| ابوطالب | আবু তালিব | Uncle of the Prophet ﷺ (no honorific; Hadith 614, p. 310) |
+| ابوموسیٰ اشعری | আবু মুসা আশআরি | Companion (follow source honorifics strictly; Hadith 615, p. 311) |
+| عبد الله بن عمرو بن العاص | আবদুল্লাহ ইবনে আমর ইবনুল আস | Companion narrator (Hadith 615, p. 311) |
+| ارحم الراحمین | আরহামুর রাহিমিন (পরম করুণাময়) | Divine epithet (Fn 616, p. 311) |
+| آزر | আযর | Father of Prophet Ibrahim ﵇ (distinct from `আজর` = reward; Hadith 620, pp. 313–314) |
+| کفر نما افعال | কুফরসদৃশ (কুফর-নুমা) কর্মকাণ্ড | Fn 618 cont. (p. 313) |
+| تخفیفِ عذاب / عذاب کے تخفیف | আজাব লাঘব (তাখফিফ) | Fn 621 (p. 314) |
