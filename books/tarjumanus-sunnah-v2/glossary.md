@@ -1403,3 +1403,35 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | شرح السنہ | *শারহুস সুন্নাহ* | *Sharh al-Sunnah* by Imam al-Baghawi (Hadith 601, p. 279) |
 | سنتِ ستر | দোষ গোপন রাখার (সতরের) সুন্নাত | Prophetic sunnah of concealing faults (Fn 599, p. 278) |
 | اتباعِ عورت | ইত্তিবায়ে আওরাত (গোপন দোষের পেছনে লাগা) | Searching out hidden faults of Muslims (Fn 599, p. 278) |
+| بدیہی مسلمات | স্বতঃসিদ্ধ ও সর্বজনস্বীকৃত বিষয়সমূহ (বাদিহি মুসাল্লামাত) | Foundational self-evident tenets of Islam (p. 280) |
+| ترغیب و ترہیب | উৎসাহদান ও ভীতিপ্রদর্শন (তারগিব ও তারহিব) | Hadith rhetorical mode of encouragement and warning (p. 280) |
+| حضرت شاہ اسمعیلؒ | হযরত শাহ ইসমাইল ﵀ | Shah Ismail Shahid (follow source honorifics strictly; p. 280) |
+| حق ناشناسی / حق شناسی | অকৃতজ্ঞতা ও হক না চেনা (হক-নাশিনাসি) / হক চেনা ও কৃতজ্ঞতা প্রকাশ (হক-শিনাসি) | Lexical core of *kufr* in treatise (pp. 280–281) |
+| مولیٰ حقیقی | প্রকৃত মনিব (মাওলায়ে হাকিকি) | Epithet for Allah (p. 281) |
+| جبہ سائی | দরবারে ললাট ঠেকানো (জাবহাহ-সায়ি) | Prostrating/rubbing forehead in abject veneration (p. 281) |
+| رغبت و رہبت | আশা ও ভয় (রগবত ও রাহবত) | Core devotional states directed to Allah alone (p. 281) |
+| منطقی تحلیل | যৌক্তিক চুলচেরা বিশ্লেষণ (মানতিকি তাহলিল) | Logical dissection of dangerous kufr-like deeds (p. 281) |
+| تاویل | তাওয়িল (ব্যাখ্যা) | Juristic/interpretive re-reading of hadiths (pp. 281–282) |
+| موضوعِ فن | শাস্ত্রের আলোচ্য বিষয় (মাওযুয়ে ফান) | Subject matter of a discipline — fiqh vs hadith (pp. 281–282) |
+| حریمِ اسلام | ইসলামের পবিত্র গণ্ডি (হারিমে ইসলাম) | Sacred perimeter/fold of Islam (p. 282) |
+| حضرت شاہ عبدالقادرؒ | হযরত শাহ আবদুল কাদের ﵀ | Shah Abdul Qadir Dehlawi (follow source honorifics strictly; p. 285) |
+| اسلامی مذاق / اختلافِ مذاق | ইসলামি রুচিবোধ (ইসলামি মাযাক) / রুচিবোধের পার্থক্য (ইখতিলাফে মাযাক) | Religious/spiritual sensibility (p. 283) |
+| قفسِ عنصری | পার্থিব দেহপিঞ্জর (কাফাসে উনসুরি) | Elemental bodily cage (p. 284) |
+| حواسِ ظاہرہ | বাহ্যিক ইন্দ্রিয়সমূহ (হাওয়াসে যাহিরা) | Outward senses (p. 284) |
+| الزام دینا (مناظرہ/کلام میں) | অকাট্য যুক্তিতে নিরুত্তর করা (ইলযাম দেওয়া) | Kalam/debate sense — avoid false friend `অভিযোগ করা` (p. 285) |
+| عطاء و منع | দান করা ও তা রুদ্ধ রাখা (আতা ও মান') | Divine bestowing and withholding — avoid `বারণ করা` (p. 285) |
+| تفسیر فتح العزیز | *তাফসিরে ফাতহুল আজিজ* | Shah Abdul Aziz Dehlawi's tafsir (p. 286) |
+| ابو بکر رازیؒ / جصاص | আবু বকর রাযি ﵀ / জাসসাস | Imam al-Jassas (print slip `حصاص` on p. 286; follow source honorifics strictly) |
+| احکام القرآن | *আহকামুল কুরআন* | Imam al-Jassas's work (p. 286) |
+| ثنویہ | সানাউইয়্যাহ (দ্বৈতবাদী) | Dualist sect (p. 286) |
+| صابئیہ / صابئین | সাবিয়্যাহ / সাবিয়ি | Sabian sect (pp. 286–287) |
+| شہرستانی | শাহরাস্তানি | Al-Shahrastani (p. 287) |
+| ملل و نحل | *মিলাল ও নিহাল* | Al-Shahrastani's *al-Milal wal-Nihal* (p. 287) |
+| تشبیہ / تشبہ | *তাশবিহ* (অন্যকে সাদৃশ্য দেওয়া) / *তাশাব্বুহ* (নিজে সাদৃশ্য ধারণ করা) | Ibn al-Qayyim's distinction in shirk (p. 286) |
+| قبلۂ توجہ | মনোযোগের কেন্দ্রবিন্দু (কিবলায়ে তাওয়াজ্জুহ) | Focus/object of devotional orientation (p. 288) |
+| تجرد | বস্তু-নিরপেক্ষ নিরাকারত্ব (তাজাররুদ) | Immaterial transcendence (p. 288) |
+| بندۂ اسباب | উপকরণসমূহের দাস (বান্দায়ে আসবাব) | Treatise contrast with `بندۂ خدا` (p. 290) |
+| ذہول / انقباض | বিস্মৃতি ও উদাসীনতা (যুহুল) / সংকোচ ও অপ্রসন্নতা (ইনকিবায) | Spiritual states toward remembrance of Allah (p. 290) |
+| نذر و نیاز | নযর-নেয়ায (মানত ও উৎসর্গ) | Votive offerings (p. 290) |
+| شرک فی العبادۃ | *শিরক ফিল-ইবাদাত* (ইবাদতে শিরক) | Counterpart to `توحید فی العبادۃ` (p. 291) |
+| توحید الوہیت | *তাওহিদে উলুহিয়্যাত* (খোদাত্ব বা পরম ইলাহ হওয়ার একত্ব) | Paired with `توحید فی العبادۃ` (p. 291) |
