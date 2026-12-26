@@ -1476,3 +1476,24 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | آزر | আযর | Father of Prophet Ibrahim ﵇ (distinct from `আজর` = reward; Hadith 620, pp. 313–314) |
 | کفر نما افعال | কুফরসদৃশ (কুফর-নুমা) কর্মকাণ্ড | Fn 618 cont. (p. 313) |
 | تخفیفِ عذاب / عذاب کے تخفیف | আজাব লাঘব (তাখফিফ) | Fn 621 (p. 314) |
+| الرد على البکری | *আর-রাদ্দ আলাল বাকরি* | Shorthand of Ibn Taymiyyah's *Kitab al-Radd 'ala al-Bakri* (Fn 622, p. 316) |
+| ابوجہل | আবু জাহল | Hadith 623 (p. 317) |
+| عبداللہ بن امیہ | আবদুল্লাহ ইবনে উমাইয়্যাহ | Hadith 623 (p. 317) |
+| عبدالمطلب | আবদুল মুত্তালিব | Grandfather of the Prophet ﷺ (Hadith 623, p. 317) |
+| حضرت لوط علیہ السلام | হযরত লুত ﵇ | Prophet Lut ﵇ (Fn 622 cont., p. 316; follow source honorifics strictly) |
+| محاجۃ | ওকালতি ও যুক্তি পেশ করা (মুহাজ্জাহ) | Pleading/disputation (Fn 622 cont., p. 316) |
+| روحِ ایمانی | ঈমানের প্রাণশক্তি (রুহে ঈমানি) | Spirit/essence of faith validating righteous deeds (p. 318) |
+| شامتِ کفر | কুফরের অশুভ প্রভাব (শামাতে কুফর) | Baleful blight/effect of disbelief (p. 318) |
+| میزانِ آخرت | আখিরাতের দাঁড়িপাল্লা (মিযানে আখিরাত) | Scale of the Hereafter (p. 318) |
+| ذی مقدار | পরিমাণ ও ভরবিশিষ্ট (যি-মিকদার) | Possessing measurable substance/weight (p. 318) |
+| آئینِ رحمت | রহমতের বিধান (আইনে রহমত) | Dispensation of divine mercy (p. 318) |
+| نجاتِ ابدی | চিরন্তন মুক্তি (নাজাতে আবদি) | Eternal salvation (p. 318) |
+| فوزِ عظیم | *ফাওযুন আযিম* (মহাসাফল্য) | Supreme triumph / salvation in the Quran (p. 318) |
+| فضلِ ایزدی | আল্লাহর অনুগ্রহ (ফযলে ইযদি) | Divine grace/bounty (p. 318) |
+| شانِ رحمت | রহমতের মহিমা (শানে রহমত) | Parallel to `آئینِ رحمت` (p. 321) |
+| علی الحساب | অগ্রিম পাওনা হিসেবে (আলাল-হিসাব) | Advance/on-account settlement of worldly rewards (p. 321) |
+| فارس و روم | পারস্য ও রোম | Persia and Byzantium/Rome (Hadith 624, p. 323) |
+| سعد بن ابراہیم | সাদ ইবনে ইবরাহিম | Tabi'i narrator (Hadith 627, p. 324) |
+| مصعب بن عمیر | মুসআব ইবনে উমাইর | Companion, martyr of Uhud (Hadith 627, p. 324; follow source honorifics strictly) |
+| عتبة بن يقظان | উতবাহ ইবনে ইয়াকযান | Weak narrator in *al-Mustadrak* (printed `عتبة يقظان`, Hadith 628, p. 325) |
+| تقریبِ استدلال | দলিল গ্রহণের যুক্তিসূত্র (তাকরিবে ইসতিদলাল) | Logical bridge of textual proof (Fn 628, p. 324) |
