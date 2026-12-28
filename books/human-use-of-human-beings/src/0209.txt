@@ -1,0 +1,9 @@
+may change without notice from a chess-playing machine into a machine doing a totally different task. On the other hand, a chess-playing machine with the rules built in as constraints may still be a learning machine as to tactics and policies.
+
+The reader may wonder why we are interested in chess-playing machines at all. Are they not merely another harmless little vanity by which experts in design seek to show off their proficiency to a world which they hope will gasp and wonder at their accomplishments? As an honest man, I cannot deny that a certain element of ostentatious narcissism is present in me, at least. However, as you will soon see, it is not the only element active here, nor is it that which is of the greatest importance to the non-professional reader.
+
+Mr. Shannon has presented some reasons why his researches may be of more importance than the mere design of a curiosity, interesting only to those who are playing a game. Among these possibilities, he suggests that such a machine may be the first step in the construction of a machine to evaluate military situations and to determine the best move at any specific stage. Let no man think that he is talking lightly. The great book of von Neumann and Morgenstern on the Theory of Games has made a profound impression on the world, and not least in Washington. When Mr. Shannon speaks of the development of military tactics, he is not talking moonshine, but is discussing a most imminent and dangerous contingency.
+
+In the well-known Paris journal, *Le Monde*, for December 28, 1948, a certain Dominican friar, Père Dubarle, has written a very penetrating review of my book *Cybernetics*. I shall quote a suggestion of his which goes beyond the implications of the chess-playing machine grown up and encased in a suit of armor.
+
+> One of the most fascinating prospectives thus opened is

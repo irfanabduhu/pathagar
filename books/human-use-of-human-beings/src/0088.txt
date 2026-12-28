@@ -1,0 +1,7 @@
+## IV. The Mechanism of Language
+
+I have already pointed out how language is perhaps the most distinctive feature of man as compared with the lower animals. In this chapter, I wish to show nevertheless that language is not an exclusive attribute of man, but is one which he may share to a certain degree with the machines he has constructed. I wish to show that man's preoccupation with language most certainly represents a possibility which is built into him, and which is not built into his nearest relatives, the great apes. Nevertheless, I shall show that it is built in only as a possibility which must be made good by learning.
+
+We ordinarily think of communication and of language as being directed from person to person. However, it is quite possible for a person to talk to a machine, a machine to a person, and a machine to a machine. In the wilder stretches of our own West and of Northern Canada, there are many possible power sites remote from any settlement where the workers can live, and too small to justify the foundation of new settlements on their own account, though not so small that the power systems are able to neglect them. It is thus desirable to operate these stations in a way that does not involve a resident staff, and in fact leaves the stations unattended for months between the consecutive rounds of a supervising engineer.
+
+To accomplish this, two things are necessary. One of these is the introduction of automatic machinery; making it

@@ -1,0 +1,10 @@
+## Preface
+
+Some two years ago I published a book entitled *Cybernetics, or Control and Communication in the Animal and the Machine*. In this book, I developed what seemed to me to be a new point of view with respect to communication and its importance both in the machine and the living organism. Upon the publication of this book which possesses a rather forbidding mathematical core, some of my friends urged upon me that I should write a related book for the layman, in which I should avoid mathematical symbolism and ideas as much as possible, and in which I should emphasize the not inconsiderable social consequences of my point of view.
+
+I have accordingly done so, and the present book is the result. In its writing I have been continually helped and supported by the criticism of my friends. Among them I should like to mention especially Dr. Arturo Rosenblueth, of the Instituto Nacional de Cardiologia in Mexico; Professors Jerome Wiesner, Karl Deutsch, and Georgio de Santillana of the Massachusetts Institute of Technology; and Professor Manuel Vallarta of the National University of Mexico.
+
+Above all, I want to pay tribute to the continued understanding help of my secretary, Mrs. Margaret Pickering Zemurray, who has not merely seen the mechanical part of the book through with the utmost care, but has also given me the help of her literary judgment.
+
+Instituto Nacional de Cardiologia, Mexico
+October 12, 1949

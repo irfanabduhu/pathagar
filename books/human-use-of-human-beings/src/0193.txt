@@ -1,0 +1,7 @@
+## XI. Some Communication Machines and Their Future
+
+We have just been considering the general problem of the systematic mechanization of the operation of decision in the industries, and of the impact of all this on humanity. I now wish to discuss a few machines in whose suggestion or design I have played a personal part and which are associated with rather special problems concerning communication. The first of these machines was designed as an illustration to an earlier piece of work which had been done on a theoretical basis some years ago by my colleagues Dr. Arturo Rosenbluth and Mr. Julian Bigelow. In this work, we conjectured that the mechanism of voluntary activity was of a feedback nature, and accordingly, we sought in the human voluntary activity for the phenomena of breakdown which feedback mechanisms exhibit when they are overloaded.
+
+The simplest type of breakdown exhibits itself as an oscillation in a goal-seeking process which appears only when that process is actively invoked. This corresponds rather closely to the human phenomenon known as *intention tremor*, in which, for example, when the patient reaches for a glass of water, his hand swings wider and wider, and he cannot lift up the glass.
+
+There is another type of human tremor which is in some ways diametrically opposite to intention tremor. It is known as *Parkinsonianism*, and is familiar to all of us as the shaking palsy of old men. Here the patient displays the tremor even at rest; and, in fact, if the disease is not too greatly marked,

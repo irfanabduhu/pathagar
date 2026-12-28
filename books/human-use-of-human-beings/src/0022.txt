@@ -1,0 +1,1 @@
+will be a measure of disorder, and will be a negative number. It can be made artificially positive by adding a constant quantity, or starting from some value other than zero. This measure of disorder is known to the statistical mechanicist as *entropy*, and almost never spontaneously decreases in an isolated system. This again is the second law of thermodynamics.

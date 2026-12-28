@@ -1,0 +1,9 @@
+the parts seldom involves much difficulty of a nature which does not lend itself to easy mathematical formulation and solution. This is an example of the way in which the art of invention is conditioned by the existing means.
+
+In the third quarter of the last century, when the electric motor began to be employed in industry, it was at first supposed to be nothing more than an alternative device for carrying out existing industrial techniques. It was probably not foreseen that its final effect would be to give rise to a new concept of the factory.
+
+That other great electrical invention, the vacuum tube, has had a similar history. Before the invention of the vacuum tube, it was a matter of a large number of separate tasks of design to develop the regulation of systems of great power. Indeed, most of the regulatory means employed did not involve a particularly low level of power. There were exceptions to this lack of development of methods of control, but they were in specific fields, such as the steering of ships.
+
+As late as 1915, I crossed the ocean on one of the old ships of the American Line. It belonged to the transitional period when ships still carried sails and the masts on which to stretch them, as well as a pointed bow to carry a bowsprit. In a well-deck not far aft of the main superstructure, there was a formidable engine, consisting of four or five six-foot wheels with hand-spokes. These wheels were supposed to be the method of controlling the ship when its automatic steering engine had broken down. In a storm, it would have taken ten men or more, exerting their full strength, to keep that great ship on its course.
+
+This was not the usual method of control of the ship, but an emergency replacement, or as sailors call it, a "jury steering wheel." For normal control, the ship carried, as had all other large ships for years, a steering engine which translated the relatively small forces of the quartermaster at the

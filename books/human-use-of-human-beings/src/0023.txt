@@ -1,0 +1,7 @@
+## II. Progress and Entropy
+
+One of the first problems which comes up in this book is that of *progress*. It involves essentially an assessment of the direction of change of the world according to certain values. One mode of assessment, as we shall see, is connected with statistical mechanics, and on the basis of this mode of assessment the tendency of the world as a whole is downward. We shall also see that this mode of assessment is not necessarily that which is relevant to our normal human schemes of moral values. Nevertheless, these schemes of moral values are at the present time too often associated with a belief in progress. This has neither deep philosophical roots nor good supporting scientific evidence.
+
+The dispute between optimism and pessimism is as old as civilization. Each generation has brought those who have seen in the progress of time nothing more than a falling-off from a Golden Age, and a downhill progress into an Age of Iron; and each generation has likewise seen those who have counted those improvements which their contemporaries have made and have found them good.
+
+At the present time, both of these tendencies towards pessimism and optimism have taken on a peculiar poignancy, and have made claims of the backing of the contemporary scientific thought. In the case of the pessimists, the scientific idea which has seemed most in accordance with their interpretation of the universe is that of *entropy* which we have mentioned in the appendix to the last chapter. This notion

@@ -1,0 +1,9 @@
+*Cybernetics*,[2] which I christened in an earlier book. Its name signifies the art of pilot or steersman. Let it be noted that the word "governor" in a machine is simply the latinized Greek word for steersman.
+
+It is the thesis of this book that society can only be understood through a study of the messages and the communication facilities which belong to it; and that in the future development of these messages and communication facilities, messages between man and machines, between machine and man, and between machine and machine, are destined to play an ever-increasing part.
+
+To indicate the rôle of the message in man, let us compare human activity with activity of a very different sort; namely, the activity of the little figures which dance on the top of a music box. These figures dance in accordance with a pattern, but it is a pattern which is set in advance, and in which the past activity of the figures has practically nothing to do with the pattern of their future activity. There is a message, indeed; but it goes from the machinery of the music box to the figures, and stops there. The figures themselves have not a trace of any communication with the outer world, except this one-way stage of communication with the music box. They are blind, deaf, and dumb, and cannot vary their activity in the least from the conventionalized pattern.
+
+Contrast with them the behavior of man, or indeed of any moderately intelligent animal such as a kitten. I call to the kitten and it looks up. I have sent it a message which it has received by its sensory organs, and which it registers in action. The kitten is hungry and lets out a pitiful wail. This time it is the sender of a message. The kitten bats at a swinging spool. The spool swings to the left, and the kitten
+
+[2] *Cybernetics, or Control and Communication in the Animal and the Machine;* 1949, The Technology Press of M. I. T., Cambridge; John Wiley & Sons, New York; and Hermann et Cie, Paris.
