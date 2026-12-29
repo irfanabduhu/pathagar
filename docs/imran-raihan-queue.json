@@ -271,9 +271,10 @@
       "url": "https://www.youtube.com/watch?v=L5tohdUKUZQ",
       "duration_sec": 3989,
       "title_hint": "Professor Muhammad Yusuf Siddique - Childhood Memories and Educational Life. A rare find of Arabi...",
-      "status": "pending",
-      "book_id": null,
-      "note": ""
+      "status": "done",
+      "book_id": "professor-yusuf-siddique-interview",
+      "note": "",
+      "title_bn": "প্রফেসর মুহাম্মাদ ইউসুফ সিদ্দিক: শৈশব স্মৃতি, শিক্ষাজীবন ও শিলালিপির সন্ধান"
     },
     {
       "index": 26,
@@ -292,9 +293,10 @@
       "url": "https://www.youtube.com/watch?v=0xl5vhju86U",
       "duration_sec": 3055,
       "title_hint": "Conquest of Mecca - History and Significance",
-      "status": "pending",
-      "book_id": null,
-      "note": ""
+      "status": "done",
+      "book_id": "mokka-bijoy-itihas-o-tatporjo",
+      "note": "",
+      "title_bn": "মক্কা বিজয়: ইতিহাস ও তাৎপর্য"
     },
     {
       "index": 28,
