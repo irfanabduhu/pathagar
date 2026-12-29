@@ -238,9 +238,10 @@
       "url": "https://www.youtube.com/watch?v=kG2FmIPGYD0",
       "duration_sec": 414,
       "title_hint": "Reminiscing about Muslim civilization in Miyawaki Forest",
-      "status": "pending",
-      "book_id": null,
-      "note": ""
+      "status": "done",
+      "book_id": "miyawaki-foreste-muslim-shobhyota",
+      "note": "",
+      "title_bn": "মিয়াওয়াকি ফরেস্টে মুসলিম সভ্যতার স্মৃতি রোমন্থন"
     },
     {
       "index": 23,
@@ -248,9 +249,10 @@
       "url": "https://www.youtube.com/watch?v=sK3WBkdsYiQ",
       "duration_sec": 199,
       "title_hint": "The history book that everyone should have in their collection",
-      "status": "pending",
-      "book_id": null,
-      "note": ""
+      "status": "done",
+      "book_id": "itihaser-je-boiti-shobar-shongrohe",
+      "note": "",
+      "title_bn": "ইতিহাসের যে বইটি সবার সংগ্রহে থাকা উচিত"
     },
     {
       "index": 24,
@@ -258,9 +260,10 @@
       "url": "https://www.youtube.com/watch?v=6YqejKp_LLc",
       "duration_sec": 741,
       "title_hint": "Friends in the Voice of Mukhtar Masood. Book Introduction, Part -5.",
-      "status": "pending",
-      "book_id": null,
-      "note": ""
+      "status": "done",
+      "book_id": "mukhtar-masuder-awaze-dost",
+      "note": "",
+      "title_bn": "মুখতার মাসউদের ‘আওয়াজে দোস্ত’ (বই পরিচিতি, পর্ব ৫)"
     },
     {
       "index": 25,
@@ -278,9 +281,10 @@
       "url": "https://www.youtube.com/watch?v=2QBaMOR86z0",
       "duration_sec": 296,
       "title_hint": "A day at the shrine of Sharfuddin Abu Tawamah. The gist. Imran Raihan",
-      "status": "pending",
-      "book_id": null,
-      "note": ""
+      "status": "done",
+      "book_id": "abu-tawamahr-dorsgahe-ekdin",
+      "note": "",
+      "title_bn": "শরফুদ্দিন আবু তাওয়ামাহ ﵀-এর দরসগাহে একদিন"
     },
     {
       "index": 27,
@@ -318,9 +322,10 @@
       "url": "https://www.youtube.com/watch?v=PceirFw6GPY",
       "duration_sec": 950,
       "title_hint": "Discussion on the history of Feni. Footprints of the past on the path to Feni, Part 3.",
-      "status": "pending",
-      "book_id": null,
-      "note": ""
+      "status": "done",
+      "book_id": "fenir-itihas-o-bijoysingho-dighi",
+      "note": "",
+      "title_bn": "ফেনীর ইতিহাস প্রসঙ্গে আলোচনা (ফেনীর পথে অতীতের পদচিহ্ন, পর্ব ৩)"
     },
     {
       "index": 31,
