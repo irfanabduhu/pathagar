@@ -74,9 +74,10 @@
       "url": "https://www.youtube.com/watch?v=-FftCVExBf0",
       "duration_sec": 450,
       "title_hint": "A Brief Discussion on the Book: Amar Asatiza - Sriti O Onubhuti",
-      "status": "pending",
-      "book_id": null,
-      "note": ""
+      "status": "done",
+      "book_id": "amar-asatiza-porichiti",
+      "note": "",
+      "title_bn": "আমার আসাতিযা: স্মৃতি ও অনুভূতি বইটি নিয়ে সংক্ষিপ্ত আলোচনা"
     },
     {
       "index": 8,
