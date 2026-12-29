@@ -228,9 +228,10 @@
       "url": "https://www.youtube.com/watch?v=I66iq2aUKj4",
       "duration_sec": 8656,
       "title_hint": "কিতাবের রাজ্যে একদিন",
-      "status": "pending",
-      "book_id": null,
-      "note": ""
+      "status": "done",
+      "book_id": "kitaber-rajye-ekdin",
+      "note": "",
+      "title_bn": "কিতাবের রাজ্যে একদিন"
     },
     {
       "index": 22,
