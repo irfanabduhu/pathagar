@@ -151,9 +151,10 @@
       "url": "https://www.youtube.com/watch?v=4K3mX2olI5Q",
       "duration_sec": 1395,
       "title_hint": "An Introduction to Selected Seerah Books Written and Translated in Arabic",
-      "status": "pending",
-      "book_id": null,
-      "note": ""
+      "status": "done",
+      "book_id": "arbi-bhashay-seerat-grontho-porichiti",
+      "note": "",
+      "title_bn": "আরবি ভাষায় রচিত ও অনূদিত কয়েকটি সীরাত গ্রন্থের পরিচিতি"
     },
     {
       "index": 15,
