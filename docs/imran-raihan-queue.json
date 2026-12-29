@@ -30,9 +30,10 @@
       "url": "https://www.youtube.com/watch?v=VyckOv9Is_U",
       "duration_sec": 408,
       "title_hint": "Reminiscing about childhood by the light of a hurricane lamp",
-      "status": "pending",
-      "book_id": null,
-      "note": ""
+      "status": "done",
+      "book_id": "harikener-aloy-chhotobelar-smriticharon",
+      "note": "",
+      "title_bn": "হারিকেনের আলোয় ছোটবেলার স্মৃতিচারণ"
     },
     {
       "index": 4,
@@ -40,9 +41,10 @@
       "url": "https://www.youtube.com/watch?v=PpPxTux-WdY",
       "duration_sec": 423,
       "title_hint": "Barind Tract - A Brief Overview and History",
-      "status": "pending",
-      "book_id": null,
-      "note": ""
+      "status": "done",
+      "book_id": "borendrobhumi-porichiti-o-itihas",
+      "note": "",
+      "title_bn": "বরেন্দ্রভূমি: সংক্ষিপ্ত পরিচিতি ও ইতিহাস"
     },
     {
       "index": 5,
