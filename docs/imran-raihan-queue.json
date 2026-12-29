@@ -217,9 +217,10 @@
       "url": "https://www.youtube.com/watch?v=p2863xMBcwU",
       "duration_sec": 2600,
       "title_hint": "The Routes of the Hajj Pilgrimage",
-      "status": "pending",
-      "book_id": null,
-      "note": ""
+      "status": "done",
+      "book_id": "hajj-jatrar-pothgulo",
+      "note": "",
+      "title_bn": "হজযাত্রার পথগুলো"
     },
     {
       "index": 21,
