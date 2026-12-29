@@ -13,9 +13,11 @@
     <section class="text" lang="bn"{{ if .Params.has_bn }} data-pagefind-body data-pagefind-meta="title:{{ $b.title_bn }} — পৃষ্ঠা {{ .Params.page_no_bn }}"{{ end }}>
       {{ if .Params.has_bn }}{{ .Params.bn_html | safeHTML }}{{ else }}<p class="missing">এই পৃষ্ঠার অনুবাদ এখনো হয়নি।</p>{{ end }}
     </section>
+    {{ if ne $b.lang "bn" }}
     <section class="text src-col src-{{ $b.lang_script }}" lang="{{ $b.lang }}" dir="{{ $b.lang_dir }}">
       {{ .Params.src_html | safeHTML }}
     </section>
+    {{ end }}
   </div>
   {{ partial "pager.html" .Params.pager }}
 {{ end }}

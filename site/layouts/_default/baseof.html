@@ -43,10 +43,12 @@
           <button type="button" data-theme-pick="auto" role="radio">সিস্টেম</button><button type="button" data-theme-pick="light" role="radio">লাইট</button><button type="button" data-theme-pick="dark" role="radio">ডার্ক</button><button type="button" data-theme-pick="black" role="radio" title="OLED স্ক্রিনের জন্য">নাইট</button>
         </span>
       </div>
+      {{ if not (and $b (eq $b.lang "bn")) }}
       <div class="pref">
         <span>মূল {{ with $b }}{{ .lang_name_bn }}{{ else }}পাঠ{{ end }}</span>
         <span class="seg"><button type="button" id="src-toggle" role="switch" aria-checked="false"><span class="src-off">দেখান</span><span class="src-on">লুকান</span></button></span>
       </div>
+      {{ end }}
     </div>
     {{ if $reading }}{{ partial "booknav.html" . }}{{ end }}
     <main>

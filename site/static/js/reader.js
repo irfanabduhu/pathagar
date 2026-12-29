@@ -33,9 +33,9 @@
 
   // Original text beside the translation
   const src = document.getElementById("src-toggle");
-  const syncSrc = () => src.setAttribute("aria-checked", String(root.dataset.src === "on"));
+  const syncSrc = () => src?.setAttribute("aria-checked", String(root.dataset.src === "on"));
   syncSrc();
-  src.addEventListener("click", () => {
+  src?.addEventListener("click", () => {
     if (root.dataset.src === "on") delete root.dataset.src;
     else root.dataset.src = "on";
     store.set("pathagar:src", root.dataset.src || "off");

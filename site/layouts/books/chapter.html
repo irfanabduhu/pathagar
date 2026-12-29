@@ -16,9 +16,11 @@
         <section class="text" lang="bn">
           {{ with .bn_html }}{{ . | safeHTML }}{{ else }}<p class="missing">এই অংশের অনুবাদ এখনো হয়নি।</p>{{ end }}
         </section>
+        {{ if ne $b.lang "bn" }}
         <section class="text src-col src-{{ $b.lang_script }}" lang="{{ $b.lang }}" dir="{{ $b.lang_dir }}">
           {{ .src_html | safeHTML }}
         </section>
+        {{ end }}
       </div>
     </div>
   {{ end }}
