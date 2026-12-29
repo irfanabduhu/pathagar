@@ -206,9 +206,10 @@
       "url": "https://www.youtube.com/watch?v=1husc434oOI",
       "duration_sec": 540,
       "title_hint": "A unique example of Maulana Abdul Malek's research",
-      "status": "pending",
-      "book_id": null,
-      "note": ""
+      "status": "done",
+      "book_id": "maolana-abdul-malek-gobeshonar-dristanto",
+      "note": "",
+      "title_bn": "মাওলানা আবদুল মালেক সাহেবের গবেষণার একটি অনন্য দৃষ্টান্ত"
     },
     {
       "index": 20,
