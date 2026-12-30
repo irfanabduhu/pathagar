@@ -233,7 +233,7 @@ def build_chapters(
 
     for i, ch in enumerate(chapters, 1):
         ch.no = i
-        # Contents list each sub-heading once, and not the chapter's own title again.
-        seen = {ch.title_bn or ch.title_src}
-        ch.subs = [s for s in ch.subs if not ((t := s.title_bn or s.title_src) in seen or seen.add(t))]
+        # A heading stacked twice on one page lists once. The same title on another page is a new section.
+        seen = {(ch.title_bn or ch.title_src, ch.segments[0].page)}
+        ch.subs = [s for s in ch.subs if not ((k := (s.title_bn or s.title_src, s.page)) in seen or seen.add(k))]
     return chapters
