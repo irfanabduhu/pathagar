@@ -2,7 +2,7 @@
   {{ $lib := hugo.Data.library }}
   <section class="intro">
     <h1>{{ .Site.Params.siteName }}</h1>
-    <p>{{ .Site.Params.tagline }} {{ $lib.total_books_bn }}টি বই, {{ $lib.talk_count_bn }}টি বক্তৃতা ও প্রবন্ধ।</p>
+    <p>{{ .Site.Params.tagline }} {{ $lib.total_books_bn }}টি বই, {{ $lib.articles.count_bn }}টি প্রবন্ধ, {{ $lib.videos.count_bn }}টি ভিডিও।</p>
     {{ partial "disclaimer.html" . }}
   </section>
 
@@ -21,11 +21,16 @@
     <ol id="search-results" class="results"></ol>
   </section>
 
+  <nav class="seg tabs" aria-label="বিভাগ">
+    <a href="#books" aria-current="true">বই</a><a href="#articles">প্রবন্ধ</a><a href="#videos">ভিডিও</a>
+  </nav>
+
   <section id="continue" hidden>
     <h2 class="shelf-h">পড়া চালিয়ে যান</h2>
     <ul class="list"></ul>
   </section>
 
+  <div class="tab" id="tab-books">
   {{ with $lib.recent }}
   <h2 class="shelf-h">সম্প্রতি যোগ হয়েছে</h2>
   <ul class="list">
@@ -55,21 +60,36 @@
     {{ end }}
   </div>
 
-  {{ with $lib.talks }}
-  <h2 class="shelf-h">বক্তৃতা ও প্রবন্ধ</h2>
+  </div>
+
+  <div class="tab" id="tab-articles" hidden>
   <div class="shelf">
-    {{ range . }}
-      <details class="author">
+    {{ range $lib.articles.authors }}
+      <details class="author" open>
         <summary><span class="who">{{ .author }}</span><span class="n">{{ .count_bn }}</span></summary>
         <ul class="list">
           {{ range .books }}
-            <li data-lang="{{ .lang }}"><a href="{{ .url | relURL }}" data-book="{{ .id }}" data-name="{{ .title_bn }} {{ .name }}"><span class="t">{{ .title_bn }}</span><span class="p">{{ .kind_bn }}</span></a></li>
+            <li><a href="{{ .url | relURL }}" data-book="{{ .id }}" data-name="{{ .title_bn }} {{ .name }}"><span class="t">{{ .title_bn }}</span></a></li>
           {{ end }}
         </ul>
       </details>
     {{ end }}
   </div>
-  {{ end }}
+  </div>
+  <div class="tab" id="tab-videos" hidden>
+  <div class="shelf">
+    {{ range $lib.videos.authors }}
+      <details class="author" open>
+        <summary><span class="who">{{ .author }}</span><span class="n">{{ .count_bn }}</span></summary>
+        <ul class="list">
+          {{ range .books }}
+            <li><a href="{{ .url | relURL }}" data-book="{{ .id }}" data-name="{{ .title_bn }} {{ .name }}"><span class="t">{{ .title_bn }}</span></a></li>
+          {{ end }}
+        </ul>
+      </details>
+    {{ end }}
+  </div>
+  </div>
 {{ end }}
 
 {{ define "scripts" }}

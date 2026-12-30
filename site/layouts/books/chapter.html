@@ -7,7 +7,7 @@
     {{ if not $single }}<p class="no">অধ্যায় {{ .Params.chapter_no_bn }} / {{ .Params.chapter_total_bn }}</p>{{ end }}
     <h1>{{ if $single }}{{ $b.title_bn }}{{ else }}{{ .Params.chapter_title }}{{ end }}</h1>
     {{ with .Params.chapter_title_src }}<p class="src src-{{ $b.lang_script }}" lang="{{ $b.lang }}" dir="{{ $b.lang_dir }}">{{ . }}</p>{{ end }}
-    {{ if $b.kind_bn }}<p class="small links">{{ $b.author_bn }} · <a href="{{ $b.source_url }}" target="_blank" rel="noopener">{{ if eq $b.kind_bn "বক্তৃতা" }}ভিডিও দেখুন{{ else }}মূল প্রবন্ধ{{ end }}</a></p>{{ end }}
+    {{ if $b.kind_bn }}<p class="small links">{{ $b.author_bn }} · <a href="{{ $b.source_url }}" target="_blank" rel="noopener">{{ if eq $b.kind_bn "ভিডিও" }}ভিডিও দেখুন{{ else }}মূল প্রবন্ধ{{ end }}</a></p>{{ end }}
     {{ partial "disclaimer.html" . }}
   </header>
   {{ range .Params.segments }}

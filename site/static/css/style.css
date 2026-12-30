@@ -209,3 +209,9 @@ details.author ul.list a{padding:9px 0 9px 1em}
 .plain h1{font-size:1.5em;margin-bottom:.6em}
 .links a+a{margin-left:1.4em}
 .srcline{margin:28px 0 0;font-size:.8rem}.srcline a{color:var(--faint)}
+
+/* Home page tabs */
+nav.tabs{display:flex;margin:1.5rem 0}
+nav.tabs a{flex:1;text-align:center;padding:.5rem;text-decoration:none;color:inherit}
+nav.tabs a[aria-current="true"]{color:var(--accent);border-bottom:2px solid var(--accent)}
+.tab[hidden]{display:none}

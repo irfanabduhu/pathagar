@@ -69,9 +69,22 @@
   focusSearch();
   addEventListener("hashchange", focusSearch); // header search button while already on the home page
 
+  // Tabs: বই, প্রবন্ধ, ভিডিও. The hash keeps the choice across reload and back.
+  const tabs = [...document.querySelectorAll(".tabs a")];
+  const showTab = () => {
+    if (location.hash === "#q") return; // header search button: leave the tab as it is
+    const current = tabs.find((a) => a.hash === location.hash) || tabs[0];
+    for (const a of tabs) {
+      a.setAttribute("aria-current", String(a === current));
+      document.getElementById(`tab-${a.hash.slice(1)}`).hidden = a !== current;
+    }
+  };
+  showTab();
+  addEventListener("hashchange", showTab);
+
   // Language filter
   const pills = [...document.querySelectorAll(".filters [data-lang]")];
-  const authors = [...document.querySelectorAll("details.author")];
+  const authors = [...document.querySelectorAll("#tab-books details.author")];
   for (const pill of pills) {
     pill.addEventListener("click", () => {
       const lang = pill.dataset.lang;
