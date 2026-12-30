@@ -49,7 +49,7 @@ def book_summary(b: Book) -> dict:
         "lang_script": b.lang_script,
         "source_type": b.source_type,
         # source_type "web" is a talk or an article, not a book: its own shelf, no page numbers.
-        "kind_bn": ("ভিডিও" if "youtu" in b.source_url else "প্রবন্ধ") if b.source_type == "web" else "",
+        "kind_bn": ("বক্তৃতা" if "youtu" in b.source_url else "প্রবন্ধ") if b.source_type == "web" else "",
         "source_url": b.source_url,
         "source_type_bn": SOURCE_TYPE_BN.get(b.source_type, b.source_type),
         "category": b.category or "অন্যান্য",
@@ -125,7 +125,7 @@ def generate_site(books: list[Book]) -> None:
         "recent": recent,
         "by_author": by_author,
         "articles": tab("প্রবন্ধ"),
-        "videos": tab("ভিডিও"),
+        "videos": tab("বক্তৃতা"),
         "languages": [{"code": code, "name_bn": name} for code, name in languages],
         "categories": categories,
     }

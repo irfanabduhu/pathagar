@@ -97,7 +97,7 @@ For non-Urdu scanned PDFs (e.g., Bangla, English, modern Arabic/Latin print), Mi
 
 ### Talks and articles are not books
 
-A transcribed talk or a web article uses `source_type: "web"`. The site shelves a YouTube talk under the ভিডিও tab and an article under the প্রবন্ধ tab, without page numbers. Never give a book that source type.
+A transcribed talk or a web article uses `source_type: "web"`. The site shelves a YouTube talk under the বক্তৃতা tab and an article under the প্রবন্ধ tab, without page numbers. Never give a book that source type.
 
 ### Books already in Bangla
 

@@ -12,7 +12,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Newsreader:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400&family=Noto+Nastaliq+Urdu:wght@400;700&family=Noto+Serif+Bengali:wght@400;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="{{ "css/style.css" | relURL }}" />
+    <link rel="stylesheet" href="{{ "css/style.css" | relURL }}?v={{ md5 (os.ReadFile "static/css/style.css") }}" />
     <!-- Reader preferences applied before first paint to avoid a flash. -->
     <script>try{var r=document.documentElement,t=localStorage.getItem("pathagar:theme"),f=localStorage.getItem("pathagar:fs");if(t&&t!=="auto")r.dataset.theme=t;if(localStorage.getItem("pathagar:src")==="on")r.dataset.src="on";if(f)r.style.setProperty("--fs",f+"px")}catch(e){}</script>
   </head>
@@ -54,7 +54,7 @@
     <main>
       {{ block "main" . }}{{ end }}
     </main>
-    <script src="{{ "js/reader.js" | relURL }}" defer></script>
+    <script src="{{ "js/reader.js" | relURL }}?v={{ md5 (os.ReadFile "static/js/reader.js") }}" defer></script>
     {{ block "scripts" . }}{{ end }}
   </body>
 </html>

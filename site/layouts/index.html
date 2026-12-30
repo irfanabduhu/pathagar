@@ -2,7 +2,7 @@
   {{ $lib := hugo.Data.library }}
   <section class="intro">
     <h1>{{ .Site.Params.siteName }}</h1>
-    <p>{{ .Site.Params.tagline }} {{ $lib.total_books_bn }}টি বই, {{ $lib.articles.count_bn }}টি প্রবন্ধ, {{ $lib.videos.count_bn }}টি ভিডিও।</p>
+    <p>{{ .Site.Params.tagline }} {{ $lib.total_books_bn }}টি বই, {{ $lib.articles.count_bn }}টি প্রবন্ধ, {{ $lib.videos.count_bn }}টি বক্তৃতা।</p>
     {{ partial "disclaimer.html" . }}
   </section>
 
@@ -21,8 +21,8 @@
     <ol id="search-results" class="results"></ol>
   </section>
 
-  <nav class="seg tabs" aria-label="বিভাগ">
-    <a href="#books" aria-current="true">বই</a><a href="#articles">প্রবন্ধ</a><a href="#videos">ভিডিও</a>
+  <nav class="tabs" aria-label="বিভাগ">
+    <a href="#books" aria-current="true">বই</a><a href="#articles">প্রবন্ধ</a><a href="#videos">বক্তৃতা</a>
   </nav>
 
   <section id="continue" hidden>
@@ -93,5 +93,5 @@
 {{ end }}
 
 {{ define "scripts" }}
-  <script src="{{ "js/home.js" | relURL }}" defer></script>
+  <script src="{{ "js/home.js" | relURL }}?v={{ md5 (os.ReadFile "static/js/home.js") }}" defer></script>
 {{ end }}

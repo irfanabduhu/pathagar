@@ -112,7 +112,7 @@
     const li = document.createElement("li");
     const link = Object.assign(document.createElement("a"), { href: last.url });
     const t = Object.assign(document.createElement("span"), { className: "t", textContent: titleOf(a) });
-    const where = [...last.title.split(" · ")[0].split(" — "), last.mark].filter((s) => s && !a.dataset.name.includes(s)).join(", ");
+    const where = [...last.title.split(" · ")[0].split(" — "), a.closest("#tab-books") ? last.mark : ""].filter((s) => s && !a.dataset.name.includes(s)).join(", ");
     if (where) t.append(Object.assign(document.createElement("small"), { textContent: where }));
     link.append(t);
     li.append(link);

@@ -38,7 +38,7 @@
   <h2>{{ $b.title_bn }}</h2>
   <p class="soft"><span {{ $src }}>{{ $b.name }}</span></p>
   <dl>
-    <dt>{{ if eq $b.kind_bn "ভিডিও" }}বক্তা{{ else }}লেখক{{ end }}</dt><dd>{{ with $b.author_bn }}{{ . }}{{ else }}<span {{ $src }}>{{ $b.author }}</span>{{ end }}</dd>
+    <dt>{{ if eq $b.kind_bn "বক্তৃতা" }}বক্তা{{ else }}লেখক{{ end }}</dt><dd>{{ with $b.author_bn }}{{ . }}{{ else }}<span {{ $src }}>{{ $b.author }}</span>{{ end }}</dd>
     {{ if not $b.kind_bn }}<dt>আকার</dt><dd>{{ $b.total_bn }} পৃষ্ঠা{{ with $book.Params.topic_count_bn }}, {{ . }}টি বিষয়{{ end }}{{ with $book.Params.chapter_count_bn }}, {{ . }}টি অধ্যায়{{ end }}{{ if not $b.complete }}; অনূদিত {{ $b.translated_count_bn }}{{ end }}</dd>{{ end }}
     <dt>মূল ভাষা</dt><dd>{{ $b.lang_name_bn }}</dd>
     {{ with $b.note_bn }}<dt>সংস্করণ</dt><dd>{{ . }}</dd>{{ end }}
