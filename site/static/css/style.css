@@ -19,6 +19,7 @@ main{max-width:calc(var(--measure) + 40px);margin:0 auto;padding:0 20px 72px}
 h1,h2,h3{font-weight:700;line-height:1.4;margin:0}
 /* the original's scripts; dir comes from the markup */
 .src-arabic,.src-farsi{font-family:var(--font-ar),serif}
+.ar{font-family:var(--font-ar),serif;font-size:1.22em;line-height:1}
 .src-urdu{font-family:var(--font-ur),serif;line-height:2.3}
 .src-latin{font-family:var(--font-latin),serif}
 .soft{color:var(--soft)}

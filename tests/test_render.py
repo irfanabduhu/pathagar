@@ -27,6 +27,15 @@ class TestRender(unittest.TestCase):
         html = render_blocks("> … وقال العلماء")
         self.assertIn('<span class="rtl-quote" dir="rtl">… وقال العلماء</span>', html)
 
+    def test_inline_arabic_in_bangla_text_is_wrapped(self) -> None:
+        html = render_blocks("যেমন ﴿وَسَبِّحُوهُ﴾, ﴿وَاذْكُرِ اسْمَ رَبِّكَ﴾ ও «اِقْرَأْ» (পড়ুন)। নবি ﷺ")
+        span = '<span class="ar" dir="rtl" lang="ar">'
+        self.assertIn(f"{span}﴿وَسَبِّحُوهُ﴾</span>, {span}﴿وَاذْكُرِ اسْمَ رَبِّكَ﴾</span>", html)
+        self.assertIn(f"{span}«اِقْرَأْ»</span> (পড়ুন)", html)
+        self.assertTrue(html.endswith("নবি ﷺ</p>"))  # a lone honorific stays as is
+        self.assertNotIn('class="ar"', render_blocks("قال رسول الله"))  # Arabic source pages
+        self.assertNotIn('class="ar"', render_blocks("> ﴿وَسَبِّحُوهُ﴾\n> অনুবাদ"))  # already styled
+
     def test_footnote_paragraph(self) -> None:
         html = render_blocks("মূল কথা।\n\n(১) সূরা বাকারা: ২")
         self.assertIn("<p>মূল কথা।</p>", html)

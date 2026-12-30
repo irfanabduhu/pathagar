@@ -18,6 +18,12 @@ GLUED_HEADING_RE = re.compile(r"([^\n])\n#{1,6}[ \t]+")
 HEADING_LINE_RE = re.compile(r"^#{1,6}\s.*$", re.M)
 HEADING_BLOCK_RE = re.compile(r"^#{1,6}\s+([\s\S]*)$")
 RTL_LINE_RE = re.compile(r"^((?:…[ \t]*)?[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF«].*)$", re.M)
+# Arabic inside a Bangla sentence, with its ﴿﴾ or «» brackets. An ASCII comma ends the run,
+# so two quotes in a list keep their left-to-right order.
+_AR = r"\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFC"
+INLINE_AR_RE = re.compile(rf"[«]*[{_AR}](?:[{_AR} \t.…:!()\-]*[{_AR}])?[»]*")
+AR_LETTER_RE = re.compile(r"[\u0621-\u064A\u0671-\u06D3]")  # excludes lone honorifics like ﷺ
+BENGALI_RE = re.compile(r"[\u0980-\u09FF]")
 BOLD_RE = re.compile(r"\*\*(.+?)\*\*")
 ITALIC_RE = re.compile(r"\*(.+?)\*")
 FOOTNOTE_RE = re.compile(r"^\([০-৯\d]+\)\s")
@@ -31,6 +37,13 @@ PREAMBLE_RE = re.compile(r"^(?:here is the translation|translation:|নিচে
 
 def _decode_basic(text: str) -> str:
     return ENTITY_RE.sub(lambda m: DECODE_ENTITIES[m.group(1)], text)
+
+
+def _wrap_inline_arabic(m: re.Match[str]) -> str:
+    run = m.group(0)
+    if run.startswith("<") or not AR_LETTER_RE.search(run):
+        return run
+    return f'<span class="ar" dir="rtl" lang="ar">{run}</span>'
 
 
 def render_blocks(text: str) -> str:
@@ -68,6 +81,8 @@ def render_blocks(text: str) -> str:
                 body,
             )
             body = body.replace("</span>\n", "</span>")
+        if BENGALI_RE.search(body):  # not for Arabic/Urdu source pages
+            body = re.sub(rf'<span class="rtl-quote".*?</span>|{INLINE_AR_RE.pattern}', _wrap_inline_arabic, body)
         body = body.replace("\n", "<br>")
         body = BOLD_RE.sub(r"<strong>\1</strong>", body)
         body = ITALIC_RE.sub(r"<em>\1</em>", body)
