@@ -15,6 +15,7 @@ from .languages import bn_num
 HEADING_PREFIX_RE = re.compile(r"^#{1,6}\s")
 STRIP_HEADING_RE = re.compile(r"^#+\s+")
 BOLD_WRAP_RE = re.compile(r"^\*\*(.*)\*\*$")
+HARAKAT_RE = re.compile(r"[\u064B-\u065F\u0670]")
 NARRATION_NUM_RE = re.compile(r"^([٠-٩0-9]+)\s*-", re.M)
 
 
@@ -107,6 +108,38 @@ def flat_toc(total: int, read_src: Callable[[int], str], size: int = 10) -> list
     return toc
 
 
+def _is_stub(ch: Chapter) -> bool:
+    """True if the chapter has no text of its own: only headings, the basmalah or a bold label."""
+    for seg in ch.segments:
+        for b in _blocks(seg.bn or seg.src):
+            bare = HARAKAT_RE.sub("", b)
+            basmalah = len(b) < 250 and ("بسم الله" in bare or "বিসমিল্লাহ" in b)
+            label = len(b) < 120 and BOLD_WRAP_RE.match(b)
+            if not (_is_head(b) or basmalah or label):
+                return False
+    return True
+
+
+def _merge(stub: Chapter, ch: Chapter, intro_src: str) -> None:
+    """Put a stub chapter's content at the start of the chapter after it."""
+
+    def join(a: str | None, b: str | None) -> str | None:
+        return "\n\n".join(x for x in (a, b) if x) or None
+
+    segs = list(stub.segments)
+    for seg in ch.segments:
+        if segs and segs[-1].page == seg.page:
+            last = segs.pop()
+            seg = Segment(seg.page, join(last.src, seg.src) or "", join(last.bn, seg.bn))
+        segs.append(seg)
+    ch.segments = segs
+    ch.subs = stub.subs + ch.subs
+    if stub.title_src not in (intro_src, ch.title_src):
+        ch.title_src = f"{stub.title_src} - {ch.title_src}"
+        if stub.title_bn and ch.title_bn and stub.title_bn != ch.title_bn:
+            ch.title_bn = f"{stub.title_bn} - {ch.title_bn}"
+
+
 def build_chapters(
     total: int,
     toc: list[TocHeading],
@@ -184,6 +217,14 @@ def build_chapters(
                     subs=subs,
                 )
             )
+
+    i = 0
+    while i < len(chapters) - 1:
+        if _is_stub(chapters[i]):
+            _merge(chapters[i], chapters[i + 1], intro_src)
+            del chapters[i]
+        else:
+            i += 1
 
     for i, ch in enumerate(chapters, 1):
         ch.no = i

@@ -4,6 +4,12 @@ from scripts.lib.render import render_blocks, validate_bn_markdown
 
 
 class TestRender(unittest.TestCase):
+    def test_footnotes_run_to_end_of_page(self) -> None:
+        html = render_blocks("Body\n\n**টীকা ১:** note\n\nmore note\n\n## Next\n\nBody")
+        self.assertIn('<p class="fn">more note</p>', html)
+        self.assertTrue(html.endswith("<p>Body</p>"))
+        self.assertEqual(render_blocks("Body\n\n---\n\nnote"), '<p>Body</p>\n<p class="fn">note</p>')
+
     def test_headings_paragraphs_quotes_and_emphasis(self) -> None:
         md = (
             "## প্রথম অধ্যায়\n\n"

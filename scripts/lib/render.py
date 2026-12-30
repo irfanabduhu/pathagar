@@ -42,11 +42,17 @@ def render_blocks(text: str) -> str:
     blocks = [b.strip() for b in re.split(r"\n\s*\n", cleaned.strip()) if b.strip()]
 
     rendered: list[str] = []
+    in_footnotes = False  # footnotes sit at the bottom of a page, up to the next heading
     for block in blocks:
+        if block == "---":  # footnote rule in transcribed src/
+            in_footnotes = True
+            continue
+        in_footnotes = in_footnotes or block.startswith("**টীকা")
         tag = "p"
         body = block
         m = HEADING_BLOCK_RE.match(block)
         if m:
+            in_footnotes = False
             tag = "h2"
             body = re.sub(r"^\*\*(.*)\*\*$", r"\1", m.group(1).strip())
         elif block.startswith(">"):
@@ -64,7 +70,7 @@ def render_blocks(text: str) -> str:
         body = BOLD_RE.sub(r"<strong>\1</strong>", body)
         body = ITALIC_RE.sub(r"<em>\1</em>", body)
         # A footnote: "(১) …" or "(1) …" at the start of a paragraph.
-        fn = tag == "p" and FOOTNOTE_RE.match(block)
+        fn = tag == "p" and (in_footnotes or FOOTNOTE_RE.match(block))
         rendered.append(f'<{tag} class="fn">{body}</{tag}>' if fn else f"<{tag}>{body}</{tag}>")
     return "\n".join(rendered)
 

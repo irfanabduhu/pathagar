@@ -33,6 +33,14 @@ class TestChapters(unittest.TestCase):
         self.assertEqual(chapters[2].title_bn, "দ্বিতীয় অধ্যায়")
         self.assertEqual(chapters[2].segments[0].bn, "## দ্বিতীয় অধ্যায়\n\nপাঠ গ")
 
+    def test_heading_only_chapter_merges_into_next(self) -> None:
+        src = {1: "> بِسْمِ اللّٰهِ\n\n## Part\n\n## Chapter\n\nText"}
+        toc = [TocHeading(title="Part", level=1, page=1), TocHeading(title="Chapter", level=1, page=1)]
+        chapters = build_chapters(1, toc, src.__getitem__, lambda n: None)
+        self.assertEqual([c.title_src for c in chapters], ["Part - Chapter"])
+        self.assertEqual([s.page for s in chapters[0].segments], [1])
+        self.assertTrue(chapters[0].segments[0].src.startswith("> "))
+
     def test_flat_toc_groups_pages(self) -> None:
         pages = {i: f"{i} - narration text" for i in range(1, 15)}
         toc = flat_toc(14, pages.__getitem__, size=10)
