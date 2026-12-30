@@ -21,14 +21,14 @@
     <ol id="search-results" class="results"></ol>
   </section>
 
-  <nav class="tabs" aria-label="বিভাগ">
-    <a href="#books" aria-current="true">বই</a><a href="#articles">প্রবন্ধ</a><a href="#videos">বক্তৃতা</a>
-  </nav>
-
   <section id="continue" hidden>
     <h2 class="shelf-h">পড়া চালিয়ে যান</h2>
     <ul class="list"></ul>
   </section>
+
+  <nav class="tabs" aria-label="বিভাগ">
+    <a href="#books" aria-current="true">বই</a><a href="#articles">প্রবন্ধ</a><a href="#videos">বক্তৃতা</a>
+  </nav>
 
   <div class="tab" id="tab-books">
   {{ with $lib.recent }}
