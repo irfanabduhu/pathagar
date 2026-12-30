@@ -17,6 +17,10 @@ class TestRender(unittest.TestCase):
         self.assertIn('<blockquote><span class="rtl-quote" dir="rtl">﴿بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ﴾</span>', html)
         self.assertIn("<em>(সূরা আল-ফাতিহা: ১)</em></blockquote>", html)
 
+    def test_arabic_quote_line_starting_with_ellipsis_is_rtl(self) -> None:
+        html = render_blocks("> … وقال العلماء")
+        self.assertIn('<span class="rtl-quote" dir="rtl">… وقال العلماء</span>', html)
+
     def test_footnote_paragraph(self) -> None:
         html = render_blocks("মূল কথা।\n\n(১) সূরা বাকারা: ২")
         self.assertIn("<p>মূল কথা।</p>", html)
