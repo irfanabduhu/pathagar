@@ -18,6 +18,7 @@
     {{ else }}
       {{ range $toc }}
         {{ $here := eq .no $chapter }}
+        {{ with .part }}<li class="part">{{ . }}</li>{{ end }}
         <li{{ if $here }} aria-current="true"{{ end }}>
           <a href="{{ .url | relURL }}">{{ with .title_bn }}{{ . }}{{ else }}<span {{ $src }}>{{ .title_src }}</span>{{ end }}<span class="p">{{ .printed_bn }}</span></a>
           {{ if and $here .subs }}

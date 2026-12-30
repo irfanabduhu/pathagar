@@ -161,6 +161,7 @@ def load_books(books_root: Path, validate: bool = True) -> tuple[list[Book], lis
                     level=int(h.get("level", 1)),
                     page=int(h["page"]),
                     title_bn=h.get("title_bn"),
+                    part=h.get("part"),
                 )
                 for h in raw_headings
             ]
@@ -172,7 +173,7 @@ def load_books(books_root: Path, validate: bool = True) -> tuple[list[Book], lis
             read_src=book.read_src,
             read_bn=book.read_bn,
             intro_src=intro_src,
-            intro_bn="ভূমিকা",
+            intro_bn="শুরুর পাতা",
         )
         if book.single and book.chapters:
             book.chapters[0].title_src = book.name

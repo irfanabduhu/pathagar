@@ -44,6 +44,8 @@ def render_blocks(text: str) -> str:
     rendered: list[str] = []
     in_footnotes = False  # footnotes sit at the bottom of a page, up to the next heading
     for block in blocks:
+        if block == "[খালি পৃষ্ঠা]":  # placeholder for a blank page
+            continue
         if block == "---":  # footnote rule in transcribed src/
             in_footnotes = True
             continue

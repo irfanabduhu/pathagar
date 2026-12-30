@@ -41,6 +41,13 @@ class TestChapters(unittest.TestCase):
         self.assertEqual([s.page for s in chapters[0].segments], [1])
         self.assertTrue(chapters[0].segments[0].src.startswith("> "))
 
+    def test_part_stays_on_its_chapter_and_sections_stay_inside(self) -> None:
+        src = {1: "## Chapter\n\nText\n\n## Section\n\nMore"}
+        toc = [TocHeading("Chapter", 1, 1, part="Book One"), TocHeading("Section", 2, 1)]
+        chapters = build_chapters(1, toc, src.__getitem__, lambda n: None)
+        self.assertEqual([(c.part, c.title_src) for c in chapters], [("Book One", "Chapter")])
+        self.assertEqual([s.title_src for s in chapters[0].subs], ["Section"])
+
     def test_flat_toc_groups_pages(self) -> None:
         pages = {i: f"{i} - narration text" for i in range(1, 15)}
         toc = flat_toc(14, pages.__getitem__, size=10)

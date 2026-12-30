@@ -43,6 +43,13 @@ def refresh_toc(book_id: str) -> None:
             b = block.strip()
             if b.startswith("## "):
                 headings.append({"title": b[3:].strip(), "level": 1, "page": page_no})
+    # Keep the hand-set chapter/section roles of headings that are still there.
+    old: dict[tuple, list[dict]] = {}
+    for h in meta.get("headings", []):
+        old.setdefault((h["page"], h["title"]), []).append(h)
+    for h in headings:
+        if prev := old.get((h["page"], h["title"])):
+            h.update(prev.pop(0))
     meta["headings"] = headings
     if src_files:
         total = max(int(p.stem) for p in src_files if p.stem.isdigit())

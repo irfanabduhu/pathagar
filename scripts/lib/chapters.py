@@ -16,6 +16,7 @@ HEADING_PREFIX_RE = re.compile(r"^#{1,6}\s")
 STRIP_HEADING_RE = re.compile(r"^#+\s+")
 BOLD_WRAP_RE = re.compile(r"^\*\*(.*)\*\*$")
 HARAKAT_RE = re.compile(r"[\u064B-\u065F\u0670]")
+FOOTNOTE_DIGIT_RE = re.compile(r"[¹²³⁰⁴-⁹]")  # footnote marks left in headings
 NARRATION_NUM_RE = re.compile(r"^([٠-٩0-9]+)\s*-", re.M)
 
 
@@ -25,6 +26,7 @@ class TocHeading:
     level: int
     page: int
     title_bn: str | None = None
+    part: str | None = None  # set on the first chapter of a part; shown in contents only
 
 
 @dataclass
@@ -48,6 +50,7 @@ class Chapter:
     title_bn: str | None
     segments: list[Segment] = field(default_factory=list)
     subs: list[SubHeading] = field(default_factory=list)
+    part: str | None = None
 
 
 def _blocks(text: str) -> list[str]:
@@ -64,7 +67,7 @@ def heading_texts(text: str) -> list[str]:
         if _is_head(block):
             cleaned = STRIP_HEADING_RE.sub("", block).strip()
             cleaned = BOLD_WRAP_RE.sub(r"\1", cleaned).strip()
-            result.append(cleaned)
+            result.append(FOOTNOTE_DIGIT_RE.sub("", cleaned))
     return result
 
 
@@ -134,6 +137,7 @@ def _merge(stub: Chapter, ch: Chapter, intro_src: str) -> None:
         segs.append(seg)
     ch.segments = segs
     ch.subs = stub.subs + ch.subs
+    ch.part = ch.part or stub.part
     if stub.title_src not in (intro_src, ch.title_src):
         ch.title_src = f"{stub.title_src} - {ch.title_src}"
         if stub.title_bn and ch.title_bn and stub.title_bn != ch.title_bn:
@@ -169,15 +173,15 @@ def build_chapters(
         hs = heading_texts(b) if b else []
         return hs[idx] if len(hs) == count(n) else None
 
-    starts: list[tuple[int, int | None, str, str | None]] = [
-        (1, None, intro_src, intro_bn),
+    starts: list[tuple[int, int | None, str, str | None, str | None]] = [
+        (1, None, intro_src, intro_bn, None),
     ]
     for h, idx in pos:
         if h.level == 1:
-            starts.append((h.page, idx, h.title, h.title_bn or bn_title(h.page, idx)))
+            starts.append((h.page, idx, h.title, h.title_bn or bn_title(h.page, idx), h.part))
 
     chapters: list[Chapter] = []
-    for k, (start_page, start_idx, title_src, title_bn) in enumerate(starts):
+    for k, (start_page, start_idx, title_src, title_bn, part) in enumerate(starts):
         end_point = starts[k + 1] if k + 1 < len(starts) else None
         end_page = end_point[0] if end_point else total
         end_idx = end_point[1] if end_point else None
@@ -215,6 +219,7 @@ def build_chapters(
                     title_bn=title_bn,
                     segments=segments,
                     subs=subs,
+                    part=part,
                 )
             )
 
@@ -228,4 +233,7 @@ def build_chapters(
 
     for i, ch in enumerate(chapters, 1):
         ch.no = i
+        # Contents list each sub-heading once, and not the chapter's own title again.
+        seen = {ch.title_bn or ch.title_src}
+        ch.subs = [s for s in ch.subs if not ((t := s.title_bn or s.title_src) in seen or seen.add(t))]
     return chapters

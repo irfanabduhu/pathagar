@@ -38,6 +38,7 @@
     <h2 class="toc-h">সূচিপত্র</h2>
     <ol class="toc">
       {{ range $toc }}
+        {{ with .part }}<li class="part">{{ . }}</li>{{ end }}
         <li>
           <a href="{{ .url | relURL }}" class="row">
             {{ with .title_bn }}<span class="t">{{ . }}</span>{{ else }}<span class="t src-{{ $b.lang_script }}" {{ $src }}>{{ .title_src }}</span>{{ end }}

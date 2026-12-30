@@ -146,6 +146,7 @@ def generate_site(books: list[Book]) -> None:
                     "no": ch.no,
                     "no_bn": bn_num(ch.no),
                     "url": f"books/{b.id}/ch/{ch.no}/",
+                    "part": ch.part or "",
                     "title_bn": ch.title_bn or "",
                     "title_src": ch.title_src,
                     "status": status,
