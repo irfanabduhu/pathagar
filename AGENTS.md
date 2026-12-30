@@ -95,6 +95,10 @@ For non-Urdu scanned PDFs (e.g., Bangla, English, modern Arabic/Latin print), Mi
 5. **Rebuild headings:** `uv run scripts/import_pdf.py --refresh-toc <id>` for flat books. For books with `level: 2` headings, edit `meta.json` by hand.
 6. **Lock `src/` as read-only** once verified.
 
+### Talks and articles are not books
+
+A transcribed talk or a web article uses `source_type: "web"`. The site shelves it under বক্তৃতা ও প্রবন্ধ by speaker, without page numbers. Never give a book that source type.
+
 ### Books already in Bangla
 
 Set `--lang bn`. The site reads `src/NNNN.txt` as the Bangla text, so do not create `bn/` files and skip translation. The `bn/` Markdown rules apply to `src/`.

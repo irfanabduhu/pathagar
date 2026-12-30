@@ -2,7 +2,7 @@
   {{ $lib := hugo.Data.library }}
   <section class="intro">
     <h1>{{ .Site.Params.siteName }}</h1>
-    <p>{{ .Site.Params.tagline }} {{ $lib.total_books_bn }}টি বই।</p>
+    <p>{{ .Site.Params.tagline }} {{ $lib.total_books_bn }}টি বই, {{ $lib.talk_count_bn }}টি বক্তৃতা ও প্রবন্ধ।</p>
     {{ partial "disclaimer.html" . }}
   </section>
 
@@ -54,6 +54,22 @@
       </details>
     {{ end }}
   </div>
+
+  {{ with $lib.talks }}
+  <h2 class="shelf-h">বক্তৃতা ও প্রবন্ধ</h2>
+  <div class="shelf">
+    {{ range . }}
+      <details class="author">
+        <summary><span class="who">{{ .author }}</span><span class="n">{{ .count_bn }}</span></summary>
+        <ul class="list">
+          {{ range .books }}
+            <li data-lang="{{ .lang }}"><a href="{{ .url | relURL }}" data-book="{{ .id }}" data-name="{{ .title_bn }} {{ .name }}"><span class="t">{{ .title_bn }}</span><span class="p">{{ .kind_bn }}</span></a></li>
+          {{ end }}
+        </ul>
+      </details>
+    {{ end }}
+  </div>
+  {{ end }}
 {{ end }}
 
 {{ define "scripts" }}

@@ -1,6 +1,12 @@
 {{/* One quiet line; the full notice is a tap away. */}}
 <details class="mt" role="note">
-{{ if eq .Params.book.lang "bn" }}{{/* a Bangla book is transcribed from its scan, not translated */}}
+{{ if eq .Params.book.kind_bn "বক্তৃতা" }}
+  <summary>বক্তৃতা থেকে এআই-সহায়তায় লিপিবদ্ধ, বক্তা যাচাই করেননি। <span>বিস্তারিত</span></summary>
+  <p>এই লেখা একটি বক্তৃতার ভিডিও থেকে এআই-সহায়তায় তোলা হয়েছে। এতে শোনার বা লেখার ভুল থাকতে পারে। উদ্ধৃতি বা গবেষণার ক্ষেত্রে মূল ভিডিওর সাথে মিলিয়ে নিন।</p>
+{{ else if eq .Params.book.kind_bn "প্রবন্ধ" }}
+  <summary>অন্যত্র প্রকাশিত প্রবন্ধ থেকে নেওয়া। <span>বিস্তারিত</span></summary>
+  <p>উদ্ধৃতি বা গবেষণার ক্ষেত্রে মূল প্রকাশনার সাথে মিলিয়ে নিন।</p>
+{{ else if eq .Params.book.lang "bn" }}{{/* a Bangla book is transcribed from its scan, not translated */}}
   <summary>স্ক্যান থেকে এআই-সহায়তায় লিপিবদ্ধ, আলেম বা প্রকাশক যাচাই করেননি। <span>বিস্তারিত</span></summary>
   <p>এই লেখা ছাপা বইয়ের স্ক্যান থেকে এআই-সহায়তায় তোলা হয়েছে, এআই কোনো অনুবাদ করেনি। এতে লিপিবদ্ধ করার অনিচ্ছাকৃত ভুল থাকতে পারে। গুরুত্বপূর্ণ ধর্মীয় মাসয়ালা, উদ্ধৃতি বা গবেষণার ক্ষেত্রে ছাপা বইয়ের সাথে মিলিয়ে নিন।</p>
 {{ else }}

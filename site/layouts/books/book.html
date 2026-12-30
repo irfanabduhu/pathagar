@@ -7,7 +7,7 @@
     <p class="also"><span class="src-{{ $b.lang_script }}" {{ $src }}>{{ $b.name }}</span></p>
     <p class="by">{{ with $b.author_bn }}{{ . }}{{ else }}<span class="src-{{ $b.lang_script }}" {{ $src }}>{{ $b.author }}</span>{{ end }}</p>
     <p class="facts">
-      <span>{{ $b.total_bn }} পৃষ্ঠা</span>
+      {{ if $b.kind_bn }}<span>{{ $b.kind_bn }}</span>{{ else }}<span>{{ $b.total_bn }} পৃষ্ঠা</span>{{ end }}
       {{ with .Params.chapter_count_bn }}<span>{{ . }}টি অধ্যায়</span>{{ end }}
       {{ with .Params.topic_count_bn }}<span>{{ . }}টি বিষয়</span>{{ end }}
       <span>মূল ভাষা {{ $b.lang_name_bn }}</span>

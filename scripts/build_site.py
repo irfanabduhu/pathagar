@@ -48,6 +48,9 @@ def book_summary(b: Book) -> dict:
         "lang_dir": b.lang_dir,
         "lang_script": b.lang_script,
         "source_type": b.source_type,
+        # source_type "web" is a talk or an article, not a book: its own shelf, no page numbers.
+        "kind_bn": ("বক্তৃতা" if "youtu" in b.source_url else "প্রবন্ধ") if b.source_type == "web" else "",
+        "source_url": b.source_url,
         "source_type_bn": SOURCE_TYPE_BN.get(b.source_type, b.source_type),
         "category": b.category or "অন্যান্য",
         "style": b.style,
@@ -74,14 +77,19 @@ def generate_site(books: list[Book]) -> None:
 
     # Home page data
     summaries = [book_summary(b) for b in books]
+    shelved = [(b, s) for b, s in zip(books, summaries) if not s["kind_bn"]]
+    talks: dict[str, list[dict]] = defaultdict(list)
+    for s in summaries:
+        if s["kind_bn"]:
+            talks[s["author_bn"] or s["author"] or "অজানা"].append({**s, "url": s["url"] + "ch/1/"})
     recent = sorted(
-        [s for s in summaries if s["added"]],
+        [s for _, s in shelved if s["added"]],
         key=lambda s: (s["added"], s["id"]),
         reverse=True,
     )[:8]
 
     by_author_map: dict[str, list[dict]] = defaultdict(list)
-    for b, s in zip(books, summaries):
+    for b, s in shelved:
         # A book by several authors lists under each name in book.json "authors_bn".
         for name in b.authors_bn or [s["author_bn"] or s["author"] or "অজানা লেখক"]:
             by_author_map[name].append(s)
@@ -102,8 +110,13 @@ def generate_site(books: list[Book]) -> None:
     categories = sorted({s["category"] for s in summaries})
 
     library_data = {
-        "total_books": len(summaries),
-        "total_books_bn": bn_num(len(summaries)),
+        "total_books": len(shelved),
+        "total_books_bn": bn_num(len(shelved)),
+        "talk_count_bn": bn_num(sum(map(len, talks.values()))),
+        "talks": [
+            {"author": a, "count_bn": bn_num(len(i)), "books": sorted(i, key=lambda x: x["title_bn"])}
+            for a, i in sorted(talks.items(), key=lambda kv: (-len(kv[1]), kv[0]))
+        ],
         "recent": recent,
         "by_author": by_author,
         "languages": [{"code": code, "name_bn": name} for code, name in languages],
