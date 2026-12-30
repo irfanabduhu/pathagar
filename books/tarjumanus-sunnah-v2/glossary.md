@@ -1537,3 +1537,63 @@ Consistent Bangla spellings and preferred renderings for scholars, institutions,
 | اعطاء و منع / منع و اعطا | দান করা ও তা রুদ্ধ রাখা (ই'তা ও মান' / মান' ও ই'তা) | Variant of `عطاء و منع` (Fn 651 & Fn 654, pp. 341, 343) |
 | اصل متصرف | প্রকৃত নিয়ন্তা ও পরিচালনাকারী (আসল মুতাসাররিফ) | Divine agency term (Fn 652, p. 342) |
 | انعام ایزدی | আল্লাহর পক্ষ থেকে দান (ইনআমে ইযদি) | Parallel to `فضلِ ایزدی` (Fn 653 cont., p. 343) |
+| زید بن خالد جہنی | যায়েদ ইবনে খালিদ জুহানি | Companion narrator (Hadith 655, p. 338; follow source honorifics strictly) |
+| شیخ نووی | শায়খ নববি | Imam al-Nawawi (Fn 656 cont., p. 339; follow source honorifics strictly) |
+| کتاب الاذکار | *কিতাবুল আযকার* | *Kitab al-Adhkar* by Imam al-Nawawi (Fn 656 cont., p. 339) |
+| عالمِ اسباب / سلسلۂ اسباب | উপকরণের জগৎ (আলামে আসবাব) / উপকরণের ধারা (সিলসিলায়ে আসবাব) | Causality framework (Fn 656, pp. 338–339) |
+| سلسلۂ سببیہ | কারণ-কার্যের ধারা (সিলসিলায়ে সববিয়্যাহ) | Fn 657 (p. 339) |
+| مؤثرِ حقیقی | প্রকৃত প্রভাবকারী (মুআসসিরে হাকিকি) | Contrasted with apparent causes (Fn 656, pp. 338–339) |
+| مقہور اسباب | পরাধীন উপকরণসমূহ (মাকহুর আসবাব) | Subservient/subjugated worldly causes (Fn 656 cont., p. 339) |
+| ذوقِ ایمانی | ঈমানি রুচিবোধ (যওকে ঈমানি) | Parallel to `ذوقِ احسان` / `اسلامی مذاق` (Fn 656 cont., p. 339) |
+| جمود و جہل | স্থবিরতা (জুমুদ) ও মূর্খতা (জাহল) | Fn 656 cont. (p. 339) |
+| قادرِ علی الاطلاق | নিরঙ্কুশ সর্বশক্তিমান (কাদিরে আলাল-ইতলাক) | Divine epithet (Fn 657 cont., p. 340) |
+| تسخیر | বশীকরণ (তাসখির) | Subjugating jinn/devils (Fn 657 cont., p. 340) |
+| تخلخل | শিথিলতা ও ফাটল (তাখালখুল) | Structural fissure/weakness in tawhid (Fn 656 cont., p. 339; NOT `বিচ্যুতি`) |
+| ابو الطفیل | আবুত তুফাইল | Tabi'i narrator (Hadith 661, p. 343; follow source honorifics strictly) |
+| تعلیقاً بخاری | *তা'লিকান বুখারি* | Hanging/chainless citation in *Sahih Bukhari* (Hadith 659, p. 342) |
+| فاعلِ مختار | স্বেচ্ছাধিকারী কর্তা (ফায়েলে মুখতার) | Free/volitional Divine agent (Fn 658 cont., p. 342) |
+| عالمِ بالا / عالمِ قدس | ঊর্ধ্বজগৎ (আলামে বালা) / পবিত্র ঊর্ধ্বজগৎ (আলামে কুদস) | Higher/sacred celestial realm (Fn 660, pp. 342–343) |
+| ظنیات | অনুমাননির্ভর বিষয় (যান্নিয়্যাত) | Speculative/probable matters (Fn 660 cont., p. 343) |
+| رسمِ قبیح | জঘন্য প্রথা (রসমে কাবিহ) | Reprehensible custom (Fn 661, p. 343) |
+| جان آفریں | প্রাণস্রষ্টা (আল্লাহ) | Creator of life (Fn 661, p. 343) |
+| طارق بن شہاب | তারিক ইবনে শিহাব | Companion/narrator (Hadith 662; follow source honorifics strictly) |
+| نبیشہ ہذلی | নুবাইশাহ হুযালি | Companion Nubayshah al-Hudhali (Hadith 663) |
+| زید بن عمرو بن نفیل | যায়েদ ইবনে আমর ইবনে নুফাইল | Hanif pre-Islamic monotheist (Hadith 664; consistent `যায়েদ`) |
+| بلدح | বালদাহ | Place near Makkah (Hadith 664) |
+| عمرو بن عامر خزاعی | আমর ইবনে আমের খুযায়ি | First to institute *sa'ibah* (Hadith 665) |
+| ابراہیم نخعی | ইবরাহিম নাখায়ি | Kufan Tabi'i jurist (Fn 666; follow source honorifics strictly) |
+| الجواب الکافی | *আল-জাওয়াবুল কাফি* | Ibn al-Qayyim's work (Hadith 662 takhrij) |
+| عتیرہ / عَتِيْرَة | আতিরা | Pre-Islamic Rajab idol sacrifice (Hadith 663; matches `সায়িবা` style) |
+| سوائب / سائبہ | সায়িবা (বহু. সাওয়াইব) | Animal set free in the name of idols (Hadith 665; matches line 1468) |
+| مناقب مہاجرین | মানাকিবে মুহাজিরিন | Chapter title in *Sahih Bukhari* (Fn 666) |
+| ابى بكرة / ابو بکرہ | আবু বকরাহ | Companion Abu Bakrah (distinct from `ابوبکر`; Hadith 669 takhrij, p. 348) |
+| حلف بغیر اللہ | হালফ বিগাইরিল্লাহ (আল্লাহ ছাড়া অন্য কারও নামে কসম খাওয়া) | Fn 667 (p. 347) |
+| تغلیظاً | কঠোরতা ও গুরুত্ব আরোপ করে (তাগলিযান) | Fn 667 (p. 347) |
+| سب و شتم | গালিগালাজ (সাব্ব ও শাতম) | Fn 668 (p. 347) |
+| خالقیت | স্রষ্টাগুণ (খালিকিয়্যাত) | Heading & Fn 672 (pp. 348–349) |
+| المصور | *"আল-মুসাওউইর"* (আকৃতিদাতা) | Divine name in Fn 672 cont. (p. 349) |
+| اسد اللہ | আসাদুল্লাহ (আল্লাহর সিংহ) | Epithet for Ali ﵁ (Fn 673, p. 349; follow source honorifics strictly) |
+| کفر نما اسلام | কুফরসদৃশ ইসলাম | Parallel to `کفر نما افعال` (Fn 669 cont., p. 348) |
+| قالب | কাঠামো (কালিব) | Fn 669 (p. 347) |
+| شاہکار | শিল্পকর্ম (শাহকার) | Fn 672 cont. (p. 349) |
+| حضرت ابراہیم خلیل اللہ / حضرت اسماعیل ذبیح اللہ | হযরত ইবরাহিম খলিলুল্লাহ / হযরত ইসমাইল জবিহুল্লাহ | Fn 673 cont. (`﵉` when paired as `علیہما الصلوۃ والسلام`) |
+| خاتم الانبیاء علیہم السلام | খাতামুল আম্বিয়া ﵈ | Fn 673 cont. (match plural glyph `﵈` strictly) |
+| ابو سعید بن ابی فضالہ | আবু সাঈদ ইবনে আবি ফাযালাহ | Companion (H676; consistent `ফাযালাহ` per line 1117) |
+| شداد بن اوس | শাদ্দাদ ইবনে আওস | Companion (H677; follow source honorifics strictly) |
+| مراء / جدال / تدارؤ | মিরা (ঝগড়া) / জিদাল (বিতর্ক) / তাদারু (এক আয়াতকে অন্য আয়াতের বিরুদ্ধে দাঁড় করানো / পরস্পর বিরোধে লিপ্ত হওয়া) | Fn 674 |
+| ہادمِ اسلام | *হাদিমে ইসলাম* (ইসলাম-ধ্বংসকারী) | Fn 674 |
+| عرشِ بریں | আরশে বারিন (সর্বোচ্চ আরশ) | Fn 673 cont. |
+| ریاکاری / شرکِ خفی | রিয়াকারি (লোকদেখানো আমল) / *শিরকে খফি* (গোপন শিরক) | Heading on p. 352 |
+| محمود بن لبید | মাহমুদ ইবনে লাবিদ | Companion (H679; no honorific in source) |
+| قیس بن سعد | কাইস ইবনে সাদ | Companion (H681; no honorific in source) |
+| حیرہ | হিরা | Historical place al-Hirah (H681) |
+| شہوتِ خفی / شہوتِ خفیہ | *শাহওয়াতে খফি* / *শাহওয়াতে খফিয়্যাহ* (গোপন কামনা-বাসনা) | H678 |
+| شرکِ اصغر | *শিরকে আসগার* (ছোট শিরক) | H679 |
+| سجدۂ تعظیمی | সম্মানসূচক সিজদা (সিজদায়ে তা'যিমি) | Fn 681 |
+| قیصر روم | রোম-সম্রাট কায়সার | Fn 681 |
+| حیوۃ النبی | *হায়াতুন নবী* (নবীগণের কবরে জীবিত থাকার মাসআলা) | Fn 681 cont. |
+| بطارقہ و اساقفہ | শীর্ষ নেতা (প্যাট্রিয়র্ক/বাতারিকা) ও বিশপগণ | Christian leaders (H682, p. 356) |
+| خدیو مصر | মিশরের অধিপতি (খাদিভে মিসর) | Epithet of Yusuf ﵇ (Fn 681 cont., p. 356) |
+| ابو خزیمہ | আবু খুযাইমা | Companion (H685, p. 358; no `ؓ` in source) |
+| عبدیتِ کاملہ | পরিপূর্ণ বন্দেগি (আবদিয়্যাতে কামিলা) | Fn 681 cont., p. 356 (matches `বন্দেগি` for `عبدیت`) |
+| نادیدہ محبین | অদেখা প্রেমিকরা (যারা তাঁকে স্বচক্ষে দেখেনি) | Future generations of lovers in the Ummah (Fn 684, p. 357) |
