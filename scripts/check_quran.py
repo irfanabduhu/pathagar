@@ -4,6 +4,8 @@
     uv run scripts/check_quran.py <book_id>         # list passages that are not in the Quran
     uv run scripts/check_quran.py <book_id> --fix   # also set ayah-end markers to ﴿n﴾
     uv run scripts/check_quran.py <book_id> --mushaf  # also set text inside ﴿ … ﴾ to the Quran text
+    uv run scripts/check_quran.py <book_id> --strict  # list quotations that are not the exact Quran text
+    add --src to work on src/ instead of bn/
 
 A listed passage is a hadith, a dua, or a damaged ayah: read each one. The comparison
 ignores tashkeel, hamza, alif and ya, so it does not prove that those are right.
@@ -29,13 +31,47 @@ URL = "https://api.alquran.cloud/v1/quran/quran-simple"
 MARK = re.compile(r"﴿[\s\d]*﴾|۝\d*")
 ARABIC = re.compile(r"[\u0600-\u06ff﴿﴾\s]*[\u0621-\u064a][\u0600-\u06ff﴿﴾\s]*")
 TAIL = re.compile(r"[\u0600-\u06ff\s]*$")
-QUOTED = re.compile(r"﴿([^﴾]*[\u0621-\u064a][^﴾]*)﴾")
-BREAK = re.compile(r"(\s*(?:۝\d*|\.{2,}|…)\s*)")  # ayah mark or omission inside a quotation
+BREAK = re.compile(rf"(\s*(?:{MARK.pattern}|\.{{2,}}|…)\s*)")  # ayah mark or omission inside a quotation
+BRACKET = re.compile(rf"({MARK.pattern})|([﴿﴾])|(\n[ \t>]*\n)")
+BANGLA = re.compile(r"[\u0980-\u09ff]")
+LETTER = re.compile(r"[\u0621-\u064a\u0671]")
+
+
+def quotations(page: str) -> list[tuple[int, int]]:
+    """Spans inside ﴿ … ﴾. Ayah markers may sit inside, and a quotation may cross a page break."""
+    spans, opened, start, seen = [], None, 0, False
+    for match in BRACKET.finditer(page):
+        if match[2] == "﴿":
+            opened, seen = match.end(), True
+        elif match[2] == "﴾":
+            if opened is not None:
+                spans.append((opened, match.start()))
+            elif not seen:  # opened on the page before
+                spans.append((start, match.start()))
+            opened, seen = None, True
+        elif match[3]:
+            if opened is not None:
+                spans.append((opened, match.start()))
+            opened, start, seen = None, match.end(), False
+    if opened is not None:
+        spans.append((opened, len(page)))
+    cut = []
+    for a, b in spans:
+        bangla = BANGLA.search(page, a, b)
+        b = bangla.start() if bangla else b
+        a += len(page[a:b]) - len(page[a:b].lstrip("> \n"))
+        if LETTER.search(page, a, b):
+            cut.append((a, b))
+    return cut
+
+
+def exact(text: str) -> str:
+    return " ".join(unicodedata.normalize("NFC", text).split())
 
 
 def norm(text: str) -> str:
     """Consonant skeleton, so that spelling conventions do not count as differences."""
-    text = "".join(c for c in text if unicodedata.category(c) != "Mn")
+    text = "".join(c for c in text if unicodedata.category(c) != "Mn" and c != "ـ")  # tatweel is not a letter
     text = re.sub("(صل|زك|حي)و(?=[ةت])", r"\1ا", text)  # Indo-Pak الصلوة for الصلاة
     text = re.sub("[أإآٱءؤئاىيی]", "", text).replace("ة", "ه").replace("ک", "ك")
     return "".join(c for c in text if "\u0621" <= c <= "\u064a")
@@ -43,13 +79,13 @@ def norm(text: str) -> str:
 
 def bare(text: str) -> str:
     """Letters only, keeping alif and ya, with their variants joined."""
-    text = "".join(c for c in text if "\u0621" <= c <= "\u064a" or c == "ٱ")
+    text = "".join(c for c in text if "\u0621" <= c <= "\u064a" and c != "ـ" or c == "ٱ")
     return text.translate(str.maketrans("أإآٱىة", "اااايه"))
 
 
 def hamza(text: str) -> str:
     """Like `bare`, but أ and إ stay apart."""
-    text = "".join(c for c in text if "\u0621" <= c <= "\u064a" or c == "ٱ")
+    text = "".join(c for c in text if "\u0621" <= c <= "\u064a" and c != "ـ" or c == "ٱ")
     return text.translate(str.maketrans("ٱىة", "ايه"))
 
 
@@ -85,10 +121,11 @@ class Quran:
                 first, last = self.index[at], self.word_ends[at + len(key)]
                 # words such as يَا have no skeleton: take them if the passage starts with them
                 if first and not norm(self.words[first - 1]) and bare(self.words[first - 1]):
-                    if bare(passage).startswith(bare(self.words[first - 1])):
+                    # the print may join it to the next word: يَٰبَنِىٓ
+                    if bare(passage).startswith(bare(self.words[first - 1])) or passage.lstrip().startswith("يَٰ"):
                         first -= 1
                 text = " ".join(self.words[first : last + 1])
-                found.setdefault(hamza(text), (text, set()))[1].add(self.word_ayah[last])
+                found.setdefault(exact(text), (text, set()))[1].add(self.word_ayah[last])
             at = self.joined.find(key, at + 1)
         texts = [t for t, numbers in found.values() if ayah in numbers] or [t for t, _ in found.values()]
         if len(texts) > 1:  # أَنَّ and إِنَّ occurrences: trust the hamza on the page
@@ -97,16 +134,28 @@ class Quran:
 
     def mushaf(self, page: str) -> str:
         """Replace the Arabic inside ﴿ … ﴾ with the Quran text, where that is certain."""
-
-        def quoted(match: re.Match) -> str:
-            parts = BREAK.split(match[1])
+        for start, end in reversed(quotations(page)):
+            parts = BREAK.split(page[start:end])
             for i in range(0, len(parts), 2):
+                if not LETTER.search(parts[i]) or self.is_exact(parts[i]):
+                    continue
                 marker = re.sub(r"\D", "", parts[i + 1]) if i + 1 < len(parts) else ""
                 text = self.wording(parts[i], int(marker) if marker else None)
-                parts[i] = text or parts[i]
-            return f"﴿{''.join(parts)}﴾"
+                if text:
+                    lead = parts[i][: len(parts[i]) - len(parts[i].lstrip())]
+                    parts[i] = lead + text + parts[i][len(parts[i].rstrip()) :]
+            page = page[:start] + "".join(parts) + page[end:]
+        return page
 
-        return QUOTED.sub(quoted, page)
+    def is_exact(self, passage: str) -> bool:
+        """Whole words of the Quran text, tashkeel included."""
+        if not hasattr(self, "whole"):
+            self.whole = f" {exact(' '.join(self.words))} "
+        return f" {exact(passage)} " in self.whole
+
+    def inexact(self, page: str) -> list[str]:
+        parts = (p for a, b in quotations(page) for p in BREAK.split(page[a:b])[::2])
+        return [p.strip() for p in parts if LETTER.search(p) and not self.is_exact(p)]
 
     def ayah_ending(self, passage: str, current: int | None) -> int | None:
         """Number of the ayah that `passage` ends in, or None if that is not certain."""
@@ -151,13 +200,15 @@ def main() -> None:
     parser.add_argument("book_id")
     parser.add_argument("--fix", action="store_true", help="Rewrite ayah-end markers as ﴿n﴾")
     parser.add_argument("--mushaf", action="store_true", help="Set the text inside ﴿ … ﴾ to the Quran text")
+    parser.add_argument("--strict", action="store_true", help="List quotations that are not the exact Quran text")
+    parser.add_argument("--src", action="store_true", help="Work on src/ instead of bn/")
     args = parser.parse_args()
 
     book = ROOT / "books" / args.book_id
     lang = json.loads((book / "meta.json").read_text(encoding="utf-8")).get("lang", "ar")
     quran = load_quran()
     for n in sorted(int(p.stem) for p in (book / "src").glob("*.txt")):
-        path = bn_path(book, lang, n)
+        path = book / "src" / f"{n:04d}.txt" if args.src else bn_path(book, lang, n)
         if not path.exists():
             continue
         page = path.read_text(encoding="utf-8")
@@ -166,7 +217,7 @@ def main() -> None:
         if new != page:
             path.write_text(new, encoding="utf-8")
             page = new
-        for passage in quran.missing(page):
+        for passage in quran.inexact(page) if args.strict else quran.missing(page):
             print(f"{path.relative_to(ROOT)}: {' '.join(passage.split())}")
 
 

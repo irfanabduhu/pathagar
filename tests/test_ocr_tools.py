@@ -20,6 +20,19 @@ class TestOcrTools(unittest.TestCase):
         self.assertEqual(quran.mushaf("﴿قل هو الله احد ۝١﴾"), "﴿قُلْ هُوَ اللَّهُ أَحَدٌ ۝١﴾")
         self.assertEqual(quran.mushaf("﴿قل هو الرحمن﴾"), "﴿قل هو الرحمن﴾")
 
+    def test_mushaf_handles_nested_markers_and_page_splits(self):
+        quran = Quran([(1, "قُلْ هُوَ اللَّهُ أَحَدٌ"), (2, "اللَّهُ الْعَزِيزُ الْحَكِيمُ")])
+        page = "> ﴿قُلْ هُوَ اللَّهُ أَحَدُ ﴿١﴾ اللَّهُ الْعَزِيزُ الْحَكِيمِ ﴿٢﴾﴾"
+        fixed = quran.mushaf(page)
+        self.assertEqual(fixed, "> ﴿قُلْ هُوَ اللَّهُ أَحَدٌ ﴿١﴾ اللَّهُ الْعَزِيزُ الْحَكِيمُ ﴿٢﴾﴾")
+        self.assertEqual(quran.inexact(fixed), [])
+        self.assertEqual(quran.mushaf("> …قل هو الله احد﴾\n> অনুবাদ"), "> …قُلْ هُوَ اللَّهُ أَحَدٌ﴾\n> অনুবাদ")
+        self.assertEqual(quran.inexact("> ﴿قُلْ هُوَ اللَّهُ أَحَدُ…"), ["قُلْ هُوَ اللَّهُ أَحَدُ"])
+
+    def test_mushaf_keeps_ya_that_the_print_joins(self):
+        quran = Quran([(1, "يَا بَنِي آدَمَ خُذُوا زِينَتَكُمْ")])
+        self.assertEqual(quran.mushaf("﴿يَٰبَنِىٓ ءَادَمَ خُذُوا۟ زِينَتَكُمْ﴾"), "﴿يَا بَنِي آدَمَ خُذُوا زِينَتَكُمْ﴾")
+
     def test_quran_check_and_numbering(self):
         quran = Quran([(1, "قُلْ هُوَ اللَّهُ أَحَدٌ"), (2, "اللَّهُ الصَّمَدُ")])
         self.assertEqual(quran.renumber("اللَّهُ الصَّمَدُ ۝"), "اللَّهُ الصَّمَدُ ﴿٢﴾")
