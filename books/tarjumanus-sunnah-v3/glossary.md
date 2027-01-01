@@ -2468,3 +2468,11 @@ Seeded from the standardized conventions established across *Tarjumanus Sunnah* 
 | نبی مرسل / ابوالبشر | প্রেরিত নবী (*নবিয়্যে মুরসাল*) / আবুল বাশার | `0467`–`0468` |
 | معاشیات (classical) / جدت پسندی / حسنِ ظنی | জীবিকা ও জীবনযাপনের ব্যবস্থা / নতুনত্বপ্রীতি / সুধারণা (*হুসনে যান্নি*) | `0468` |
 | `0467`–`0468` scan notes | `0467`: `تفسیر المنار ص ۳۲ ج ۲`, `تفسیر کبیر ص ۳۸۵ ج ۳ وص ۲۴۵ ج ۵`, Q `2:120` exact (no leading `وَ`), Urdu couplet & Imam Razi maxim verified; reader-address `آپ` → `আপনি`/`আপনার`. `0468`: H. 1204 consolidated `[মূল উর্দুতে]` note across pp. `464`–`466` complete; `البداية والنهاية ص ۹۶` (no vol. printed); H. 1205 Ar bare `اَنَسٍ` vs Ur `حضرت انسؓ` (flag for `0469.md` note!); bare `کرشن جی`. | `scans/0476.png`–`0477.png` |
+
+### Stream 1 Batch (`0448`–`0450` — L1 Chapter Start)
+| Urdu / Arabic | Bangla | Notes |
+| --- | --- | --- |
+| سرورِ کونین / ولادت | সারওয়ারে কাউনাইন / জন্মদান (*বিলাদাত*) | `0448` (honorific only when printed) |
+| مبدأ اول / مبدأ ثانی | প্রথম উৎস (*মাবদায়ে আউয়াল*) / দ্বিতীয় উৎস (*মাবদায়ে সানি*) | `0449` |
+| ظہورِ قدسی / محیطِ دائرہ / لواءِ حمد | পবিত্র আবির্ভাব (*জুহুরে কুদসি*) / বৃত্তের পরিধি (*মুহিত*) / *লিওয়ায়ে হামদ* | `0450` |
+| `0448`–`0450` scan notes | `0448`: L1 heading matched `meta.json`; Q `3:59` exact Uthmani; bare `حضرت حوا` ×2. `0449`: bare `حافظ عمادالدین ابن کثیر`, bare `حضرت حوا` ×5; Q `5:20` exact Uthmani; Ar `فِيكُمْ` vs Ur `تم میں سے ہی`. `0450`: `(تفسير ابن كثير ص [?]/ج [?])` genuinely ink-merged; `ترجمان السنہ ص ۳۷۹ ج ۱ حدیث ۱۱۴` verified vs `v1`; Ur `جب تک` print slip for `تب تک`; bare `موسیٰؑ`/`آدمؑ`/`عیسیٰؑ`. | `scans/0457.png`–`0459.png` |
