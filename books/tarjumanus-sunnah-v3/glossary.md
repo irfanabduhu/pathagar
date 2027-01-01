@@ -2548,3 +2548,25 @@ Seeded from the standardized conventions established across *Tarjumanus Sunnah* 
 | عجلت پسند | তাড়াহুড়োপ্রবণ | `0477` |
 | وفى بعضه نكارة | ওয়া ফি বা‘দিহি নাকারাতুন | `0477` |
 | `0475`–`0477` scan notes | `0475`: `لَوْلَا بَنِىْ اِسْرَائِيْلَ` (oblique `بَنِىْ` verbatim); author's `خلق منہا زوجہا` slip & Q `7:189` `تمہارا پروردگار` flagged transparently; H. 1212 Ur `ابوہریرہؓ` (`484_abuhur.png`). `0476`: `ابوہریرہؓ` (`485_abuhur.png`); giant ink blot on `ہر نوع` (`485_blot_zoom.png`). `0477`: `src/0477.txt` patched **`[?] مقامات میں` → `بڑی مقامات ہیں`** (`486_word_zoom.png`, `486_l5_right.png`, & Rev B 5× comparison vs `بڑی`/`فطری` on `0485`); `حافظ ابن کثیرؒ` (`486_ik2.png`), `ابن عباسؓ` & `ابوسعید خدریؓ` (`486_sahaba.png`). | `scans/0484.png`–`0486.png` |
+
+### Batch `0478`–`0480` (H. 1213–1214 & Nuh ﵇ L2 opening)
+| Urdu / Arabic | Bangla | Notes |
+| --- | --- | --- |
+| التوسل والوسیلہ | *আত-তাওয়াসসুল ওয়াল-ওয়াসিলাহ* | Book title (`0384`, `0478`); contrast common noun `ওয়াসিলা` |
+| مقدمہ (ابن خلدون) | *মুকাদ্দিমা* | Book title (`0480`); contrast common noun `মুকাদ্দামা` |
+| اظہار الحق | *ইজহারুল হক* | `0480` |
+| رمل | রমল (রেখা/বালু দ্বারা গণনাশাস্ত্র) | `0478` (distinguish from tawaf *ramal*) |
+| تجہیز و تکفین / کون و فساد | *তাজহিজ ও তাকফিন* / সৃষ্টি ও বিনাশ (*কাওন ও ফাসাদ*) | Aligned w/ `glossary.md:1602` & `bn/0298.md` |
+| بنو راسب / نوح السکن | বনু রাসিব / নুহুস সাকান | `0480` |
+| `0478`–`0480` scan notes | Unclipped top-border crops used! `src/0478.txt`: restored dropped **`ؓ`** on `وعن ابن عباسؓ` (`z_487_ibnabbas.png`). `src/0479.txt`: restored dropped **`ؓ`** on `وعن ابى سعيد الخدرىؓ` & `ابن عباسؓ` (`0488_top_full.png`); fixed printed page nos. `৪৭৬`/`৪৭৭` (NOT `৪৭৮`/`৪৭৯`). `src/0480.txt`: **`حافظ ابن کثیرؒ`** line 1 verified genuine `ؒ` (`0489_top_full.png`), kept `رحمہ اللہ` & restored `﵀` in `bn/`; fixed `انوشن`→**`انوش`**, restored **`حافظ ابن تیمیہؒ`** (`z_489_ibntaym.png`), recovered **`اظہار الحق ص ۱۰۳ ج ۲`** (`z_489_izhar.png`); `درمنثور [?]` & `مقدمہ ص [?]` genuinely smudged. | `scans/0487.png`–`0489.png` |
+
+### Batch `0462`–`0463` (Stream 1 `v3-A` FINAL BATCH — H. 1202 & *Al-Jawab as-Sahih* closed)
+| Urdu / Arabic | Bangla | Notes |
+| --- | --- | --- |
+| الخصائص الكبرى | *আল-খাসাইসুল কুবরা* | `0463` (`খণ্ড ১, পৃ. ১৫৩`) |
+| الشفا | *আশ-শিফা* | `0463` |
+| جنة الماوى / مسرى | *জান্নাতুল মাওয়া* / রাত্রিভ্রমণ (*মাসরা*) | `0463` |
+| ابو زيد | আবু যায়েদ | Aligned w/ `glossary.md:435` (`زید → যায়েদ`) |
+| بيت المقدس | বাইতুল মাকদিস | Dominant `v3` (`12×`) |
+| حذيفة بن اليمان / ابى حبة البدرى / ابن المسيب / الضحاك / ام هانى / ابن جريج | হুযাইফা ইবনুল ইয়ামান / আবু হাব্বা বদরি / ইবনুল মুসাইয়্যাব / দাহহাক / উম্মে হানি / ইবনে জুরাইজ | `0463` |
+| `0462`–`0463` scan notes | `src/0462.txt`: restored 2× dropped **`ؒ`** on **`حافظ موصوفؒ`** (`h1.png`, `h3.png`); 2nd `حافظ موصوف` genuinely bare (`h2.png`). Q `53:18` printed extra leading `وَ` (`وَلَقَدْ`). `0463`: `الخصائص الكبرى ص ۱۵۳ ج ۱` crisp (`nn_khasais.png`); `الجواب الصحيح ص ۱۶ ج ۲` bottom glyph smudged (`nn_jawab.png`, kept `খণ্ড ২ [?], পৃ. ১৬`). `v3-A` stops strictly at `0463` — pivots onto `v4/0313`! | `scans/0471.png`–`0472.png` |
