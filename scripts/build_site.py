@@ -25,6 +25,7 @@ BOOKS_DIR = ROOT / "books"
 SITE_DIR = ROOT / "site"
 CONTENT_DIR = SITE_DIR / "content"
 DATA_DIR = SITE_DIR / "data"
+IMG_DIR = SITE_DIR / "static" / "img"
 
 
 def write_hugo_page(path: Path, front_matter: dict, body: str = "") -> None:
@@ -74,6 +75,11 @@ def generate_site(books: list[Book]) -> None:
         shutil.rmtree(DATA_DIR)
     CONTENT_DIR.mkdir(parents=True, exist_ok=True)
     DATA_DIR.mkdir(parents=True, exist_ok=True)
+
+    shutil.rmtree(IMG_DIR, ignore_errors=True)
+    for b in books:
+        if (b.dir_path / "img").is_dir():
+            shutil.copytree(b.dir_path / "img", IMG_DIR / b.id)
 
     # Home page data
     summaries = [book_summary(b) for b in books]
@@ -222,8 +228,8 @@ def generate_site(books: list[Book]) -> None:
                         "page": seg.page,
                         "page_url": f"books/{b.id}/{seg.page}/",
                         "mark_label": f"পৃ. {bn_num(printed if printed is not None else seg.page)}",
-                        "bn_html": render_blocks(seg.bn) if seg.bn else "",
-                        "src_html": render_blocks(seg.src),
+                        "bn_html": render_blocks(seg.bn, f"../../../../img/{b.id}/") if seg.bn else "",
+                        "src_html": render_blocks(seg.src, f"../../../../img/{b.id}/"),
                     }
                 )
 
@@ -288,8 +294,8 @@ def generate_site(books: list[Book]) -> None:
                         "unit": "পৃষ্ঠা",
                     },
                     "has_bn": bn_text is not None,
-                    "bn_html": render_blocks(bn_text) if bn_text else "",
-                    "src_html": render_blocks(src_text),
+                    "bn_html": render_blocks(bn_text, f"../../../img/{b.id}/") if bn_text else "",
+                    "src_html": render_blocks(src_text, f"../../../img/{b.id}/"),
                 },
             )
 

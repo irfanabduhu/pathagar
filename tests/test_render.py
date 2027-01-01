@@ -4,6 +4,12 @@ from scripts.lib.render import render_blocks, validate_bn_markdown
 
 
 class TestRender(unittest.TestCase):
+    def test_image_block_becomes_a_figure(self) -> None:
+        html = render_blocks('![মানচিত্র "১"](map-1.webp)', "../img/b/")
+        self.assertIn('<img src="../img/b/map-1.webp" alt="মানচিত্র &quot;১&quot;" loading="lazy">', html)
+        self.assertIn("<figcaption>", html)
+        self.assertNotIn("<img", render_blocks("![x](../secret.png)"))
+
     def test_footnotes_run_to_end_of_page(self) -> None:
         html = render_blocks("Body\n\n**টীকা ১:** note\n\nmore note\n\n## Next\n\nBody")
         self.assertIn('<p class="fn">more note</p>', html)

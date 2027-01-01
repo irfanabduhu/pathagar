@@ -46,6 +46,7 @@ The site renderer supports a deliberate, clean subset of Markdown so books look 
 - **Blockquotes (`> `):** Used for Quranic verses, hadiths, duas, poetry/verse, block quotations, epigraphs, and letters quoted inside the text.
 - **Inline emphasis:** `**bold**` and `*italic*`.
 - **No other Markdown:** No YAML/TOML front-matter, no raw HTML, no tables, no bullet lists using `-` (use numbered Bangla paragraphs `১.`, `২.` or prose instead), and no Markdown links.
+- **Figures:** Maps, photos and drawn diagrams go in `books/<id>/img/` (WebP, about 1200 px wide). In `bn/`, put `![বাংলা ক্যাপশন](name.webp)` in its own block, where the figure stands in the book. For a Bangla book, put it in `src/`.
 
 ---
 

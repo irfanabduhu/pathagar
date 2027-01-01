@@ -12,6 +12,7 @@ __pycache__/
 # Generated Hugo build outputs (rebuilt from books/ by scripts/build_site.py)
 site/content/
 site/data/
+site/static/img/
 site/public/
 site/resources/
 site/.hugo_build.lock

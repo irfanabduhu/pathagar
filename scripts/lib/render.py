@@ -5,6 +5,7 @@ Supported syntax:
 - `## ` headings (rendered as <h2>)
 - `> ` blockquotes (Arabic/Urdu/Farsi/Quranic/dua lines inside blockquotes are styled RTL)
 - `**bold**` and `*italic*`
+- `![caption](name.webp)` alone in a block: a figure from books/<id>/img/
 """
 
 from __future__ import annotations
@@ -28,6 +29,9 @@ BOLD_RE = re.compile(r"\*\*(.+?)\*\*")
 ITALIC_RE = re.compile(r"\*(.+?)\*")
 FOOTNOTE_RE = re.compile(r"^\([০-৯\d]+\)\s")
 
+# A figure: a whole block that names a file in the book's img/ folder.
+IMAGE_RE = re.compile(r"^!\[([^\]\n]*)\]\(([A-Za-z0-9_-]+\.(?:webp|png|jpg))\)$")
+
 # Validation patterns for bn/*.md
 DISALLOWED_HEADING_RE = re.compile(r"^(?:#|###+)\s+", re.M)
 FRONTMATTER_RE = re.compile(r"^\s*---\s*$", re.M)
@@ -46,7 +50,8 @@ def _wrap_inline_arabic(m: re.Match[str]) -> str:
     return f'<span class="ar" dir="rtl" lang="ar">{run}</span>'
 
 
-def render_blocks(text: str) -> str:
+def render_blocks(text: str, img_base: str = "") -> str:
+    """img_base is the relative URL from the page to the book's images."""
     if not text or not text.strip():
         return ""
     # A heading glued directly to the preceding line (no blank line) is highlighted text (Turath quirk), not a heading.
@@ -63,6 +68,16 @@ def render_blocks(text: str) -> str:
             in_footnotes = True
             continue
         in_footnotes = in_footnotes or block.startswith("**টীকা")
+        if m := IMAGE_RE.match(block):
+            alt = html.escape(m.group(1), quote=True)
+            caption = INLINE_AR_RE.sub(_wrap_inline_arabic, alt) if BENGALI_RE.search(alt) else alt
+            src = img_base + m.group(2)
+            rendered.append(
+                f'<figure><a href="{src}"><img src="{src}" alt="{alt}" loading="lazy"></a>'
+                + (f"<figcaption>{caption}</figcaption>" if caption else "")
+                + "</figure>"
+            )
+            continue
         tag = "p"
         body = block
         m = HEADING_BLOCK_RE.match(block)

@@ -9,7 +9,7 @@ from pathlib import Path
 
 from .chapters import Chapter, TocHeading, build_chapters, flat_toc
 from .languages import SOURCE_TYPE_BN, STYLE_CHOICES, lang_info
-from .render import validate_bn_markdown
+from .render import IMAGE_RE, validate_bn_markdown
 
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 BOOK_ID_RE = re.compile(r"^[a-z0-9][a-z0-9_-]*$")
@@ -119,7 +119,13 @@ def load_books(books_root: Path, validate: bool = True) -> tuple[list[Book], lis
             if path.exists():
                 raw = path.read_text(encoding="utf-8")
                 if validate:
-                    errors.extend(validate_bn_markdown(raw, f"books/{book_id}/{path.parent.name}/{path.name}"))
+                    label = f"books/{book_id}/{path.parent.name}/{path.name}"
+                    errors.extend(validate_bn_markdown(raw, label))
+                    for block in re.split(r"\n\s*\n", raw):
+                        if block.strip().startswith("!["):
+                            m = IMAGE_RE.match(block.strip())
+                            if not m or not (book_dir / "img" / m.group(2)).is_file():
+                                errors.append(f"{label}: bad image line or missing file in img/: {block.strip()!r}")
                 if raw.strip():
                     translated.add(n)
 

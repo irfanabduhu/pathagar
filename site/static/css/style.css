@@ -87,6 +87,9 @@ button.bar-title:hover{color:var(--ink);background:var(--rule)}
 
 .text{min-width:0}
 .text p{margin:0 0 1.05em;hyphens:none}
+.text figure{margin:1.8em 0;text-align:center}
+.text img{max-width:100%;height:auto;border-radius:4px;background:#fff}
+.text figcaption{font-size:.8em;line-height:1.7;color:var(--soft);margin-top:.5em}
 .text h2{font-size:1.12em;margin:1.9em 0 .6em}
 .text strong{font-weight:700}
 /* quotes; a Quran or dua line in Arabic leads, its meaning follows */
