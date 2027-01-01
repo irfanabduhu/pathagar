@@ -277,3 +277,10 @@ Seeded from canonical series conventions in `books/tarjumanus-sunnah-v3/glossary
 | احبار و رہبان | ইহুদি পণ্ডিত ও খ্রিস্টান সন্ন্যাসী | `0073` |
 | جزئی واقعہ | খুঁটিনাটি ঘটনা | `0072`–`0073` (NOT `খণ্ডিত`!) |
 | `0071`–`0073` scan notes | `0071`: dropped `رح` on `نانوتویؒ`; Quran `3:49` exact `بِإِذْنِ ٱللَّهِ`. `0072`: `کہ چہ`→**`کہ نہ`**; dropped `رح` on `حافظ ابنِ تیمیہؒ`, `ع` on `جبرئیلؑ`, superscript `جو` in `جو خدمت`; bare `ورقہ بن نوفل`; Persian couplet exact. `0073`: `کر دے گی`→**`کرے گی`**; stray opening `”` print artifact omitted; dropped `رض` on `سلمان فارسیؓ`; bare `ہرقل`, `ابوسفیان`, `ابنِ ناطور`. | `scans/0082.png`–`0084.png` |
+
+### Batch `v4-B23` (`0074`–`0076`)
+| Urdu / Arabic | Bangla | Notes |
+| --- | --- | --- |
+| مجاز | লাক্ষণিক / আলংকারিক (NOT `উপমা` = `تشبیہ`) | `0075`–`0076` (recurring in `0139`, `0164`, `0282`) |
+| شاہِ تُبّع / پادری / صحفِ سماویہ | বাদশাহ তুব্বা / পাদরি / আসমানি সহিফাসমূহ | `0074`–`0076` |
+| `0074`–`0076` scan notes | `0074`: `حافظ عماد الدین ابنِ کثیر` bare on `0085.png`. `0075`: `مغیرہ بن شعبہ` bare on `0086.png`; author's `v3` ref `ص ۱۴۳ حدیث ۹৪১` kept verbatim (actual Mughirah hadith in our `v3` is H. 971). `0076`: `مغیرہ ابنِ شعبہ` & `حافظ ابنِ کثیر` bare on `0087.png`; plural `پادریوں کے بیان میں` verified. | `scans/0085.png`–`0087.png` |
