@@ -2447,3 +2447,14 @@ Seeded from the standardized conventions established across *Tarjumanus Sunnah* 
 | عشرة آباء / دس پشتوں | দশ পূর্বপুরুষ / দশ পুরুষ | `0466` H. 1203 |
 | تکوینی ارادہ / مسئلۂ ارتقاء | সৃষ্টিগত ইচ্ছা (*তাকউইনি ইরাদা*) / বিবর্তনবাদ | `0466` comm. H. 1204 |
 | `0464`–`0466` scan notes | `0464`: `ص ۹۴`→`ص ۹۶ ج ۱` restored in `src/` (vertical `۱` below `صـ`); Q `2:36`/`7:24` exact; bare `حضرت انس`. `0465`: `ص ۹۲ ج ۱` restored in `src/`. `0466`: `ص ۹۸ ج ۱`, `ص ۵۳ ج ۱`, `ص ۱۰۳ ج ۱` restored in `src/` (`v3_0466_98_4x.png`); `নুহ` standardized to match `v3/glossary.md`; H. 1204 Ar/Ur boundary diff note deferred to `0467.md` (no `[…]` after trailing `…`). | `scans/0473.png`–`0475.png` |
+
+### Stream 1 Batch (`0445`–`0447`)
+| Urdu / Arabic | Bangla | Notes |
+| --- | --- | --- |
+| مبین | *মুবিন* (স্পষ্টভাবে বর্ণনাকারী) | `0445` |
+| بعث / بعثت | বা‘স / **বি‘সাত** | standardized (`বি‘সাত` across `0445`–`0447`) |
+| وحی النبوۃ / نبیِ مکلم | *ওহিয়ুন নুবুওয়াত* / *নাবিয়্যুম মুকাল্লাম* | `0447` |
+| بعثتِ شرعی / بعثتِ کونی | শরিয়তি বি‘সাত (*বি‘সাতে শরয়ি*) / সৃষ্টিগত বি‘সাত (*বি‘সাতে কাওনি*) | `0447` |
+| بالاضافت | সম্বন্ধপদ-যুক্ত (*বিল-ইজাফাহ*) | `0447` |
+| نبیہ | নারী নবী | `0446` |
+| `0445`–`0447` scan notes | `0445`: **`حافظ ابن تیمیہؒ`** restored in `src/0445.txt` (`v3_0445_ibntaym3.png`); `الیواقیت والجواہر ص ۲۴۴ و ص ۲۴۵` & `کتاب النبوات ص ۱۷۳ و ۱۷۴` verified. `0446`: 11/11 exact Uthmani ayat; `55:35` misplaced inside `وحی` box in print; `7:167` Ur omits `إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ`; `استعمال فرمایا گیا` print slip (Allah is subject, not referent). `0447`: `بالاضافت کے [?] میں ہے` — likely **`حیّز`** (*ḥayyiz*, পরিধি), kept `[?]` due to border ink merge. | `scans/0454.png`–`0456.png` |
