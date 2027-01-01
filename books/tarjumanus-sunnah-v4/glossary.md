@@ -367,3 +367,14 @@ Seeded from canonical series conventions in `books/tarjumanus-sunnah-v3/glossary
 | براتِ عاشقاں بر شاخِ آہو | *বারাতে আশিকান বার শাখে আহু* (নিছক আকাশকুসুম আশা) | `0103` |
 | مادۂ تولید | প্রজনন-রস (*মাদ্দায়ে তাওলিদ*) | `0103` |
 | `0101`–`0103` scan notes | `0101`: **`حضرت ابنِ مسعودؓ`** restored in `src/0101.txt` (`v4_0101_mid.png`); stray `اور` inside `”اور تلبیس“`; printer cut off `47:23` Urdu gloss at `پھر ان کو`; Q `54:1` & `47:23` exact Uthmani. `0102`: clean honorifics (`ﷺ`, `﵇`). `0103`: kept `src/0103.txt` (`اپنی مداخلت کی اسی صورت سے کام لیا ہو ۔“`) & aligned `bn/0103.md` cleanly with zero `[?]`; quoted `”آیاتِ الوہیت“`. | `scans/0112.png`–`0114.png` |
+
+### Batch `v4-B33` (`0104`–`0106`)
+| Urdu / Arabic | Bangla | Notes |
+| --- | --- | --- |
+| حرفِ کن / تعامل | *হরফে কুন* / নিরবচ্ছিন্ন আমল ও অনুসরণ (*তাআমুল*) | `0104`–`0105` |
+| مذاق | রুচি ও ধাঁচ (NOT রসিকতা) | `0105` |
+| مسموعات و مبصرات | শোনা ও দেখা বিষয়াদি | `0105` |
+| دقیانوسی خیالات | সেকেলে চিন্তাভাবনা | `0106` |
+| روسی اور امریکی سیاروں | রুশ ও মার্কিন কৃত্রিম উপগ্রহসমূহ | `0106` |
+| اکبر الہ آبادی | আকবর এলাহাবাদি | `0106` |
+| `0104`–`0106` scan notes | `0104`: reader pen underlines on bare `حضرت مریم` (×2); Q `3:59` exact Uthmani. `0105`: **`کوئی اصل حل`** & **`صحابہ کرامؓ`** restored in `src/0105.txt` (`v4_0105_top.png`/`mid.png`); L2 `تاویلِ معجزات کے اسباب`; `”بے علمی“` quoted; `بہم` verified; `من ههنا` transliterated. `0106`: Akbar couplet exact; clean honorifics (`ﷺ`, `﵇`). | `scans/0115.png`–`0117.png` |
