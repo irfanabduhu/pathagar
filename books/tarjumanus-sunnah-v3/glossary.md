@@ -2570,3 +2570,14 @@ Seeded from the standardized conventions established across *Tarjumanus Sunnah* 
 | بيت المقدس | বাইতুল মাকদিস | Dominant `v3` (`12×`) |
 | حذيفة بن اليمان / ابى حبة البدرى / ابن المسيب / الضحاك / ام هانى / ابن جريج | হুযাইফা ইবনুল ইয়ামান / আবু হাব্বা বদরি / ইবনুল মুসাইয়্যাব / দাহহাক / উম্মে হানি / ইবনে জুরাইজ | `0463` |
 | `0462`–`0463` scan notes | `src/0462.txt`: restored 2× dropped **`ؒ`** on **`حافظ موصوفؒ`** (`h1.png`, `h3.png`); 2nd `حافظ موصوف` genuinely bare (`h2.png`). Q `53:18` printed extra leading `وَ` (`وَلَقَدْ`). `0463`: `الخصائص الكبرى ص ۱۵۳ ج ۱` crisp (`nn_khasais.png`); `الجواب الصحيح ص ۱۶ ج ۲` bottom glyph smudged (`nn_jawab.png`, kept `খণ্ড ২ [?], পৃ. ১৬`). `v3-A` stops strictly at `0463` — pivots onto `v4/0313`! | `scans/0471.png`–`0472.png` |
+
+### Batch `0481`–`0483` (Nuh ﵇ end, H. 1215–1218, Hud ﵇ L2)
+| Urdu / Arabic | Bangla | Notes |
+| --- | --- | --- |
+| نشاۃ ثانیہ / کرک نوح | নবসূচনা (*নাশআতে সানিয়াহ*) / কারাক নুহ | `0481` |
+| صومِ دہر / ملتِ حنیف | সারা জীবন রোজা রাখা (*সাওমুদ দাহর*) / *মিল্লাতে হানিফ* | `0482` |
+| ابنِ لہيعہ | ইবনে লাহিয়া | Canonical (`glossary.md:1883`) |
+| ابو ذر | আবু যর | Canonical (`glossary.md:445`) |
+| یافث / صقالبہ | ইয়াফিস / সাকালিবা (স্লাভ জাতি) | `0483` |
+| عادِ اولیٰ / عادِ ثانیہ / صدا و صمود اور ہرا | আদে উলা / আদে সানিয়া / সাদা, সামুদ ও হারা | `0483` |
+| `0481`–`0483` scan notes | `src/0481.txt`: restored `سیوطیؒ` (`490_suyuti.png`) & `ص ۱۳۶ ج ۱` (`490_cites.png`); `درمنثور ص [?]` genuinely smudged. `src/0482.txt`: fixed `عمر`→**`عمرو`** (`491_ibnamr.png`), restored **`حافظ ابن کثیرؒ`** (`491_ik.png` pixel-verified!). `src/0483.txt`: restored **`و`** in `احمد والترمذى` (`492_h1218_end.png`), restored **`حافظ ابن کثیرؒ`** (`492_ik_hud2.png` pixel-verified!), removed spurious `رضی اللہ عنہ` on bare **`حضرت علی`** (`492_ali2.png`). | `scans/0490.png`–`0492.png` |
