@@ -2514,3 +2514,16 @@ Seeded from the standardized conventions established across *Tarjumanus Sunnah* 
 | ارتقائی حرکت | ক্রমবিকাশমূলক অগ্রগতি (*ইরতিকায়ি হারাকাত*) | `0473` |
 | امرأۃ / المرء / ابنیت | *ইমরাআহ* / *আল-মারউ* / পুত্রত্ব (*ইবনিয়াত*) | `0474` |
 | `0472`–`0474` scan notes | `0472`: ink-smudged `رَبِّ [?] فِىْ` (`v3_0472_zidni.png`); `۱۴۰` verified. `0473`: **`حضرت شاہ عبدالقادرؒ`** restored in `src/0473.txt` (`v3_0473_shah.png`); Ur H. 1211 **`ابوہریرہؓ`** & `(بائیں)` (`v3_0473_h1211.png`) — carry to `0475.md`! `0474`: **`امام شافعیؒ` ×2** restored in `src/0474.txt` (`v3_0474_shafii2.png`); bare `امام قرطبی` & literal `سورۂ بقرہ` slip (for `4:1`) verified; Q `4:1` exact Uthmani. | `scans/0481.png`–`0483.png` |
+
+### Batch `0457`–`0459` (H. 1201 end & H. 1202 Isra/Mi'raj)
+| Urdu / Arabic | Bangla | Notes |
+| --- | --- | --- |
+| جبرئیل / جِبْرِيْلُ | জিবরাইল | Dominant across `v3` (`50×` vs `জিবরিল`); explicit canonical rule |
+| طَسْت / طشت | তশত (বড় থালা) | `0457` |
+| حَطِیْم / حِجْر | হাতিম / হিজর | `0457` |
+| بُرَاق | বুরাক | `0457` |
+| مَالِكِ بْنِ صَعْصَعَةَ | মালেক ইবনে সা‘সাআ | `0457` (aligned to canonical `مالک → মালেক`) |
+| مَرْحَبًا بِالْاِبْنِ / الْاَخِ الصَّالِحِ | নেককার পুত্র / নেককার ভাই ও নেককার নবীকে স্বাগতম | `0458`–`0459` |
+| فَنِعْمَ الْمَجِىْءُ جَاءَ | কতই না উত্তম এই আগমন! | `0458`–`0459` (*maṣdar mīmī*, avoids pleonasm) |
+| وَقَدْ اُرْسِلَ اِلَيْهِ | তাঁকে কি ডেকে পাঠানো হয়েছে? | `0457`–`0459` (exact Ar; Ur paraphrases `معراج ہوئی ہے`) |
+| `0457`–`0459` scan notes | `src/0458.txt` Ar 2nd heaven patched `قِيْلَ`→`قَالَ مَرْحَبًا بِهٖ` (`scans/0467.png` pixel-verified, lithograph slip for `قِيلَ`); `src/0459.txt` restored 2 dropped `علیہ السلام` after `جبرئیل` (4th & 6th heavens, `scans/0468.png` pixel-verified); 3 `صلح` print slips (`0467.png` ×1, `0468.png` ×2) logged for `0460.md` consolidated H. 1202 note. | `scans/0466.png`–`0468.png` |
