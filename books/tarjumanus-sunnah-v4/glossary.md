@@ -525,3 +525,10 @@ Seeded from canonical series conventions in `books/tarjumanus-sunnah-v3/glossary
 - `عدمِ ثبوت / ثبوتِ عدم` → **প্রমাণিত না হওয়া / অস্তিত্বহীনতা প্রমাণিত হওয়া** (`0127`)
 - `حسنِ بصریؒ` / `امام شافعیؒ` → **হাসান বসরি ﵀ / ইমাম শাফেয়ি ﵀** (`0127` L1 heading, both `رح` confirmed on `0138.png`)
 - Scan OCR patches: `src/0125.txt` (`صحابہ رضی اللہ عنہم کی مشتاق آنکھیں`); note `0126` (`0137.png`) `آپؐ کی مجلس` (pronoun kept bare in Bangla) and `0127` (`0138.png`) print dittography `اور اور ثبوتِ عدم میں`. Also `bn/0124.md` trailing `…` → `—` for clean couplet seam into `0125.md`.
+
+### Batch `0334`–`0336` (Stream 1, Printed pp. `৩১২`–`৩১৪`)
+- `شغدوف` *(classic: `شُقْدُف`)* → ***শুগদুফ*** (উটের পিঠের ছাউনিযুক্ত আসন) (`0334`)
+- `زمہریر` → **যামহারির** (হিমশীতল বায়ুস্তর) (`0334` fn. 1395, OCR fix vs `زہر`)
+- `ابو بکرۃؓ` → **আবু বাকরাহ ﵁** (`0335`, distinct from `আবু বকর`)
+- `ولایت / تولیت` *(political office)* → **শাসনভার (*উইলায়াত*)** (`0335` H. 1398 — distinguish from spiritual `বেলায়েত`)
+- Scan OCR patches: `src/0334.txt` (2× `ابو ہریرہ رضی اللہ عنہ`, **`زمہریر کا راز`** vs `زہر`, `عیسیٰؑ` verified; fn. 1395 ends abruptly on print p. 312), `src/0335.txt` (`ابو ہریرہ رضی اللہ عنہ`, **`حضور صلی اللہ علیہ وسلم`**, `ابو بکرۃ رضی اللہ عنہ`, fn. 1399 **`اللہ تعالیٰ نے`** & **`حضرت امام حسن رضی اللہ عنہ`**; `سنہ [?] میں` genuinely ink-blotted). Note `0336` (`0347.png`) prints numbering typo `(۱۵۰۰)` in both Ar & Ur (normalized to `(۱۴۰۰)`).
