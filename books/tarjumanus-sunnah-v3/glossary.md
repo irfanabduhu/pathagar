@@ -2527,3 +2527,24 @@ Seeded from the standardized conventions established across *Tarjumanus Sunnah* 
 | فَنِعْمَ الْمَجِىْءُ جَاءَ | কতই না উত্তম এই আগমন! | `0458`–`0459` (*maṣdar mīmī*, avoids pleonasm) |
 | وَقَدْ اُرْسِلَ اِلَيْهِ | তাঁকে কি ডেকে পাঠানো হয়েছে? | `0457`–`0459` (exact Ar; Ur paraphrases `معراج ہوئی ہے`) |
 | `0457`–`0459` scan notes | `src/0458.txt` Ar 2nd heaven patched `قِيْلَ`→`قَالَ مَرْحَبًا بِهٖ` (`scans/0467.png` pixel-verified, lithograph slip for `قِيلَ`); `src/0459.txt` restored 2 dropped `علیہ السلام` after `جبرئیل` (4th & 6th heavens, `scans/0468.png` pixel-verified); 3 `صلح` print slips (`0467.png` ×1, `0468.png` ×2) logged for `0460.md` consolidated H. 1202 note. | `scans/0466.png`–`0468.png` |
+
+### Batch `0460`–`0461` (H. 1202 cont. & Daniel / Al-Jawab as-Sahih quote)
+| Urdu / Arabic | Bangla | Notes |
+| --- | --- | --- |
+| سدرۃ المنتہیٰ / بیت المعمور | *সিদরাতুল মুনতাহা* / *বাইতুল মামুর* | `0460`–`0461` |
+| قِلَالِ هَجَرَ | *হাজর* (একটি প্রাচীন অঞ্চল)-এর বড় মটকা (*কিলাল*) | Glossed to avoid colliding w/ `হিজর` (`0457`) & Hagar |
+| هَاجَر / ہاجر | হাজেরা | Canonical matching `bn/0600.md:3` (`0461` note records Ar/Ur `ہاجر`) |
+| غِبْطَة | পরম সৌভাগ্য (*গিবতা*) | Canonical `গিবতা`, NOT `গিবতাহ` (`glossary.md:1830`) |
+| دانیال / نِیل و فرات | দানিয়াল / নীল ও ফুরাত | `0460`–`0461` |
+| `0460`–`0461` scan notes | `src/0460.txt`: restored dropped **`وَ`** (`قِيْلَ وَمَنْ مَّعَكَ`, `0469_wa.png`), dropped **`اے`** (`اے جبرئیل`, `0469_jib.png`), and `:` after `قال دانيال النبى:` (`0469_dan.png`). `src/0461.txt`: fixed `ہاجرہ`→**`ہاجر`** (`0470_hajar.png`). `(الجواب الصحيح ص ۱۴ / ۲)` stacked glyph smudged (`0470_14_exact.png`), kept `খণ্ড [?], পৃ. ১৪ [?]`. H. 1202 closes on `0463` — fold `0457`–`0461` diffs (`وَقَدْ بُعِثَ`, `صلح` slip ×1 on `0460`, etc.) into `0463.md`'s consolidated note! | `scans/0469.png`–`0470.png` |
+
+### Batch `0475`–`0477` (H. 1211 end, H. 1212, Idris ﵇ L2)
+| Urdu / Arabic | Bangla | Notes |
+| --- | --- | --- |
+| المرءۃ المسلمۃ / مسلمان عورت | *আল-মারআতুল মুসলিমা* / *মুসলমান আওরত* | `0476` |
+| حضرت شیث علیہ السلام | হযরত শিস ﵇ | `0477` |
+| سيدنا ادريس عليه الصلوٰة والسلام | সাইয়্যিদুনা ইদরিস ﵇ | `0477` L2 heading |
+| حلیہ مبارک | পবিত্র দৈহিক বিবরণ (*হুলিয়ায়ে মুবারাক*) | `0477` |
+| عجلت پسند | তাড়াহুড়োপ্রবণ | `0477` |
+| وفى بعضه نكارة | ওয়া ফি বা‘দিহি নাকারাতুন | `0477` |
+| `0475`–`0477` scan notes | `0475`: `لَوْلَا بَنِىْ اِسْرَائِيْلَ` (oblique `بَنِىْ` verbatim); author's `خلق منہا زوجہا` slip & Q `7:189` `تمہارا پروردگار` flagged transparently; H. 1212 Ur `ابوہریرہؓ` (`484_abuhur.png`). `0476`: `ابوہریرہؓ` (`485_abuhur.png`); giant ink blot on `ہر نوع` (`485_blot_zoom.png`). `0477`: `src/0477.txt` patched **`[?] مقامات میں` → `بڑی مقامات ہیں`** (`486_word_zoom.png`, `486_l5_right.png`, & Rev B 5× comparison vs `بڑی`/`فطری` on `0485`); `حافظ ابن کثیرؒ` (`486_ik2.png`), `ابن عباسؓ` & `ابوسعید خدریؓ` (`486_sahaba.png`). | `scans/0484.png`–`0486.png` |
