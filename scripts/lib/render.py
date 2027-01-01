@@ -32,6 +32,10 @@ FOOTNOTE_RE = re.compile(r"^\([০-৯\d]+\)\s")
 # A figure: a whole block that names a file in the book's img/ folder.
 IMAGE_RE = re.compile(r"^!\[([^\]\n]*)\]\(([A-Za-z0-9_-]+\.(?:webp|png|jpg))\)$")
 
+# The two halves of a paragraph cut by a page break, in rendered HTML (one block per line).
+CUT_END_RE = re.compile(r'^<p( class="cut-start")?>(.*[^\s.…])\s*(?:…|\.{3})</p>$')
+CUT_START_RE = re.compile(r"^<p>(?:…|\.{3})(?![.…])\s*")
+
 # Validation patterns for bn/*.md
 DISALLOWED_HEADING_RE = re.compile(r"^(?:#|###+)\s+", re.M)
 FRONTMATTER_RE = re.compile(r"^\s*---\s*$", re.M)
@@ -105,6 +109,24 @@ def render_blocks(text: str, img_base: str = "") -> str:
         fn = tag == "p" and (in_footnotes or FOOTNOTE_RE.match(block))
         rendered.append(f'<{tag} class="fn">{body}</{tag}>' if fn else f"<{tag}>{body}</{tag}>")
     return "\n".join(rendered)
+
+
+def join_cut_pages(pages: list[str]) -> list[str]:
+    """Join a paragraph cut by a page break ("… কথা…" + "…শেষ") in a chapter's rendered pages.
+
+    Drops both ellipses and marks the two halves; style.css runs them together as one paragraph.
+    Cuts that touch a quotation or a footnote keep their ellipses.
+    """
+    pages = list(pages)
+    for i in range(len(pages) - 1):
+        head, _, last = pages[i].rpartition("\n")
+        end = CUT_END_RE.match(last)
+        start = CUT_START_RE.match(pages[i + 1])
+        if end and start:
+            cls = "cut-start cut-end" if end.group(1) else "cut-end"
+            pages[i] = f'{head}\n<p class="{cls}">{end.group(2)}</p>'.lstrip("\n")
+            pages[i + 1] = '<p class="cut-start">' + pages[i + 1][start.end():]
+    return pages
 
 
 def validate_bn_markdown(text: str, path_label: str) -> list[str]:

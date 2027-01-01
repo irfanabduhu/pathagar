@@ -26,7 +26,7 @@ Before translating any book, check its `books/<book_id>/meta.json` (for `lang`, 
 3. **Preserve the author's voice and register.**
    - Match the original's register: solemn and scholarly for classical treatises, crisp and analytical for history/philosophy, evocative and rhythmic for literature, warm and conversational for personal essays or letters.
    - Never flatten a witty, poetic, or forceful author into dry textbook prose — and never make a serious scholarly text casual.
-4. **Page breaks mid-sentence.** If `src/NNNN.txt` begins or ends mid-sentence, translate the fragment faithfully as it appears and mark the cut with an ellipsis (`…`). Never pull sentences from the next page into the current file.
+4. **Page breaks mid-sentence.** If `src/NNNN.txt` begins or ends mid-sentence, translate the fragment faithfully as it appears and mark the cut with an ellipsis (`…`). Never pull sentences from the next page into the current file. The mark goes on both sides of the cut: the site uses the pair to join the two halves and hides it from the reader.
 5. **Unclear text or scan artifacts.** If a word or phrase in `src/` is genuinely unreadable, corrupted, or ambiguous, give your best contextual reading and mark it immediately with `[?]`. Never fabricate missing sentences.
 6. **Clean output only.** Never add translator intros, summaries, "Here is the translation" preambles, or closing page/source notes — the site renders titles, page numbers, and source links automatically.
 7. **Glossary for long books.** For multi-chapter books, maintain `books/<book_id>/glossary.md` mapping key people, places, book titles, and recurring technical terms to their chosen Bangla spelling so every batch stays 100% consistent.

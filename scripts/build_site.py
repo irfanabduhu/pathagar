@@ -19,7 +19,7 @@ sys.path.insert(0, str(ROOT))
 
 from scripts.lib.books import Book, load_books  # noqa: E402
 from scripts.lib.languages import SOURCE_TYPE_BN, bn_num  # noqa: E402
-from scripts.lib.render import render_blocks  # noqa: E402
+from scripts.lib.render import join_cut_pages, render_blocks  # noqa: E402
 
 BOOKS_DIR = ROOT / "books"
 SITE_DIR = ROOT / "site"
@@ -221,14 +221,17 @@ def generate_site(books: list[Book]) -> None:
             page_range = first_str if first_str == last_str else f"{first_str}–{last_str}"
 
             segments_data = []
-            for seg in ch.segments:
+            bn_pages = join_cut_pages(
+                [render_blocks(seg.bn, f"../../../../img/{b.id}/") if seg.bn else "" for seg in ch.segments]
+            )
+            for seg, bn_html in zip(ch.segments, bn_pages):
                 printed = b.printed_pages[seg.page - 1] if seg.page - 1 < len(b.printed_pages) else seg.page
                 segments_data.append(
                     {
                         "page": seg.page,
                         "page_url": f"books/{b.id}/{seg.page}/",
                         "mark_label": f"পৃ. {bn_num(printed if printed is not None else seg.page)}",
-                        "bn_html": render_blocks(seg.bn, f"../../../../img/{b.id}/") if seg.bn else "",
+                        "bn_html": bn_html,
                         "src_html": render_blocks(seg.src, f"../../../../img/{b.id}/"),
                     }
                 )

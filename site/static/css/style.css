@@ -112,6 +112,24 @@ button.bar-title:hover{color:var(--ink);background:var(--rule)}
   .pmark{position:absolute;right:calc(100% + 18px);top:.3em;margin:0}
 }
 
+/* a paragraph cut by a page break runs on across the two pages, unless the source sits beside it */
+:root:not([data-src="on"]){
+  main:has(.cut-start){position:relative}
+  .segment:has(.cut-start,.cut-end),.segment:has(.cut-start,.cut-end) :is(.cols,.text:not(.src-col)){display:contents}
+  .cut-start,.cut-end{display:inline}
+  .cut-end::after{content:" "}
+  /* the next paragraph needs its gap back; if it is itself inline (.cut-end), an empty block makes the gap */
+  .cut-start:not(.cut-end)+p:not(.fn),
+  .segment:has(.cut-start:not(.cut-end):last-child)+.segment .text:not(.src-col)>p:first-child{margin-top:1.05em}
+  .cut-start:not(.cut-end)+.cut-end::before,
+  .segment:has(.cut-start:not(.cut-end):last-child)+.segment .cut-end:not(.cut-start):first-child::before{content:"";display:block;height:1.05em}
+  .pmark:has(+.cols .cut-start){display:inline;float:right;margin:.4em 0 0 .8em}
+  @media (min-width:1000px){
+    .segment:has(.cut-start,.cut-end)>.pmark{top:auto;right:calc(100% - 2px);margin:.3em 0 0} /* placed from main, which has 20px padding */
+    .segment:has(.cut-start,.cut-end)>.pmark:has(+.cols .text:not(.src-col)>:is(h2,blockquote,figure):first-child){margin-top:2.2rem} /* level with a block that has a wide top margin */
+  }
+}
+
 /* Arabic beside the translation */
 .cols{display:grid;grid-template-columns:1fr;gap:20px}
 .src-col{display:none}

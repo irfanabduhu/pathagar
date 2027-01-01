@@ -1,6 +1,6 @@
 import unittest
 
-from scripts.lib.render import render_blocks, validate_bn_markdown
+from scripts.lib.render import join_cut_pages, render_blocks, validate_bn_markdown
 
 
 class TestRender(unittest.TestCase):
@@ -28,6 +28,19 @@ class TestRender(unittest.TestCase):
         self.assertIn("<p>এটি একটি <strong>গুরুত্বপূর্ণ</strong> এবং <em>সুন্দর</em> অনুচ্ছেদ।</p>", html)
         self.assertIn('<blockquote><span class="rtl-quote" dir="rtl">﴿بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ﴾</span>', html)
         self.assertIn("<em>(সূরা আল-ফাতিহা: ১)</em></blockquote>", html)
+
+    def test_join_cut_pages(self) -> None:
+        self.assertEqual(
+            join_cut_pages(["<h2>ক</h2>\n<p>যখন বলে…</p>", "<p>… তখন আল্লাহ...</p>", "<p>...বলেন:</p>\n<p>খ</p>"]),
+            [
+                '<h2>ক</h2>\n<p class="cut-end">যখন বলে</p>',
+                '<p class="cut-start cut-end">তখন আল্লাহ</p>',
+                '<p class="cut-start">বলেন:</p>\n<p>খ</p>',
+            ],
+        )
+        for pages in (["<p>ক…</p>", "<p>খ</p>"], ["<p>ক।</p>", "<p>…খ</p>"], ["<p>ক…</p>", ""],
+                      ['<p class="fn">ক…</p>', "<p>…খ</p>"], ["<p>ক…</p>", "<blockquote>…খ</blockquote>"]):
+            self.assertEqual(join_cut_pages(pages), pages)
 
     def test_arabic_quote_line_starting_with_ellipsis_is_rtl(self) -> None:
         html = render_blocks("> … وقال العلماء")
