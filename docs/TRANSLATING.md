@@ -68,6 +68,7 @@ Follow these rules whenever translating Islamic scholarship, tafsir, hadith, fiq
    > "তোমাদেরকে যেসব বড় গুনাহ থেকে নিষেধ করা হয়েছে, তোমরা যদি সেগুলো থেকে বেঁচে থাকো, তবে আমি তোমাদের ছোট পাপগুলো মোচন করে দেব এবং তোমাদেরকে সম্মানজনক স্থানে প্রবেশ করাব।" *(সূরা আন-নিসা: ৩১)*
    ```
 
+   **Woven phrases.** When the author or a speaker weaves Quranic words into a sentence, mark exactly those words with `﴿ … ﴾` in `src/` and in `bn/`, even if the print has no brackets. In `bn/`, keep the sentence whole and put the Arabic and the reference after the Bangla rendering: `… তারা তাদের কৃতকর্মের শাস্তি ভোগ করল (﴿فَذَاقَتْ وَبَالَ أَمْرِهَا﴾, সূরা আত-তালাক: ৯)`. Do not mark everyday formulas (`إن شاء الله`, `في سبيل الله`, `رضي الله عنهم`) or an ordinary phrase that only happens to match.
 3. **Duas and adhkar (`« … »`).** For a supplication or dhikr meant to be recited, put the Arabic text with full tashkeel inside `« … »` on its own line inside the blockquote (keeping the book's exact wording), followed by the Bangla meaning in quotes.
 4. **Hadith & source fidelity.**
    - Translate the wording closely and preserve every narrator in an isnad (`أخبرنا` → "আমাদের কাছে বর্ণনা করেছেন", `حدثنا` → "আমাদের কাছে হাদিস বর্ণনা করেছেন", `عن` → "থেকে").
