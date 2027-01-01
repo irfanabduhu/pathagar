@@ -378,3 +378,13 @@ Seeded from canonical series conventions in `books/tarjumanus-sunnah-v3/glossary
 | روسی اور امریکی سیاروں | রুশ ও মার্কিন কৃত্রিম উপগ্রহসমূহ | `0106` |
 | اکبر الہ آبادی | আকবর এলাহাবাদি | `0106` |
 | `0104`–`0106` scan notes | `0104`: reader pen underlines on bare `حضرت مریم` (×2); Q `3:59` exact Uthmani. `0105`: **`کوئی اصل حل`** & **`صحابہ کرامؓ`** restored in `src/0105.txt` (`v4_0105_top.png`/`mid.png`); L2 `تاویلِ معجزات کے اسباب`; `”بے علمی“` quoted; `بہم` verified; `من ههنا` transliterated. `0106`: Akbar couplet exact; clean honorifics (`ﷺ`, `﵇`). | `scans/0115.png`–`0117.png` |
+
+### Batch `v4-B34` (`0107`–`0109` — L1 Chapter Start)
+| Urdu / Arabic | Bangla | Notes |
+| --- | --- | --- |
+| خصائص الکبریٰ / شفا | *খাসাইসুল কুবরা* / *শিফা* | `0107` |
+| صحیح ابنِ عوانہ / ابنِ حبان / ابنِ خزیمہ / ابنِ السکن | *সহিহ ইবনে আওয়ানা* / *ইবনে হিব্বান* / *ইবনে খুযাইমা* / *ইবনুস সাকান* | `0108` (`ابنِ عوانہ` printed verbatim for *Abi Awanah*) |
+| اصولِ حدیث / مسانید / معاجم / سنن | *উসুলুল হাদিস* / *মাসানিদ* / *মাআজিম* / *সুনান* | `0108` |
+| علامہ ذہبی | আল্লামা যাহাবি | `0108` (bare) |
+| ہاتفِ جن / کاہن / منجم / راہب | *হাতিফে জিন* / কাহিন (গণক) / জ্যোতিষী / রাহিব (সন্ন্যাসী) | `0109` |
+| `0107`–`0109` scan notes | `0107`: L1 heading matched `meta.json`; Q `53:28` exact; *Al-Jawab al-Sahih* `ص ۲۳۲ ج ۴`; 16/16 bare scholar death dates verified (scan print typos: Harbi `۲۵۵ھ`→`২৮৫ হি.`, Jahiz `۲۵۶ھ`→`২৫৫ হি.`; Ibn al-Jawzi & Maqdisi omit `متوفی`). `0108`: bare names; `*দালাইলুন নুবুওয়াহ*` harmonized. `0109`: Q `2:26` exact; `”عقائد و اعمال“` & `”عام زندگی“` quotes restored; tiny `۱`/`۲`/`৩` above 3 sirah parts. | `scans/0118.png`–`0120.png` |
