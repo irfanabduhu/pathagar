@@ -2594,3 +2594,14 @@ Seeded from the standardized conventions established across *Tarjumanus Sunnah* 
 | عبد بن حميد / زيد بن الحباب / سلام ابى المنذر / عاصم بن بهدلة | আবদ ইবনে হুমাইদ / যায়েদ ইবনুল হুবাব / সাল্লাম আবিল মুনযির / আসিম ইবনে বাহদালাহ | `0486` |
 | عاد الآخرة | পরবর্তী আদ জাতি (*আদে আখিরা*) | `0486` |
 | `0484`–`0486` scan notes | `src/0486.txt`: restored dropped **`ؒ`** on **`১২১৯ - ابن کثیرؒ`** (`z_495_ik2.png`); `عباسؓ` bare (no `ابن`); `غابر` lithograph dot typo kept **`আবির`** (`z_495_lineage_l.png`); `ترجمان السنہ ص [?]` smudged (`z_495_ts_wide.png`); `البدایہ ص ۱۲۸ ج ۱` crisp (`z_495_bidaya.png`). `0484`: Ar `اَنْ يَّجْعَلَ` & `الدَّبْرَةُ عَلَيْهِمْ` verbatim (`0493_ar_mid.png`). | `scans/0493.png`–`0495.png` |
+
+### Batch `0487`–`0489` (Salih ﵇, H. 1220–1223 start)
+| Urdu / Arabic | Bangla | Notes |
+| --- | --- | --- |
+| جندع بن عمر بن لبید | জুনদা ইবনে উমর ইবনে লাবিদ | `0487` (print `عمر`) |
+| قدار بن سالف | কুদার ইবনে সালিফ | `0487` (*dammah* on `ق`) |
+| عبداللہ بن زمعہ / ابوزمعہ | আবদুল্লাহ ইবনে যামআহ / আবু যামআহ | `0487` (`যামআহ` canonical) |
+| جابر | জাবির | Canonical (`glossary.md:445`) |
+| ابورغال / فج | আবু রিগাল / গিরিপথ | `0488` |
+| مصلحۃً / مصلحت | প্রজ্ঞা ও কল্যাণবিবেচনার (*মাসলাহাত*) খাতিরে / কল্যাণবিবেচনা | `0489` |
+| `0487`–`0489` scan notes | `src/0487.txt`: restored dropped **`مکرمہ`** (`مکہ مکرمہ میں`, `0496_bot.png` pixel-verified!); print dot typo `عَفَرَهَا` noted. `0488`: Q `26:227` print `الذى`, Q `11:122`/`32:30` conflation, Q `6:67` `نباء` + `فسوف يعلمون` all noted transparently. `0489`: Ur H. 1222–1223 `ابن عمرؓ` (`﵁` singular vs Ar `﵄` dual); H. 1223 closes on `0490` (`পৃ. ৪৮৮`). | `scans/0496.png`–`0498.png` |
