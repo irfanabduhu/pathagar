@@ -2435,3 +2435,15 @@ Seeded from the standardized conventions established across *Tarjumanus Sunnah* 
 | جوتشی | জ্যোতিষী | `0443` fn. 1187 |
 | محدثین / ملہمین | *মুহাদ্দাসিন* / *মুলহামিন* | `0444` fn. 1187 (`مُحَدَّثِين`, NOT *মুহাদ্দিসিন*!) |
 | `0442`–`0444` scan notes | `0442`: **`ابوذرؓ`** restored in `src/0442.txt` (crisp `رض` on `scans/0451.png`); Ar `2,24,000` vs Ur `1,24,000`; Ur drops `لا صحيح`; smudged `البداية والنهاية` page refs kept `[?]`. `0443`: 11/11 exact Uthmani Quran verses; `(الزمر)` print typo for `38:88`; smudged `کتاب النبوات` refs kept `[?]`. `0444`: 2/2 exact Uthmani Quran verses (`4:64`, `59:7` no leading `وَ`); `کتاب النبوات` `ص ۱۶۶ و ۱۶۷` confirmed. | `scans/0451.png`–`0453.png` |
+
+### Stream 2 Pivot Batch (`0464`–`0466` — Adam ﵇)
+| Urdu / Arabic | Bangla | Notes |
+| --- | --- | --- |
+| وحنان / دستمیان / اصبہان | ওয়াহনান / দাস্তমিয়ান / ইসফাহান | `0464` (printed verbatim) |
+| کعب احبار / جبلِ ابوقبیس | কাব আহবার / জাবালে আবু কুবাইস | `0464`–`0465` (bare) |
+| ہبۃ اللہ / عبدالحارث / سمرۃ | *হিবাতুল্লাহ* / আবদুল হারিস / সামুরা | `0465` (bare) |
+| ابو امامہ / احمد بن خليد | আবু উমামা / আহমদ ইবনে খুলাইদ | `0466` H. 1203 (bare) |
+| مکلّم / قرن / قرون | *মুকাল্লাম* / কারন / *কুরুন* | `0466` H. 1203 |
+| عشرة آباء / دس پشتوں | দশ পূর্বপুরুষ / দশ পুরুষ | `0466` H. 1203 |
+| تکوینی ارادہ / مسئلۂ ارتقاء | সৃষ্টিগত ইচ্ছা (*তাকউইনি ইরাদা*) / বিবর্তনবাদ | `0466` comm. H. 1204 |
+| `0464`–`0466` scan notes | `0464`: `ص ۹۴`→`ص ۹۶ ج ۱` restored in `src/` (vertical `۱` below `صـ`); Q `2:36`/`7:24` exact; bare `حضرت انس`. `0465`: `ص ۹۲ ج ۱` restored in `src/`. `0466`: `ص ۹۸ ج ۱`, `ص ۵۳ ج ۱`, `ص ۱۰۳ ج ۱` restored in `src/` (`v3_0466_98_4x.png`); `নুহ` standardized to match `v3/glossary.md`; H. 1204 Ar/Ur boundary diff note deferred to `0467.md` (no `[…]` after trailing `…`). | `scans/0473.png`–`0475.png` |
