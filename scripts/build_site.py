@@ -35,9 +35,18 @@ def write_hugo_page(path: Path, front_matter: dict, body: str = "") -> None:
     path.write_text(content, encoding="utf-8")
 
 
+# A src page that holds this line has only chapter titles, no transcription of the original.
+NO_ORIGINAL = "(النص العربي غير منسوخ: انظر صورة الصفحة)"
+
+
+def original(src: str) -> str:
+    return "" if NO_ORIGINAL in src else src
+
+
 def book_summary(b: Book) -> dict:
     done = len(b.translated)
     return {
+        "has_original": b.lang != "bn" and any(original(b.read_src(n)) for n in range(1, b.total + 1)),
         "id": b.id,
         "url": f"books/{b.id}/",
         "title_bn": b.title_bn,
@@ -232,7 +241,7 @@ def generate_site(books: list[Book]) -> None:
                         "page_url": f"books/{b.id}/{seg.page}/",
                         "mark_label": f"পৃ. {bn_num(printed if printed is not None else seg.page)}",
                         "bn_html": bn_html,
-                        "src_html": render_blocks(seg.src, f"../../../../img/{b.id}/"),
+                        "src_html": render_blocks(original(seg.src), f"../../../../img/{b.id}/"),
                     }
                 )
 
@@ -298,7 +307,7 @@ def generate_site(books: list[Book]) -> None:
                     },
                     "has_bn": bn_text is not None,
                     "bn_html": render_blocks(bn_text, f"../../../img/{b.id}/") if bn_text else "",
-                    "src_html": render_blocks(src_text, f"../../../img/{b.id}/"),
+                    "src_html": render_blocks(original(src_text), f"../../../img/{b.id}/"),
                 },
             )
 
