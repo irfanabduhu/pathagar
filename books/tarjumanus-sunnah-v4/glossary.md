@@ -406,3 +406,14 @@ Seeded from canonical series conventions in `books/tarjumanus-sunnah-v3/glossary
 | حافظ ابنِ الصلاح / مقدمہ | হাফেজ ইবনুস সালাহ / *মুকাদ্দামা* | `0112` (bare) |
 | امر قریب | যুক্তিসংগত ও অনুমোদনের নিকটবর্তী (*আমরুন কারিব*) | `0112` |
 | `0110`–`0112` scan notes | `0110`: `حضرت عمرؓ` verified (`121_umar.png`). `0111`: **OCR `كان`→`لانّ`** patched in `src/0111.txt` (`122_zarqani.png`); body **`حافظ ابنِ تیمیہؒ`** has BOTH `لـہ` footnote bar & tiny `رح` tucked on final `ہ` (`122_ibnt_zoom.png` vs `097_bot.png`), patched in `src/0111.txt`; fn `حافظ ابنِ تیمیہ` bare (`122_fn.png`). `0112`: **`ملا علی قاریؒ`**, **`قال السيوطىؒ`**, **`امام سیوطیؒ`** patched in `src/0112.txt`; `احمد بن حنبل` bare (`123_ahmad_full.png` shows Arabic dammah `ُ`, NOT `رح`); Ar `اذا لم يعلم انه كذب` vs Ur `بشرطیکہ یہ یقین حاصل ہو…` noted inline. | `scans/0121.png`–`0123.png` |
+
+### Stream 1 Pivot Batch (`0313`–`0315`, L1 *Anba' al-Ghayb*)
+| Urdu / Arabic | Bangla | Notes |
+| --- | --- | --- |
+| انباء الغيب يعنى پیشگوئیاں | আনবাউল গাইব অর্থাৎ ভবিষ্যদ্বাণীসমূহ | `0313` L1 heading |
+| اخبارِ آحاد | *আখবারে আহাদ* (তাওয়াতুরের সীমার নিচে একক সূত্রে বর্ণিত সংবাদ) | `0313` |
+| غلو / اجمال و ابہام | বাড়াবাড়ি (*গুলু*) / সংক্ষিপ্ততা ও অস্পষ্টতা (*ইজমাল ও ইবহাম*) | `0313`–`0314` |
+| کتاب الفتن | *কিতাবুল ফিতান* (ফিতনা ও পরীক্ষার অধ্যায়) | `0314` |
+| قابلِ غبطہ | গিবতাযোগ্য (স্পৃহনীয়) | `0314` (canonical `গিবতা`) |
+| عالمِ روحانیات / عذرِ لنگ | আধ্যাত্মিক জগৎ (*আলমে রুহানিয়াত*) / খোঁড়া অজুহাত | `0315` |
+| `0313`–`0315` scan notes | `0313`: Ur `3:44` omits `نہ` before `تھے` (noted in brackets!). `0314`: Ar `11:49` omits `أَنتَ` (restored w/ Mushaf + noted in brackets!). `0315`: **both duplicate draft paragraphs preserved verbatim**; `src/0315.txt` patched **`ایمان لانے کی` → `ایمان لانے ہی کو`** (`0326_iman.png` pixel-verified!); ref `খণ্ড ১, পৃ. ৪৩–৬৫` verified. | `scans/0324.png`–`0326.png` |
