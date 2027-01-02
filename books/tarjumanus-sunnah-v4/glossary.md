@@ -904,3 +904,15 @@ Seeded from canonical series conventions in `books/tarjumanus-sunnah-v3/glossary
 - `خَازِنِ السَّمَاءِ الدُّنْيَا` → **নিকটতম আসমানের প্রহরী** (`0182`)
 - Persian & Urdu couplets: Saadi `تو کارِ زمیں را نکو ساختی…`, `نہ ہر جائے مرکب تواں تاختن…` (`0182`); `ہر بات ہے نرالی تو ہر شان ہے نئی…` (`0184`).
 - Scan patches & notes: `src/0182.txt` (restored **`نمعلوم منحرف`**, `ابوذرؓ` confirmed, Q `6:103` exact Uthmani), `src/0183.txt` (**`(اُس رمے [?] میں)`** confirmed, `لِقَاؤُهٗ` print slip, `ابوہریرہؓ`, `جابرؓ`, `ابوبکر رضی اللہ عنہ`), `src/0184.txt` (restored **`نمعلوم قرآنی زبان`**, `کہ` dittography dropped, blended `لِنُرِيَهٗ مِنْ اٰيَاتِنَا الْكُبْرٰى`, print slip `لے گیا ہو`, all 5 Q ayahs exact Uthmani, closing salawat exact).
+
+## Additions (`0390`–`0392`)
+- `زَیْد / زید بن دثنہ` → **যায়েদ** (`0390`–`0391`, both `﵁`; `0390` restored from `0401.png`)
+- `خُبَيْبٌ` → **খুবাইব** (`0390` bare; `0391` all **7/7** `﵁` [4 restored from `0402.png`]; `0392` all 3/3 `﵁`)
+- `عَاصِمُ بْنُ ثَابِتٍ` → **আসিম ইবনে সাবিত** (`0390` bare; `0392` both `﵁` [1st restored from `0403.png`])
+- `بَنُو الْحَارِثِ بْنِ عَامِرِ بْنِ نَوْفَلٍ / عُقْبَةُ بْنُ الْحَارِثِ` → **বনুল হারিস ইবনে আমির / উকবাহ ইবনুল হারিস** (`0391`–`0392`, bare)
+- `فَدْفَد` *(Ur print `پست زمین`)* → **উঁচু ও শক্ত ভূমি (*ফাদফাদ*)** (`0390`)
+- `الدَّبْر` *(Ur `مکھیوں کا چھتہ`)* → **মৌমাছি বা ভিমরুলের ঝাঁক (*দাবর*)** (`0392`)
+- `جبہ سائی` → **আল্লাহর দরবারে কপাল ঠেকানো (নামাজ আদায় করা)** (`0391` fn. `1464`)
+- `فَلَسْتُ أُبَالِي حِينَ أُقْتَلُ مُسْلِمًا …` → **Khubayb ﵁'s canonical couplet** (`0391` Ar / `0392` Ur; matches `0018`)
+- `يَٰمَرْيَمُ أَنَّىٰ لَكِ هَٰذَا` → **Q `3:37` exact Uthmani** (`0391` fn. `1464`)
+- Scan patches & notes: `src/0390.txt` (restored **`زیدؓ`**, Ar omits `فِيْ`, print `فَجَرَّدُوْهُ` / `پست زمین` / `آج سامنے آ جاؤ`), `src/0391.txt` (restored **4× `خبیبؓ`**, marked garbled word **`کھینچ کر اس پر [?] دیا`** [not `مصر`]; poetry print `وَذَالِكَ`, `وَإِنْ يَشَاءُ`, `يُبَارِكُ`, `شَلْوٍ`), `src/0392.txt` (restored **`عاصمؓ کے جسم کا`**; Bukhari refs `۵۸۵`/`۴۴۲` slightly ambiguous on `0403.png`, kept pending Mujtabai check).
