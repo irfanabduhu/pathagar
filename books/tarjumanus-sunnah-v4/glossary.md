@@ -894,3 +894,13 @@ Seeded from canonical series conventions in `books/tarjumanus-sunnah-v3/glossary
 - `عُسْفَانَ / هُذَيْلٍ / بَنُوْ لِحْيَانَ` → **উসফান / হুযাইল / বনি লিহইয়ান** (`0389`)
 - `نظرِ عبرت` → **উপদেশগ্রহণের দৃষ্টি (*নযরে ইবরাত*)** (`0389` fn.)
 - Scan patches & notes: `src/0387.txt` (restored **`ابوہریرہؓ`** in fn. line 2; print `(۱۵۶۳)`→`(১৪৬৩)`), `src/0388.txt` (`عدد` confirmed, print `کہاں سے معلوم ہوئے ۔`, Q `2:255` exact), `src/0389.txt` (restored **`صحابہ کرامؓ`**; duplicate print `(۱۵۶۳)`×3→`(১৪৬৪)`; Ur print slip `یہ حضرت عمرؓ کے دادا لگتے ہیں` vs Ar `جَدُّ عَاصِمِ بْنِ عُمَرَ بْنِ الْخَطَّابِ` [note *Fath al-Bari*: Asim ibn Thabit was maternal uncle/`خال` of Asim ibn Umar]).
+
+## Additions (`0182`–`0184`)
+- `نمعلوم` *(katib shorthand for `نہ معلوم`)* → **না জানি / জানা নেই** (verified twice: `0193.png` `نمعلوم منحرف`, `0195.png` `نمعلوم قرآنی زبان` — watch for bare `معلوم` OCR misreads!)
+- `تشریف` *(tashrīf, Form II)* → **সম্মানিত করা / মর্যাদা দান** (`0184`, NOT `আগমন`)
+- `طغرۂ امتیاز / آیاتِ کبریٰ` → **স্বাতন্ত্র্যের মুকুট / *আয়াতে কুবরা* (মহান নিদর্শনাবলি)** (`0184`)
+- `اہلِ حقائق` → ***আহলে হাকাইক* (তত্ত্বজ্ঞানী সুফিগণ)** (`0184`)
+- `قیاس کن زگلستان من بہار مرا` → ***কিয়াস কুন যি গুলিস্তানে মান বাহারে মারা*** (`0184`)
+- `خَازِنِ السَّمَاءِ الدُّنْيَا` → **নিকটতম আসমানের প্রহরী** (`0182`)
+- Persian & Urdu couplets: Saadi `تو کارِ زمیں را نکو ساختی…`, `نہ ہر جائے مرکب تواں تاختن…` (`0182`); `ہر بات ہے نرالی تو ہر شان ہے نئی…` (`0184`).
+- Scan patches & notes: `src/0182.txt` (restored **`نمعلوم منحرف`**, `ابوذرؓ` confirmed, Q `6:103` exact Uthmani), `src/0183.txt` (**`(اُس رمے [?] میں)`** confirmed, `لِقَاؤُهٗ` print slip, `ابوہریرہؓ`, `جابرؓ`, `ابوبکر رضی اللہ عنہ`), `src/0184.txt` (restored **`نمعلوم قرآنی زبان`**, `کہ` dittography dropped, blended `لِنُرِيَهٗ مِنْ اٰيَاتِنَا الْكُبْرٰى`, print slip `لے گیا ہو`, all 5 Q ayahs exact Uthmani, closing salawat exact).
