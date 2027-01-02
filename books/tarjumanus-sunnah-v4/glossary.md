@@ -1516,3 +1516,11 @@ Seeded from canonical series conventions in `books/tarjumanus-sunnah-v3/glossary
   - `src/0282.txt` (`0293.png`): OCR fix **`عُبَيْدَكَ`** → **`عَبْدَكَ`** (fatha+sukun+1-dot `ب` verified!); 2 standalone `> «…»` duas; `مسلم شریف` printed.
   - `0283` (`0294.png`): Ar/Ur print `(۱۳۳۴)` normalized to `(১৪৩৪)`; Ar `عَامَّةُ مَايِيَا لتِّجَارَةَ` (corrupted `مَالِهٖ`) verbatim; Ur `۳۲۰۰۰۰` per-wife slip vs Ar combined 1/8; 2 standalone `> «…»` duas.
   - `src/0284.txt` (`0295.png`): restored **`عبدالرحمنؓ نے`** (`رض` clearly printed); **`ابوبکرؓ نے`** verified at matn end (`bn/0284.md` fixed!); Ur 100×/10× numerical slips (`৪০০` vs `৪০,০০০`; `৪,০০,০০০` vs `৪০,০০০`) noted; fn. `1436` `[?]` verbatim.
+
+## Additions (`0493`–`0495`)
+- `بَيْضَتَهُمْ / سَنَةٌ عَامَّةٌ / الْكَنْزَيْنِ الْأَحْمَرَ وَالْأَبْيَضَ` → **মূল অস্তিত্ব / ব্যাপক দুর্ভিক্ষ / দুটি ধনভান্ডার—একটি লাল ও একটি সাদা** (`0493`)
+- `ثَقَلٌ / كَرْكَرَةُ / عَبَاءَةٌ / غَلَّهَا / كِنَانَةٌ / اِنْتَحَرَ / خَاتِمَةٌ` → **মালপত্র ও রসদ (*সাকাল*) / কারকারাহ / আবা (চাদর) / গনিমতের মাল থেকে চুরি করা / তিরদানি (তূণীর) / আত্মহত্যা করা / শেষ পরিণতি (*খাতিমাহ*)** (`0494`–`0495`)
+- Scan patches & notes (`0504.png`–`0506.png`, 2x–3x zoom verified):
+  - `src/0493.txt` (`0504.png`): OCR fixes **`يُسَلِّطَ`** → **`يُسَلِّطَهَا`** & **`يُهْلِكُ`** → **`وَيَهْلِكَ`** (fatha on `يَ` verified!); `(۱۶۷۵)` normalized to `(১৫৭৫)`.
+  - `src/0494.txt` (`0505.png`): Ar **`عَبْدِ اللّٰهِ بْنِ عُمَرَؓ`** singular (`﵁`, matching Ur) & **`فَوَجَدُوْ`** (no silent alif); `3` L2 headings verified; `(۱۶۷۶)`–`(۱۶۷۷)` normalized to `(১৫৭৬)`–`(১৫৭৭)`.
+  - `src/0495.txt` (`0506.png`): restored **`آپؐ کی بات`**; `عبد اللہ بن عباس رضم` (`﵄`), `حضرت بلال رض`, Ar `رواه البخارى ۹۷۷`, `تُحُدِّثَ` (`دِّ`), & `1` L2 heading verified; `(۱۶۷৮)` normalized to `(১৫৭৮)`.
