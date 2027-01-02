@@ -1524,3 +1524,11 @@ Seeded from canonical series conventions in `books/tarjumanus-sunnah-v3/glossary
   - `src/0493.txt` (`0504.png`): OCR fixes **`يُسَلِّطَ`** → **`يُسَلِّطَهَا`** & **`يُهْلِكُ`** → **`وَيَهْلِكَ`** (fatha on `يَ` verified!); `(۱۶۷۵)` normalized to `(১৫৭৫)`.
   - `src/0494.txt` (`0505.png`): Ar **`عَبْدِ اللّٰهِ بْنِ عُمَرَؓ`** singular (`﵁`, matching Ur) & **`فَوَجَدُوْ`** (no silent alif); `3` L2 headings verified; `(۱۶۷۶)`–`(۱۶۷۷)` normalized to `(১৫৭৬)`–`(১৫৭৭)`.
   - `src/0495.txt` (`0506.png`): restored **`آپؐ کی بات`**; `عبد اللہ بن عباس رضم` (`﵄`), `حضرت بلال رض`, Ar `رواه البخارى ۹۷۷`, `تُحُدِّثَ` (`دِّ`), & `1` L2 heading verified; `(۱۶۷৮)` normalized to `(১৫৭৮)`.
+
+## Additions (`0285`–`0287`)
+- `بَنُوْ فِرَاسٍ / خُوَانِ یَغْمَا / لَا هَنِيْئًا` → **বনু ফিরাস / উন্মুক্ত দস্তরখান (*খওয়ানে ইয়াগমা*; printed `خوانِ یغمان`) / তৃপ্তিদায়ক না হোক** (`0285`)
+- `خُوَيْصَّةٌ / أُمَيْنَةُ / أَبُوْ خَلْدَةَ / أَبُو الْعَالِيَةِ / رَيْحَانٌ` → **বিশেষ আরজ (*খুওয়াইসাহ*) / উমাইনা / আবু খালদা / আবুল আলিয়া / তুলসী (রায়হান)** (`0286`–`0287`)
+- Scan patches & notes (`0296.png`–`0298.png`, 2x–6x zoom verified):
+  - `0285` (`0296.png`): Ur dropped `نہ` (`کھانے پر قسم`) noted; Persian hemistich standalone blockquote; `عُرِضُوْا عَلَيْهِمْ` & `غُنْثُرُ` verbatim.
+  - `src/0286.txt` (`0297.png`): restored **`حضورؐ`**×2 & **`آپؐ`**×3; `بِتَرْكِ أَبَا بَكْرٍ` & `(رواه الشيخان)` verbatim (omitted in Ur); standalone dua `> «…»`.
+  - `src/0287.txt` (`0298.png`): restored **`حضورؐ`** & **`آپؐ`**×4; `حضرت سعد` bare vs `حضرت جابرؓ`; `(رواه الترمذى)` verbatim (omitted in Ur); 2 standalone duas `> «…»`.
