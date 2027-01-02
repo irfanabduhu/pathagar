@@ -1499,3 +1499,11 @@ Seeded from canonical series conventions in `books/tarjumanus-sunnah-v3/glossary
   - `src/0279.txt` (`0290.png`): restored **`عمر بن الخطابؓ`** (`رض` clearly printed over `ب` of `الخطاب`!) & **`آپؐ`**×2; `فَحَرَّقْتُهَا بِالنَّارِ وَكَسَّرَهَا` verbatim; 2 standalone `> «…»` duas.
   - `src/0280.txt` (`0291.png`): restored **`ابن عباسؓ`** & **`آپؐ`**; `لَمَا عَشَرَهٗ مِنَّا أَحَدٌ`, `الْإِسْلَا` truncation, & fn. error **`(۱۴۳۳)`** (for `1432`) verbatim; 2 standalone `> «…»` duas; `بخاری شریف` printed.
   - `src/0281.txt` (`0292.png`): restored **`ابوہریرہؓ`**×4 (incl. inside Ur dua!) & **`آپؐ`**×6; `خَضْخَضَةَ الْمَاءِ` (fatha on 1st `خ`, unlike `0488`) & `عَجِلَتْ عَنْ خِمَارِهَا` verbatim; 2 standalone `> «…»` (dua + *shahadah* without `عَبْدُهٗ وَ`).
+
+## Additions (`0490`–`0492`)
+- `سَلَمَةٌ / کیکر / مُکَلَّف / غَیْرِ مُکَلَّف` → **সালামাহ গাছ / কিকর গাছ / *মুকাল্লাফ* (শরিয়তের বিধানের আওতাভুক্ত মানুষ) / *গায়রে মুকাল্লাফ*** (`0490`–`0491`)
+- `بَقَرَةٌ / بیل / الذِّئْبُ / يَوْمُ السَّبُعِ / خِلَافِ عَادَت / چِیْسْتَان` → **গরু/গাভি** *(Ar)* **/ বলদ** *(Ur)* **/ নেকড়ে** *(Ur H2 typo `بھیڑ`)* **/ হিংস্র পশুর দিন / স্বাভাবিক নিয়মের ব্যতিক্রম (*খিলাফে আদাত*) / ধাঁধা** (`0492`)
+- Scan patches & notes (`0501.png`–`0503.png`, 2x–3x zoom verified):
+  - `src/0490.txt` (`0501.png`): restored **`آپؐ`**×3; lithograph skips `(۱۶۷۱)` after `(۱۶۷۰)`; Ar H1 prints `(صلى الله عليه وسلم)` in parens; `فَدَعَا` (no `هَا`), `بِشَاطِئِ الْوَادِيْ`, & `عَنِ ابْنِ عُمَرَؓ` verbatim; `(۱۶۷۲)` normalized to `(১৫৭২)`.
+  - `src/0491.txt` (`0502.png`): restored **`آپؐ`** line 1 (`جیسا آپؐ نے فرمایا` 3x zoom verified!), **`آپؐ`**×2 in H. `1673`, & **`آپؐ`** in fn. `1673`; Ur omits `سাদা পাহাড়`; Ar ends `ابى هريرة)`; `(۱۶۷۳)` normalized to `(১৫৭৩)`.
+  - `src/0492.txt` (`0503.png`): restored **`آپؐ`** & separate **`ابو بکرؓ و عمرؓ`** (2nd matn & fn. `1674`, matching scan); Ar H1 `الرسول الاعظم` bare; Ur H2 `بھیڑ` typo; `(۱۶۷۴)` normalized to `(১৫৭৪)`.
