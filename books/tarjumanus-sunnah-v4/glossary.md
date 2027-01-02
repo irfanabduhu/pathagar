@@ -1491,3 +1491,11 @@ Seeded from canonical series conventions in `books/tarjumanus-sunnah-v3/glossary
   - `src/0487.txt` (`0498.png`): restored **`حضرت عمرؓ`** & **`یا رسول اللہؐ !`**; `(۱۶۶৮)` normalized to `(১৫৬৮)`.
   - `src/0488.txt` (`0499.png`): restored **`آپؐ نے ارشاد فرمایا`** & **`ابو ہریرہؓ کی ماں`**; `خُضْخَضَةَ` (damma on 1st `خ`) verbatim; dua `«اللّٰهُمَّ اهْدِ أُمَّ أَبِيْ هُرَيْرَةَ»` standalone `> «…»`; `(۱۶۶۹)` normalized to `(১৫৬৯)`.
   - `src/0489.txt` (`0500.png`): restored **`نبویؐ`** in H2, **`حضرت علیؓ`**×3, & **`آپؐ`**×5; `bn/0489.md` H2 updated `নবীজি ﷺ-এর`; *shahadah* standalone `> «…»`; `(۱۶۷۰)` normalized to `(১৫৭০)`.
+
+## Additions (`0279`–`0281`)
+- `جَرِيْرُ بْنُ عَبْدِ اللّٰهِ / ذُو الْخَلَصَةِ / أَحْمَسُ` → **জারির ইবনে আবদুল্লাহ** *(Ur `0279` `﵁`, Ar bare)* **/ যুল খালাসা (মূর্তিপূজার মন্দির) / আহমাস গোত্র** (`0279`)
+- `حِبْرُ أُمَّة / عَشَرَةُ مُبَشَّرَةٍ / مُجَافٌ` → **হিবরে উম্মত (উম্মতের মহাপণ্ডিত; `حِبْر` ≠ `بَحْر`) / আশারায়ে মুবাশশারাহ / ভেজানো (*মুজাফ*)** (`0280`–`0281`)
+- Scan patches & notes (`0290.png`–`0292.png`, 2x–6x zoom verified):
+  - `src/0279.txt` (`0290.png`): restored **`عمر بن الخطابؓ`** (`رض` clearly printed over `ب` of `الخطاب`!) & **`آپؐ`**×2; `فَحَرَّقْتُهَا بِالنَّارِ وَكَسَّرَهَا` verbatim; 2 standalone `> «…»` duas.
+  - `src/0280.txt` (`0291.png`): restored **`ابن عباسؓ`** & **`آپؐ`**; `لَمَا عَشَرَهٗ مِنَّا أَحَدٌ`, `الْإِسْلَا` truncation, & fn. error **`(۱۴۳۳)`** (for `1432`) verbatim; 2 standalone `> «…»` duas; `بخاری شریف` printed.
+  - `src/0281.txt` (`0292.png`): restored **`ابوہریرہؓ`**×4 (incl. inside Ur dua!) & **`آپؐ`**×6; `خَضْخَضَةَ الْمَاءِ` (fatha on 1st `خ`, unlike `0488`) & `عَجِلَتْ عَنْ خِمَارِهَا` verbatim; 2 standalone `> «…»` (dua + *shahadah* without `عَبْدُهٗ وَ`).
