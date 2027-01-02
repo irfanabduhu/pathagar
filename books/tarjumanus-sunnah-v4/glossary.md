@@ -1466,3 +1466,20 @@ Seeded from canonical series conventions in `books/tarjumanus-sunnah-v3/glossary
   - `0481` (`0492.png`): Ur H2 **`عبد اللہ بن سلامؓ`** (`رض` clearly printed above `عبد`!); `رَدَدْتُكَهَا` lacks shaddah on `ت` with ambiguous `ه`/`م` loop; `(۱۶৬১)` normalized to `(১৫৬১)`.
   - `src/0482.txt` (`0493.png`): restored **`آپؐ نے جواب میں فرمایا`** & **`حضرت جبرئیلؑ`**; Ur `مشرق مغرب` verbatim; *kalimah shahadah* standalone `> «…»`; canonical `জিবরাইল`.
   - `0483` (`0494.png`): Ar `عائشةؓ` & `أم سلمةؓ`, Ur `آنحضرت صلعم` expanded; no source citation for `1662`; `(۱۶৬২)`–`(۱۶৬৩)` normalized to `(১৫৬২)`–`(১৫৬৩)`.
+
+## Additions (`0484`–`0486`)
+- `اَوْسُ بْنُ اَوْسٍ` → **আওস ইবনে আওস** *(Ur `0485` `﵁`, Ar bare)*
+- `مُحَدَّثٌ / مُلْهَمُوْنَ / الْمُلْهَمُ بِالصَّوَابِ` → **মুহাদ্দাস (অদৃশ্য থেকে ইলহামপ্রাপ্ত) / মুলহিমুন (ইলহামপ্রাপ্তগণ) / আল-মুলহামু বিস-সাওয়াব (সঠিক বিষয়ের ইলহামপ্রাপ্ত)** (`0485`–`0486`; `মুহাদ্দিস` থেকে ভিন্ন)
+- `نَوَاضِحُ / نِطْعٌ / مُدٌّ / صَاعٌ / غَزْوَةُ تَبُوْكَ` → **পানি বহনকারী উট** *(Ur `اونٹنیاں`)* **/ চামড়ার দস্তরখান / মুদ / সা‘ / তাবুক যুদ্ধ** (`0486`)
+- Scan patches & notes (`0495.png`–`0497.png`, 2x–6x zoom verified):
+  - `src/0484.txt` (`0495.png`): restored fn. `1664` damaged line **`زیادہ غمگین ہونا قدرتی تھا ، اور وہ واقعی`**; angels' condolence formula standalone `> «…»`; `(۱۶۶৪)` normalized to `(১৫৬৪)`.
+  - `src/0485.txt` (`0496.png`): restored **`اوس بن اوسؓ`** (`رض` clearly printed) & fn. `1665` **`جلد ۳، ۲۹۳`** (verified against `tarjumanus-sunnah-v3/bn/0295.md`, printed p. `293`!); `(۱۶৬৫)`–`(۱۶৬৬)` normalized to `(১৫৬৫)`–`(১৫৬৬)`.
+  - `src/0486.txt` (`0497.png`): OCR fix **`بَضْعًا وَّعِشْرِيْنَ`** → **`بِضْعًا وَعِشْرِيْنَ`** (kasra & no shaddah verified 3x zoom); restored fn. `1666` **`آپؐ نے فرمایا`** (6x zoom verified); `(۱۶৬৭)` normalized to `(১৫৬৭)`.
+
+## Additions (`0276`–`0278`)
+- `أَبُوْ سَعِيْدٍ / رُقْيَةٌ / عِقَالٌ / اِسْتَادُ الْأَسَاتِذَہ` → **আবু সাঈদ** *(Ur `0276` `﵁`, Ar bare)* **/ রুকইয়াহ (ঝাড়ফুঁক) / পশুর পায়ের বাঁধন (*ইকাল*) / *উস্তাযুল আসাতিযাহ* (উস্তাদদের উস্তাদ)** (`0276`–`0277`)
+- `اَلْبَرِّيَّةُ / جَفْنَةٌ / تَنُّوْرٌ / رَحٰى / غَيْرَ أُذُنِهٖ` → **জনশূন্য প্রান্তর বা মরুভূমি** *(Ur `جنگل`)* **/ পাত্র বা পেয়ালা / তন্দুর বা চুলা / যাঁতা (চাক্কি) / তাঁর কান ব্যতীত** (`0277`–`0278`)
+- Scan patches & notes (`0287.png`–`0289.png`, 2x–5x zoom verified):
+  - `src/0276.txt` (`0287.png`): restored **`حضرت ابوسعیدؓ`** (`رض` clearly printed); `صحابہؓ`×4 & `(۱۴۲۶)`×3 confirmed.
+  - `src/0277.txt` (`0288.png`): removed false OCR **`رضی اللہ عنہم`** on 1st `صحابہ کو` (2nd `صحابہؓ` confirmed!); restored **`حضورؐ کی خدمت میں`**; Q `1:2` & `59:2` woven inline Uthmani; Urdu couplet in fn. `1426`; `ملنے والے` verbatim in fn. `1427`; `(مسلم)` absent, `بخاری شریف` printed.
+  - `src/0278.txt` (`0289.png`): restored **`آپؐ نے فرمایا`**; dua `«اللّٰهُمَّ ارْزُقْنَا»` standalone blockquote; `إِنَّكَ لَوْ لَمْ يَرْفَعْهَا … تَدُوْرُ`, `جابرؓ` (`﵄` in Ar), `دیگر شخص` verbatim; `بخاری شریف` printed.
