@@ -17,9 +17,9 @@
         <section class="text" lang="bn">
           {{ with .bn_html }}{{ . | safeHTML }}{{ else }}<p class="missing">এই অংশের অনুবাদ এখনো হয়নি।</p>{{ end }}
         </section>
-        {{ if ne $b.lang "bn" }}
+        {{ if $b.has_original }}
         <section class="text src-col src-{{ $b.lang_script }}" lang="{{ $b.lang }}" dir="{{ $b.lang_dir }}">
-          {{ .src_html | safeHTML }}
+          {{ with .src_html }}{{ . | safeHTML }}{{ else }}<p class="missing" lang="bn" dir="ltr">এই পৃষ্ঠার মূল পাঠ যোগ করা হয়নি।</p>{{ end }}
         </section>
         {{ end }}
       </div>
