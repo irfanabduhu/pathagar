@@ -1145,3 +1145,13 @@ Seeded from canonical series conventions in `books/tarjumanus-sunnah-v3/glossary
   - `0427` (`0438.png`): `مخفی رہ سکتا ہے` sits below the horizontal rule in the footnote pane (styled as `**টীকা ১৫০৪ (পূর্ববর্তী পৃষ্ঠার বাকি অংশ):**`); `اولیاء کرام` genuinely bare.
   - `src/0428.txt` (`0439.png`): restored **`عمران بن حصینؓ`** (H. `1605`), **`حذیفہؓ`** (H. `1606`), **`ابوہریرہؓ`** (H. `1607`).
   - `src/0429.txt` (`0440.png`): restored **`ابو عبیدہ بن جراحؓ`** (H. `1610`), **`آپؐ`**×2 (H. `1610`), **`آپؐ`** (H. `1611`); `حضرت ابی سعید` confirmed bare; **`اقسام`** in fn. `1610` confirmed. H. `1609` `جَحْرَاءَ` print metathesis of standard *Abu Dawud* `حَجْرَاءَ` noted. Print `(۱۶۰۵)`–`(۱۶১১)` normalized to `(১৫০৫)`–`(১৫১১)`.
+
+## Additions (`0222`–`0224`)
+- `حَمَائِل / نَوٰى` → **বোঝা বহনকারী উট / খেজুরের আঁটি** (`0222`–`0223`)
+- `نَوَاضِح` *(Ur slip `دودھ والے جانور`)* → **পানি বহনকারী উট (*নাওয়াদিহ*)** (`0223`)
+- `ذُرَة` *(Ur slip `آٹا`)* → **ভুট্টা বা জোয়ার-বাজরা জাতীয় শস্য (*যুরাহ*)** (`0223`–`0224`)
+- `تنبیہ:` → **সতর্কবার্তা:** (`0224` fn. `1376`, matching `0189`)
+- Scan patches & notes (`0233.png`–`0235.png`, 3x–4x zoom verified):
+  - `src/0222.txt` (`0233.png`): restored **`حضرت ابو ہریرہؓ`** & **`آپؐ`** (fn. `1375`); `سلمہ بن اکوع` confirmed bare. Ar *Tirmidhi / عمران بن حصين* remark kept verbatim (historically *Jami‘ at-Tirmidhi* #3839 narrates via عمران بن موسى القزاز).
+  - `src/0223.txt` (`0234.png`): restored **`حضورؐ`**×3; `يا رسول الله !` bare; Ar omits `بَرَكَةً` in `لَعَلَّ اللّٰهَ أَنْ يَّجْعَلَ فِىْ ذٰلِكَ` (noted).
+  - `src/0224.txt` (`0235.png`): restored **`حضورؐ`**×3 (`پھر حضورؐ نے اس پر`, `حضورؐ !`, `حضورؐ نے اس طرح کیا`), **`ابو ہریرہؓ`**×2, **`آپؐ`**×4; **`وَفَقَالَ`** confirmed verbatim in print (`z235_ar.png`); `بسم اللہ شریف` printed verbatim.
