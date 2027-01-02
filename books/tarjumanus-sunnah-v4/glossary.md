@@ -629,3 +629,10 @@ Seeded from canonical series conventions in `books/tarjumanus-sunnah-v3/glossary
 - `افتادہ نقول` / `اساقفہ` → **ভিত্তিহীন বর্ণনা / বিশপ (*আসাকিফাহ*)** (`0147`)
 - `سوید بن زیدؓ` / `تسبيح الحصيات` → **সুওয়াইদ ইবনে যায়েদ ﵁ / কঙ্করসমূহের তাসবিহ পাঠ** (`0148`, `رض` verified on `0159.png`; Q `10:32` exact Uthmani)
 - Scan OCR patches: `0146` (`شرح المواهب ص [?] ج ۴` kept `[?]`; print `وَلِذَا` for `وَاِذَا`, `سنہرا معطر صندوقچہ` vs Ar `مُذَهَّبَةً`, `ص ۱۸۳ ج ۱`, `ص ۲۰۵ ج ۲`), `0147` (decorative `……` leader removed from H. `1319`), **`src/0148.txt` & `meta.json`** (restored tucked **`و`** in Heading 1 **`وتسبيح الحصيات`**, restored 2× **`صدیق اکبر رضی اللہ عنہ`** on `0159.png`; lithograph slips `یہ تصویر یہ` & `بیان کے بعد`; Ar-only `ورواه ابو نعيم`).
+
+### Batch `0352`–`0354` (Stream 1, Printed pp. `৩৩০`–`৩৩২`)
+- `نِيَارِ بْنِ مُكْرَمٍ الْأَسْلَمِيِّ` → **নিয়ার ইবনে মুকরাম আল-আসলামি** (`0353`, bare on `0364.png`)
+- `عَبْدُ الرَّحْمٰنِ بْنُ أَبِي الزِّنَادِ` → **আবদুর রহমান ইবনে আবিয যিনাদ** (`0354`, standardize `ইবনে`)
+- `مُقِلِّيْن / مُكْثِرِيْن` → ***মুকিল্লিন* (কম হাদিস বর্ণনাকারী) / *মুকসিরিন* (অধিক হাদিস বর্ণনাকারী)** (`0354`, fn. `1435`)
+- `مُصْغِ مَوْعِظَت` → **উপদেশ-শ্রোতা** (`0352`, print dotless `مصع`)
+- Scan OCR patches: `0352`–`0354` print `(১৫৩১)`–`(১৫৩৫)` (normalized to `১৪৩১`–`১৪৩৫`); `src/0352.txt` (restored Ar `عَائِشَةَؓ` & 2nd Ur `عائشہؓ`; memory Q `15:14–15` `قرآن کی مراجعت` normalized to exact Uthmani); `src/0353.txt` (restored `تمہارے رسولؐ`; 4th `ابوبکر` bare; Q `30:1–4` & `30:4` exact Uthmani); `src/0354.txt` (restored Ar `أَبِيْ هُرَيْرَةَؓ`; cramped `ابوبکرؓ پر` verified at 10×; Ar typo `لَنْ يَبْسُطَ` for `مَنْ يَبْسُطْ`; Ur inverted `مَا لِلْمُهَاجِرِيْنَ`; omitted noun at bottom break before `ختم نہ کر لوں`).
