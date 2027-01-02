@@ -1507,3 +1507,12 @@ Seeded from canonical series conventions in `books/tarjumanus-sunnah-v3/glossary
   - `src/0490.txt` (`0501.png`): restored **`آپؐ`**×3; lithograph skips `(۱۶۷۱)` after `(۱۶۷۰)`; Ar H1 prints `(صلى الله عليه وسلم)` in parens; `فَدَعَا` (no `هَا`), `بِشَاطِئِ الْوَادِيْ`, & `عَنِ ابْنِ عُمَرَؓ` verbatim; `(۱۶۷۲)` normalized to `(১৫৭২)`.
   - `src/0491.txt` (`0502.png`): restored **`آپؐ`** line 1 (`جیسا آپؐ نے فرمایا` 3x zoom verified!), **`آپؐ`**×2 in H. `1673`, & **`آپؐ`** in fn. `1673`; Ur omits `سাদা পাহাড়`; Ar ends `ابى هريرة)`; `(۱۶۷۳)` normalized to `(১৫৭৩)`.
   - `src/0492.txt` (`0503.png`): restored **`آپؐ`** & separate **`ابو بکرؓ و عمرؓ`** (2nd matn & fn. `1674`, matching scan); Ar H1 `الرسول الاعظم` bare; Ur H2 `بھیڑ` typo; `(۱۶۷۴)` normalized to `(১৫৭৪)`.
+
+## Additions (`0282`–`0284`)
+- `رَافِعُ بْنُ سِنَانٍ / فَطِيْمٌ / تَخْيِيْر / اِسْتِجَابَتِ دُعَا` → **রাফি ইবনে সিনান** *(Ur `0282` `﵁`, Ar bare)* **/ সদ্য দুধ-ছাড়ানো শিশু / *তাখয়ির* / দোয়া কবুল হওয়া** (`0282`)
+- `وَزْنُ نَوَاةٍ مِّنْ ذَهَبٍ / سَعْدُ بْنُ الرَّبِيْعِ الْأَنْصَارِيُّ / أَقِطٌ` → **খেজুর-আঁটির ওজন সমপরিমাণ সোনা (*নওয়াত*) / সা‘দ ইবনুর রাবি আনসারি** *(Ur `0283` `﵁`)* **/ পনির (*আকিত*)** (`0283`)
+- `أُمُّ بَكْرٍ بِنْتُ الْمِسْوَرِ / بَنُوْ زُهْرَةَ / أَبُوْ مُحَمَّدٍ عَبْدُ الرَّحْمٰنِ بْنُ أَبِيْ بَكْرٍ الصِّدِّيْقِ` → **উম্মে বকর বিনতুল মিসওয়ার / বনু যুহরা / আবু মুহাম্মদ আবদুর রহমান ইবনে আবি বকর সিদ্দিক** *(Ar `0284` `﵄`; Ur typo `ابو محمد بن عبدالرحمن`)* (`0284`)
+- Scan patches & notes (`0293.png`–`0295.png`, 2x–6x zoom verified):
+  - `src/0282.txt` (`0293.png`): OCR fix **`عُبَيْدَكَ`** → **`عَبْدَكَ`** (fatha+sukun+1-dot `ب` verified!); 2 standalone `> «…»` duas; `مسلم شریف` printed.
+  - `0283` (`0294.png`): Ar/Ur print `(۱۳۳۴)` normalized to `(১৪৩৪)`; Ar `عَامَّةُ مَايِيَا لتِّجَارَةَ` (corrupted `مَالِهٖ`) verbatim; Ur `۳۲۰۰۰۰` per-wife slip vs Ar combined 1/8; 2 standalone `> «…»` duas.
+  - `src/0284.txt` (`0295.png`): restored **`عبدالرحمنؓ نے`** (`رض` clearly printed); **`ابوبکرؓ نے`** verified at matn end (`bn/0284.md` fixed!); Ur 100×/10× numerical slips (`৪০০` vs `৪০,০০০`; `৪,০০,০০০` vs `৪০,০০০`) noted; fn. `1436` `[?]` verbatim.
