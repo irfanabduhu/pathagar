@@ -1669,3 +1669,9 @@ Seeded from canonical series conventions in `books/tarjumanus-sunnah-v3/glossary
 - `اَلْأَبْرَصُ / اَلْأَقْرَعُ / اَلْأَعْمٰى` → **শ্বেতরোগী (*আবরাস*) / টাকমাথা (*আকরা*) / অন্ধ** (`0522`)
 - Dua: `«اللّٰهُمَّ ارْمِهِمْ بِالدُّبَيْلَةِ»` (`0521` H. `১৬০৭`); woven Quran: `﴿قَٰتِلُوٓا۟ أَئِمَّةَ ٱلْكُفْرِ﴾` (সূরা আত-তাওবাহ: ১২, `0521` H. `১৬০৮`).
 - Scan verification (`scans/0531.png`–`0533.png`): zero `src/` edits (tiny superscript curl appears over Huzaifah ﵁ too on `0532`, so kept unpatched); `0520` fn. `১৬০৫` ref `ص ۴۳۹ [?]` heavily inked (`৪৩৩`–`৪৫২` same discussion); `0521` Ar `قَاتَلَ بِقَوْمٍ … أَظْهَرَهُ اللّٰهُ بِهِمْ` vs inverted Ur noted, `يَضَعُ` noted; `0522` Ar `حَاجَتْ` (letter substitution for `هَاجَتْ`), Ur `ایک غزہ` typo, `شَكَّ إِسْحٰقُ`.
+
+### Batch `0311`–`0312` (**Stream 2 COMPLETE**, Printed pp. `২৮৯`–`২৯০`, H. `১৪৭৪`–`১৪৭৫`, clean chapter boundary into existing `bn/0313.md`)
+- `وَحْشِيٌّ / حَرْبَةٌ / مُكَافَات / مُسْتَجَابُ الدُّعَاء` → **ওয়াহশি** (`0312`, bare) **/ ছোট বর্শা (*হারবাহ*) / ক্ষতিপূরণ / *মুস্তাজাব* দোয়া** (`0311`–`0312`)
+- `سَيِّدُ الشُّهَدَاءِ حَضْرَتْ حَمْزَةَ` → **সাইয়্যিদুশ শুহাদা হযরত হামযা ﵁** (`0312`)
+- Dua: `«اَللّٰهُمَّ اغْفِرْ ذَنْبَهٗ وَطَهِّرْ قَلْبَهٗ وَحَصِّنْ فَرْجَهٗ»` (`0311` H. `১৪৭৪`, verified exact vs `scans/0322.png`)
+- Scan OCR patches: `src/0311.txt` (`(۱۳۷۴)`→**`(۱۴۷۴)`** ×3, **`آپؐ`** ×6); `src/0312.txt` (`(۱۳۷۵)`→**`(۱۴۷۵)`** ×3, **`آپؐ`** ×6 [verified `z4_0323_aap2.png`]; Ar `لَا يَهِجُ`, Ur orphan `)`, `(بخاری شریف)` verbatim).
